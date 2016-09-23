@@ -60,7 +60,7 @@ Add a location other than the default one for video:
 ##Optimise a video for seeking
 ```qt-faststart foo.mp4 bar.mp4```
 
-...and drop it in localhost/video ...
+...and drop it in whatever location you defined for video ...
 
 
 ## See also
