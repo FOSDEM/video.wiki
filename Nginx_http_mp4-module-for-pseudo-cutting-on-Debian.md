@@ -1,7 +1,7 @@
 #Nginx_http_mp4 module for pseudo cutting on Debian
 
 The idea would basicly be to radically simplify video cutting.:
-* dump one file per room per day
+* ideally dump one file per room per day (but multiple partial ones would also work in case of calamities)
 * pseudo-streaming with pseudo cutting (see below for technical details)
 * so for example a file name like: http://video.fosdem.org/2017/aw1125_saturday.mp4
 * git (+github web interface) cutting queues: http://video.fosdem.org/2017/aw1125_saturday.mp4?start=112s&end=224s
