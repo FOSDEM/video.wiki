@@ -1,14 +1,20 @@
-# Nginx_http_mp4 module for pseudo cutting on Debian
+#Nginx_http_mp4 module for pseudo cutting on Debian
 
-The idea would basicly be to:
+The idea would basicly be to radically simplify video cutting.:
 * dump one file per room per day
-* pseudo-streaming with pseudo cutting
+* pseudo-streaming with pseudo cutting (see below for technical details)
 * so for example a file name like: http://video.fosdem.org/2017/aw1125_saturday.mp4
 * git (+github web interface) cutting queues: http://video.fosdem.org/2017/aw1125_saturday.mp4?start=112s&end=224s
 * a simple empty page in git per room per day:
   * talk title, url with empty start & stop time
-  * ask the devroom managers to poke someone in the room to do the cutting sometime near the end of the conference
-  * give lots of people access to this file through github (devolved through devroom managers?)
+* delegate all permissions to this entire repo (including granting extra access rights) to all devroom managers for devrooms and trusted video volunteers (like djnamurlug) for main tracks and lightning talks.
+* auto integrate the results into the main website and/or video.fosdem.org
+
+It is **critical** to have reliable PiP dumps for all rooms in order for this to work. The text file is flexible enough to cut full tracks from partial files, but they need to be somewhat in sync.
+
+If we pull that off, we gain basic level cutting. No staff involvement required during the conference, if any at all.
+
+I've thoroughly asked one devroom manager for his opinion. He's absolutely in favour. And I don't think is because he thought that would increase his chances to get a devroom again this year :-) --Mark
 
 ##Build the nginx http_mp4 module
 
