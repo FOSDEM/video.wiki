@@ -13,19 +13,20 @@ The idea would basicly be to:
 ##Build the nginx http_mp4 module
 
 Get the source:
-apt-get source nginx
+```apt-get source nginx```
 
 Get the build deps:
-apt-get build-dep nginx
+```apt-get build-dep nginx```
 
 Make the http_mp4 module build config changes:
-cd nginx-1.10.1
+<pre>cd nginx-1.10.1
 vi debian/rules
 > --with-http_mp4_module
-Note: make this change at the bottom of the --with config bits, or it will get confused
+</pre>
+Note: make this change at the bottom of the ```--with config``` bits, or it will get confused
 
 Build the updated package:
-dpkg-buildpackage -b
+<pre>dpkg-buildpackage -b</pre>
 
 ##Install the package and verify
 <pre>
