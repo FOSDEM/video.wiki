@@ -7,6 +7,6 @@ Basicly, we want something that does what we currently do using OBS studio:
 
 It would be really really useful to get visual feedback on the video box lcd screens:
 * (wall clock timestamped) (snapshots from) the picture-in-picture stream
-* audio volume
+* ? (PiP stream) audio volume
 * current date
 * box ip adress
