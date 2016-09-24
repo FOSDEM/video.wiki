@@ -10,3 +10,9 @@ It would be really really useful to get visual feedback on the video box lcd scr
 * ? (PiP stream) audio volume
 * current date
 * box ip adress
+
+##Various links to be categorised
+* http://unix.stackexchange.com/questions/283343/remote-headless-streaming-of-gui-from-linux-x-says-no-protocol-specified-befo
+* http://askubuntu.com/questions/453109/add-fake-display-when-no-monitor-is-plugged-in
+* https://obsproject.com/forum/threads/start-stream-automatically.47824/
+* https://github.com/jp9000/obs-studio/releases/tag/0.14.1
