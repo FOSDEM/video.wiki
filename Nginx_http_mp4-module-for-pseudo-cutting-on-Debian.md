@@ -1,19 +1,25 @@
 #Nginx_http_mp4 module for pseudo cutting on Debian
 
-The idea would basicly be to radically simplify video cutting.:
-* ideally dump one file per room per day (but multiple partial ones would also work in case of calamities)
-* pseudo-streaming with pseudo cutting (see below for technical details)
-* so for example a file name like: http://video.fosdem.org/2017/aw1125_saturday.mp4
-* git (+github web interface) cutting queues: http://video.fosdem.org/2017/aw1125_saturday.mp4?start=112s&end=224s
-* a simple empty page in git per room per day:
-  * talk title, url with empty start & stop time
-* delegate all permissions to this entire repo (including granting extra access rights) to all devroom managers for devrooms and trusted video volunteers (like djnamurlug) for main tracks and lightning talks.
-* auto integrate the results into the main website and/or video.fosdem.org
+## Synopsis
+The idea would be to radically simplify video cutting for devrooms, possibly even for main tracks using pseudo streaming and pseudo cutting. If we pull this off, we gain basic level cutting. No staff involvement required during the conference, and hardly any afterwards at all. So read on...
 
-It is **critical** to have reliable PiP dumps for all rooms in order for this to work. The text file is flexible enough to cut full tracks from partial files, but they need to be somewhat in sync.
+Ideally, we dump one file per room per day, something like http://video.fosdem.org/2017/aw1125_saturday.mp4 . Multiple partial ones would also work in case of calamities).
 
-If we pull that off, we gain basic level cutting. No staff involvement required during the conference, if any at all.
+Then we provide a simple html page in git(hub) per room per day, containing talk titles and the url to the mp4 with empty start & stop time. One line could look like:
+<pre>
+<a href="http://video.fosdem.org/2017/aw1125_saturday.mp4?start=fillmeout&end=fillmeout">The new and shiny devnull backup system, prof. dr. P. Withfire</a>
+</pre>
 
+Next step is we delegate all permissions to this entire repo (including granting extra access rights) to all devroom managers. We could also have trusted video volunteers (like djnamurlug) handle main tracks and lightning talks.
+
+The resulting pseudocut urls could be into the main website and/or video.fosdem.org. They play in any modern browser without any plugin. They are also trivial to wget should we want to physically split up the files after the pseudocut urls have ceased.
+
+##Caveats
+It is **critical** to have reliable PiP dumps for all rooms in order for this to work. The text file is flexible enough to cut full tracks from partial files except for the talk divided by the gap. It is absolutely critical though for the two video sources to be somewhat in sync.
+
+Not 100% related to this problem, but.. Some people will be unhappy we are recording everything in their room. We might want to try and accomodate some of them in some way at the source. Like a sheet of cardboard in front of the camera, saying "Sorry, this is a closed conversation for a good reason.".
+
+#Feedback
 I've thoroughly asked one devroom manager for his opinion. He's absolutely in favour. And I don't think is because he thought that would increase his chances to get a devroom again this year :-) --Mark
 
 ##Build the nginx http_mp4 module
