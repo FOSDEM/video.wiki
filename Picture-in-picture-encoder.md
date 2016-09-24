@@ -16,3 +16,4 @@ It would be really really useful to get visual feedback on the video box lcd scr
 * http://askubuntu.com/questions/453109/add-fake-display-when-no-monitor-is-plugged-in
 * https://obsproject.com/forum/threads/start-stream-automatically.47824/
 * https://github.com/jp9000/obs-studio/releases/tag/0.14.1
+* https://github.com/voc/voctomix - CCC
