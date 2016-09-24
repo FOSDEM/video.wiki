@@ -18,3 +18,4 @@ It would be really really useful to get visual feedback on the video box lcd scr
 * https://github.com/jp9000/obs-studio/releases/tag/0.14.1
 * https://github.com/voc/voctomix - CCC
 * https://github.com/timvideos/gst-switch
+* https://github.com/timvideos
