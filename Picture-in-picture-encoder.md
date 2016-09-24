@@ -19,3 +19,4 @@ It would be really really useful to get visual feedback on the video box lcd scr
 * https://github.com/voc/voctomix - CCC
 * https://github.com/timvideos/gst-switch
 * https://github.com/timvideos
+* https://vasil.ludost.net/blog/?p=3247 - a way to make ffmpeg into a software mixer (in Bulgarian)
