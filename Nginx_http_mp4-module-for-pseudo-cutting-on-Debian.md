@@ -19,7 +19,7 @@ It is **critical** to have reliable PiP dumps for all rooms in order for this to
 
 Not 100% related to this problem, but.. Some people will be unhappy we are recording everything in their room. We might want to try and accomodate some of them in some way at the source. Like a sheet of cardboard in front of the camera, saying "Sorry, this is a closed conversation for a good reason.".
 
-#Feedback
+##Feedback
 I've thoroughly asked one devroom manager for his opinion. He's absolutely in favour. And I don't think is because he thought that would increase his chances to get a devroom again this year :-) --Mark
 
 ##Build the nginx http_mp4 module
