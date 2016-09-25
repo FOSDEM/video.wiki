@@ -15,6 +15,7 @@
 * example-scripts/ffmpeg/play-mixed-ffplay.sh
 * stream-hd.sh:
   * rtmp://strm.ludost.net/st/voctocore
+* set-audio-cam2.sh
 
 * preliminary results:
   * no voctogui required
