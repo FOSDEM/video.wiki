@@ -17,6 +17,29 @@ echo 81921024 > /proc/sys/net/core/rmem_default
 /usr/local/bin/bmd-streamer -f /usr/lib/firmware -k 1000 -S hdmi -F 0 | ffmpeg -i - -c copy -f mpegts 'udp://227.0.0.2:9000&overrun_nonfatal=1&buffer_size=81921024&fifo_size=178481'
 ~~~~~~
 
+# pushing with recording (to be tested a bit more)
+
+~~~~~~shell
+#!/bin/bash
+
+# these are needed, because the default socket size is too small.
+echo 81921024 > /proc/sys/net/core/wmem_max
+echo 81921024 > /proc/sys/net/core/wmem_default
+
+echo 81921024 > /proc/sys/net/core/rmem_max
+echo 81921024 > /proc/sys/net/core/rmem_default
+
+# pipe to push through
+mknod av.ts p
+
+# NOTE this will not restart properly if just ffmpeg dies. needs work
+
+/usr/local/bin/bmd-streamer -f /usr/lib/firmware -k 1000 -S hdmi -F 0 |ttee  av.ts /ssd/log.`date +%s`.ts &
+ffmpeg -i av.ts -c copy -f mpegts 'udp://227.0.0.2:9000&overrun_nonfatal=1&buffer_size=81921024&fifo_size=178481'
+~~~~~~
+
+
+
 # viewing
 ~~~~~~shell
 mpv udp://227.0.0.2/
