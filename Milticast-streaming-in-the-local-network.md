@@ -19,6 +19,8 @@ echo 81921024 > /proc/sys/net/core/rmem_default
 
 # pushing with recording (to be tested a bit more)
 
+ttee is at https://github.com/krokodilerian/ttee. Needs care when compiling on 32bit systems to be able to write to files >4GB.
+
 ~~~~~~shell
 #!/bin/bash
 
