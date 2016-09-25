@@ -7,10 +7,14 @@
 
 ##Run voctocore
 * voctocore --vv
-* example-scripts/ffmpeg/source-720p-testvideo-as-cam1.sh
-* example-scripts/ffmpeg/source-720p-testvideo-as-cam2.sh
-* example-scripts/control-server/set-composite-picture-in-picture.sh
-* example-scripts/ffmpeg/play-mixed-ffplay.sh 
+* example-scripts/ffmpeg/source-720p-videobox-udp-as-cam1.sh
+  * udp://227.0.0.3:9000
+* example-scripts/ffmpeg/source-720p-videobox-as-cam2.sh
+  * udp://227.0.0.4:9000
+* example-scripts/control-server/set-composite-side-by-side-preview.sh
+* example-scripts/ffmpeg/play-mixed-ffplay.sh
+* stream-hd.sh:
+  * rtmp://strm.ludost.net/st/voctocore
 
 * preliminary results:
   * no voctogui required
