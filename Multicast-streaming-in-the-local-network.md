@@ -74,3 +74,5 @@ This tells you if the stream is alive:
 ~~~~~~shell
 mpv -vo null -ao null -frames 0 --network-timeout=10 udp://227.0.0.5:9000; echo $?
 ~~~~~~
+# various
+* http://streambuilder.pro/docs/how-tos/working-with-udp-multicast-mpeg-ts-streams-on-linux/
