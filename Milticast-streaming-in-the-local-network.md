@@ -40,6 +40,25 @@ mknod av.ts p
 ffmpeg -i av.ts -c copy -f mpegts 'udp://227.0.0.2:9000&overrun_nonfatal=1&buffer_size=81921024&fifo_size=178481'
 ~~~~~~
 
+Version 3, without ttee, using the 'tee' output of ffmpeg:
+* note that in this version it would actually be possible to dump to an mp4 container instead of MPEG-TS one, but there's not really a point, as we would need to chew these files anyway.
+
+~~~~~~shell
+#!/bin/bash
+
+# these are needed, because the default socket size is too small.
+echo 81921024 > /proc/sys/net/core/wmem_max
+echo 81921024 > /proc/sys/net/core/wmem_default
+
+echo 81921024 > /proc/sys/net/core/rmem_max
+echo 81921024 > /proc/sys/net/core/rmem_default
+
+# pipe to push through
+
+/usr/local/bin/bmd-streamer -f /usr/lib/firmware -k 1000 -S hdmi -F 0 | ffmpeg -i av.ts -c copy -f tee '[mpegts]udp://227.0.0.2:9000&overrun_nonfatal=1&buffer_size=81921024&fifo_size=178481|[mpegts]/ssd/log.'`date +%s`.ts
+~~~~~~
+
+
 
 
 # viewing
