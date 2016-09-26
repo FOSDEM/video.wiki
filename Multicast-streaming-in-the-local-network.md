@@ -76,3 +76,4 @@ mpv -vo null -ao null -frames 0 --network-timeout=10 udp://227.0.0.5:9000; echo 
 ~~~~~~
 # various
 * http://streambuilder.pro/docs/how-tos/working-with-udp-multicast-mpeg-ts-streams-on-linux/
+* picking up the multicast mpeg ts stream inside a docker image might be less than trivial: https://github.com/docker/docker/issues/23659
