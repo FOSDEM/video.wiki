@@ -21,4 +21,5 @@
   * no voctogui required
   * enough cpu on my crappy laptop
 
-* https://trac.ffmpeg.org/wiki/Encode/AAC -> need to recompile with libffdk_aac 
+* https://trac.ffmpeg.org/wiki/Encode/AAC -> need to recompile with libffdk_aac
+* https://github.com/carlfk/voctomix-outcasts 
