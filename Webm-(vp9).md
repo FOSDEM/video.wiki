@@ -20,4 +20,7 @@ The Mali G71 "Egil" GPU supports VP9 encoding. Released 201606 http://www.anandt
 < furq> they sure do
 < furq> well, -speed does
 < furq> sliced multithreading isn't that bad
+< furq> -speed 4 actually looks pretty much fine with -crf
+< furq> i'm guessing this is going to be mostly static shots of guys standing awkwardly near laptops
+< furq> explaining why enlightenment 17 is actually good and not bad like you thought it was
 </pre>
