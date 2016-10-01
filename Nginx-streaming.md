@@ -1,2 +1,30 @@
 
 * https://www.vultr.com/docs/setup-nginx-on-ubuntu-to-stream-live-hls-video
+
+Nginx rtmp config (to be included in nginx.conf, top level). The url would be rtmp://server/st/STREAMNAME. This does not have auth.
+
+~~~~~~nginx
+rtmp_auto_push on;
+
+rtmp {
+
+    server {
+
+        listen 1935;
+
+        application st {
+            live on;
+
+            hls on;
+            hls_path /home/stream/hls;
+
+            dash on;
+            dash_path /home/stream/dash;
+
+            drop_idle_publisher 20s;
+
+        }
+
+    }
+}
+~~~~~~
