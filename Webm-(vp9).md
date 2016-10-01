@@ -5,6 +5,7 @@ https://sites.google.com/a/webmproject.org/wiki/hardware/socs
 The Mali G71 "Egil" GPU supports VP9 encoding. Released 201606 http://www.anandtech.com/show/10428/arm-announces-mali-egil-video-processor. Not really a solution for our problem :-(
 
  #ffmpeg comments:
+<pre>
 < ChocolateArmpits> new line of intel processors support hardware encoding
 < ChocolateArmpits> Simple slicing won't work as you can't just simply combine encoded frames afterwards
 < ChocolateArmpits> I mean parts of a frame
@@ -19,3 +20,4 @@ The Mali G71 "Egil" GPU supports VP9 encoding. Released 201606 http://www.anandt
 < furq> they sure do
 < furq> well, -speed does
 < furq> sliced multithreading isn't that bad
+</pre>
