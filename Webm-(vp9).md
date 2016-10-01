@@ -3,3 +3,19 @@ Vp9 encoding is dog slow. As of 201509 only marginal tile based multithreading g
 Hardware vp9 encoding IR is available, but AFAIK nothing like cc6x with hardware acceleration for ffmpeg? http://www.webmproject.org/hardware/vp9/bige/
 https://sites.google.com/a/webmproject.org/wiki/hardware/socs
 The Mali G71 "Egil" GPU supports VP9 encoding. Released 201606 http://www.anandtech.com/show/10428/arm-announces-mali-egil-video-processor. Not really a solution for our problem :-(
+
+ #ffmpeg comments:
+< ChocolateArmpits> new line of intel processors support hardware encoding
+< ChocolateArmpits> Simple slicing won't work as you can't just simply combine encoded frames afterwards
+< ChocolateArmpits> I mean parts of a frame
+< furq> the intel vp9 stuff is only partially accelerated afaik
+< furq> but you can use sliced multithreading with libvpx
+< furq> markvandenborre: use -tile-columns and -threads
+< furq> -tile-columns 2 -threads 4 is recommended for 720p and 1080p according to an old mailing list post
+< furq> you lose a bit of encoding efficiency but it should be much faster (which shouldn't be difficult)
+< furq> markvandenborre: there's also -speed which is something like x264 -preset
+< furq> -speed 4 is the fastest, 0 is the slowest
+< ChocolateArmpits> Do these options while increasing speed not throw the video quality down to the stone age?
+< furq> they sure do
+< furq> well, -speed does
+< furq> sliced multithreading isn't that bad
