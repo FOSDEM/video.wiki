@@ -23,4 +23,6 @@ The Mali G71 "Egil" GPU supports VP9 encoding. Released 201606 http://www.anandt
 < furq> -speed 4 actually looks pretty much fine with -crf
 < furq> i'm guessing this is going to be mostly static shots of guys standing awkwardly near laptops
 < furq> explaining why enlightenment 17 is actually good and not bad like you thought it was
+< furq> if you can get tile-columns working then i'd expect you to get 25fps at 720p
+
 </pre>
