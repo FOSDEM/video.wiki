@@ -1,10 +1,25 @@
-Vp9 encoding is dog slow by default. As of 201509 only marginal tile based multithreading gains and no frame based multithreading in the libvpx vp9 encoder. See https://blogs.gnome.org/rbultje/2015/09/28/vp9-encodingdecoding-performance-vs-hevch-264/ and https://www.phoronix.com/forums/forum/software/desktop-linux/825879-how-vp9-video-encode-decode-compares-to-h-264-h-265.
+##Real life testing
+Fed ffmpeg a 720p60 mp4 FOSDEM 2016 talk video (nageru):
+<pre>
+ffmpeg -i sample_720p60_mp4_aac_mono.mp4 -tile-columns 2 -threads 4 -speed 4 720pmono.webm 0.412x
+ffmpeg -i sample_720p60_mp4_aac_mono.mp4 -r 25 -tile-columns 2 -threads 4 -speed 4 720p25.webm 0.763x
+ffmpeg -i sample_720p60_mp4_aac_mono.mp4 -r 25 -tile-columns 2 -threads 4 -speed 4 -crf 63 720p25_crf63.webm 1.22x
+ffmpeg -i sample_720p60_mp4_aac_mono.mp4 -r 25 -tile-columns 2 -threads 4 -speed 4 -crf 50 720p25_crf50.webm 0.99x
+</pre>
 
+Substantial gains in both quality and speed may be made by making sure the input is 25 fps instead of anything higher. If we have to compromise on this, 50 fps is always more advisable than 60 because of the uneven frame dropping.
+
+Other interesting options for vp9 include -frame-parallel 1 (improves decoding speed considerably).
+
+##Optimisations
+###Software optimisations
+Vp9 encoding is dog slow by default. As of 201509 only marginal tile based multithreading gains and no frame based multithreading in the libvpx vp9 encoder. See https://blogs.gnome.org/rbultje/2015/09/28/vp9-encodingdecoding-performance-vs-hevch-264/ and https://www.phoronix.com/forums/forum/software/desktop-linux/825879-how-vp9-video-encode-decode-compares-to-h-264-h-265.
+###Hardware optimisations
 Hardware vp9 encoding IR is available, but AFAIK nothing like cc6x with hardware acceleration for ffmpeg? http://www.webmproject.org/hardware/vp9/bige/
 https://sites.google.com/a/webmproject.org/wiki/hardware/socs
 The Mali G71 "Egil" GPU supports VP9 encoding. Released 201606 http://www.anandtech.com/show/10428/arm-announces-mali-egil-video-processor. Not really a solution for our problem :-(
 
- #ffmpeg comments:
+##Ffmpeg
 <pre>
 < ChocolateArmpits> new line of intel processors support hardware encoding
 < ChocolateArmpits> Simple slicing won't work as you can't just simply combine encoded frames afterwards
@@ -24,5 +39,4 @@ The Mali G71 "Egil" GPU supports VP9 encoding. Released 201606 http://www.anandt
 < furq> i'm guessing this is going to be mostly static shots of guys standing awkwardly near laptops
 < furq> explaining why enlightenment 17 is actually good and not bad like you thought it was
 < furq> if you can get tile-columns working then i'd expect you to get 25fps at 720p
-
 </pre>
