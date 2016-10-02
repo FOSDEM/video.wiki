@@ -28,3 +28,6 @@ rtmp {
     }
 }
 ~~~~~~
+
+##Notes
+* We want to record the incoming stream, so some recording related directives needed https://github.com/arut/nginx-rtmp-module/wiki/Directives#record. 
