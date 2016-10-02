@@ -1,1 +1,1 @@
-Welcome to the video wiki!
+[Recent changes](https://github.com/fosdem/video/wiki.atom)
