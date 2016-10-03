@@ -31,7 +31,7 @@ rtmp {
 ##Installation
 * https://github.com/arut/nginx-rtmp-module/releases has the stable releases.
 * https://wiki.debian.org/DhyanNataraj/RtmpVideoStreamingViaNginx
-* Note you probably want to update the local version using something like:
+* Note you probably want to update the local Debian package version using something like:
 <pre>
 dch -v 1.0-1local1
 </pre>
