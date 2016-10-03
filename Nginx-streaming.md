@@ -28,6 +28,9 @@ rtmp {
     }
 }
 ~~~~~~
+##Installation
+* https://github.com/arut/nginx-rtmp-module/releases has the stable releases.
+* https://wiki.debian.org/DhyanNataraj/RtmpVideoStreamingViaNginx
 
 ##Notes
 * We want to record the incoming stream, so some recording related directives needed https://github.com/arut/nginx-rtmp-module/wiki/Directives#record. 
