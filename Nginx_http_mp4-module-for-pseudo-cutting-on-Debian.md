@@ -68,6 +68,8 @@ Add a location other than the default one for video:
 ##Optimise a video for seeking
 ```qt-faststart foo.mp4 bar.mp4```
 
+Might also want to have a second pass with ```-movflags faststart```  http://stackoverflow.com/questions/8061798/post-processing-in-ffmpeg-to-move-moov-atom-in-mp4-files-qt-faststart
+
 ...and drop it in whatever location you defined for video ...
 
 
