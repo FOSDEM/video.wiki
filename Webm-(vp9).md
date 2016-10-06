@@ -1,3 +1,6 @@
+##Ffmpeg or amazon?
+https://aws.amazon.com/about-aws/whats-new/2016/04/amazon-elastic-transcoder-adds-support-for-vp9/
+
 ##Real life testing
 Fed ffmpeg a 720p60 mp4 FOSDEM 2016 talk video (nageru):
 <pre>
