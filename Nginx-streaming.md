@@ -38,3 +38,6 @@ dch -v 1.0-1local1
 
 ##Notes
 * We want to record the incoming stream, so some recording related directives needed https://github.com/arut/nginx-rtmp-module/wiki/Directives#record. 
+
+##Scaling
+https://groups.google.com/forum/#!topic/nginx-rtmp/zf7pt2Byfp8 makes for an interesting read. Basicly, use HLS and friends to scale through simple http proxy instead of having to spin up extra instances...
