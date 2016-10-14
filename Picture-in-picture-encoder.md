@@ -20,4 +20,5 @@ It would be really really useful to get visual feedback on the video box lcd scr
 * https://github.com/timvideos/gst-switch
 * https://github.com/timvideos
 * https://vasil.ludost.net/blog/?p=3247 - a way to make ffmpeg into a software mixer (in Bulgarian)
-* ffmpeg has a couple ways of drawing graphs from audio analysis filters, see the examples on the 'drawgraph' filter and the ebur128's "video" option."
+* ffmpeg has a couple ways of drawing graphs from audio analysis filters, see the examples on the 'drawgraph' filter and the ebur128's "video" option." examples:
+<pre>ffplay -f lavfi -i "amovie=audio.ogg,ebur128=video=1:meter=18 [out0][out1]"</pre>
