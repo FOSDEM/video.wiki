@@ -6,3 +6,4 @@ Needs to be fleshed out further.
 * audio level monitoring
   * <pre>ffmpeg -nostats -i input.mp3 -filter_complex ebur128 -f null -</pre>
   * <pre>ffplay -f lavfi -i "amovie=input.mp3,ebur128=video=1:meter=18 [out0][out1]"</pre>
+  * <pre>-filter_complex "[0:a]showvolume[vol];[0:v][vol]overlay[v]" -map [v] -map 0:a</pre>
