@@ -5,4 +5,6 @@
   * ASRock Beebox-S 6200U?
   * Asus?
   * Gigabyte Brix?
-  * Aliexpress clones: https://www.aliexpress.com/item/New-6Gen-Intel-Core-i5-6200U-Fanless-Intel-Skylake-Mini-PC-Barebone-Intel-HD-Graphics-520/32720712561.html , ~315€ ex VAT, <8k€ ex VAT bulk
+  * Aliexpress clones:
+    * https://www.aliexpress.com/item/New-6Gen-Intel-Core-i5-6200U-Fanless-Intel-Skylake-Mini-PC-Barebone-Intel-HD-Graphics-520/32720712561.html , ~315€ ex VAT, <8k€ ex VAT bulk
+    * pxe bootable?
