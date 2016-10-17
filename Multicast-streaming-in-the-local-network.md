@@ -79,3 +79,4 @@ mpv -vo null -ao null -frames 0 --network-timeout=10 udp://227.0.0.5:9000; echo 
 * picking up the multicast mpeg ts stream inside a docker image might be less than trivial:
  * https://github.com/docker/docker/issues/23659
  * http://stackoverflow.com/questions/37214608/docker-receiving-multicast-traffic
+ * recent improvements seem to make this easier https://gist.github.com/nerdalert/c0363c15d20986633fda
