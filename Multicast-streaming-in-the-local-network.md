@@ -80,3 +80,4 @@ mpv -vo null -ao null -frames 0 --network-timeout=10 udp://227.0.0.5:9000; echo 
  * https://github.com/docker/docker/issues/23659
  * http://stackoverflow.com/questions/37214608/docker-receiving-multicast-traffic
  * recent improvements seem to make this easier https://gist.github.com/nerdalert/c0363c15d20986633fda
+ * http://blog.scottlowe.org/2016/01/28/docker-macvlan-interfaces/
