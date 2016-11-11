@@ -1,1 +1,1 @@
-* '''mkdir /usr/lib/firmware'''
+* `mkdir /usr/lib/firmware`
