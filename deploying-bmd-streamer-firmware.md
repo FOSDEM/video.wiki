@@ -3,3 +3,5 @@
 * check permissions
 * enable jessie backports:
 `deb http://ftp.debian.org/debian jessie-backports main`
+* `apt-get update`
+* `apt-get install ffmpeg`
