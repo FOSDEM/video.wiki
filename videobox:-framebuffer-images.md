@@ -11,6 +11,7 @@
 * Let's install a framebuffer image viewer first: `apt-get install fbi`
 * Since we are working remotely, we need to specify the terminal it needs to show on:
 `fbi -T1 pingu.jpg`
+`fbi -T 1 --noverbose --autozoom pingu.png`
 
 ## Grabbing frames from the stream
 `ffmpeg -i udp://227.0.0.2:9000 -vf "select=not(mod(n\,10))" -vsync vfr -q:v 2 img_%03d.jpg`
