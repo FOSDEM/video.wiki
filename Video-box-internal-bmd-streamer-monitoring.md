@@ -1,4 +1,4 @@
-Something like this for monitoring the bash 
+Something like this for monitoring the bmd streamer?
 <pre>
 #! /bin/bash
 
