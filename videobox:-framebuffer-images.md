@@ -6,6 +6,7 @@
 * Now let's load the lcd module at every boot:
 `vi /etc/modules`
 * Add a line that reads 'lcd'
+
 ## The framebuffer image viewer
 * Let's install a framebuffer image viewer first: `apt-get install fbi`
 * Since we are working remotely, we need to specify the terminal it needs to show on:
