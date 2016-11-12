@@ -1,0 +1,12 @@
+## The LCD
+* Let's enable the binary lcd driver magic
+`wget -c https://raw.githubusercontent.com/LeMaker/fex_configuration/master/banana_pi_35lcd.bin`
+* Put this in the sd card /boot partition as script.bin
+* Boot the sd card and let's test if we can load the lcd module `modprobe lcd`
+* Now let's load the lcd module at every boot:
+`vi /etc/modules`
+* Add a line that reads 'lcd'
+## The framebuffer image viewer
+* Let's install a framebuffer image viewer first: `apt-get install fbi`
+* Since we are working remotely, we need to specify the terminal it needs to show on:
+`fbi -T1 pingu.jpg`
