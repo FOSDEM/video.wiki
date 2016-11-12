@@ -1,3 +1,8 @@
+## Debian stable versus testing
+
+Debian stable has libvpx 1.3.0. This is single threaded, with very little optimisations.
+Debian testing has libvpx 1.6.0. This comes with multithreading enabled (since 1.4.0), with significant other optimisations too.
+
 ##Ffmpeg or amazon?
 https://aws.amazon.com/about-aws/whats-new/2016/04/amazon-elastic-transcoder-adds-support-for-vp9/
 
