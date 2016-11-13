@@ -14,8 +14,12 @@
 `fbi -T 1 --noverbose --autozoom pingu.png`
 
 ## Grabbing frames from the stream
+The first attempts at parsing the entire stream continuously didn't work. Too cpu intensive:
 `ffmpeg -i udp://227.0.0.2:9000 -vf "select=not(mod(n\,10))" -vsync vfr -q:v 2 img_%03d.jpg`
 
 `ffmpeg -i udp://227.1.2.1:9000 -vf "select=eq(pict_type\,I)" -vsync vfr -s 160x120 -updatefirst 1 /mnt/ssd/pingu.bmp`
 
 `ffmpeg -i udp://227.1.2.1:9000 -vf 1/60 -vsync vfr -s 160x120 -updatefirst 1 /mnt/ssd/pingu.bmp`
+
+So we switched to regularly grabbing one frame from the udp stream that the box:
+`ffmpeg -i udp://227.1.2.2:9000 -vf scale=160:-1 -qscale:v 20 -vframes 1 -y /mnt/ssd/status.jpg`
