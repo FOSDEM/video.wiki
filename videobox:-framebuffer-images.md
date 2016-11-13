@@ -15,3 +15,4 @@
 
 ## Grabbing frames from the stream
 `ffmpeg -i udp://227.0.0.2:9000 -vf "select=not(mod(n\,10))" -vsync vfr -q:v 2 img_%03d.jpg`
+`ffmpeg -i udp://227.1.2.1:9000 -vf "select=eq(pict_type\,I)" -vsync vfr -s 160x120 -updatefirst 1 /mnt/ssd/pingu.bmp`
