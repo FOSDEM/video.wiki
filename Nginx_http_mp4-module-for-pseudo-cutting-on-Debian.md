@@ -26,6 +26,9 @@ I've thoroughly asked one devroom manager for his opinion. He's absolutely in fa
 
 ##Build the nginx http_mp4 module
 
+Get the tools:
+```apt-get install dpkg-dev```
+
 Get the source:
 ```apt-get source nginx```
 
