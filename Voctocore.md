@@ -23,3 +23,4 @@
 
 * https://trac.ffmpeg.org/wiki/Encode/AAC -> need to recompile with libffdk_aac
 * https://github.com/carlfk/voctomix-outcasts 
+* nice info on how to install on Debian stable: https://veronneau.org/blog/2016-06-28/
