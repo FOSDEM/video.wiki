@@ -10,4 +10,6 @@ https://github.com/videojs/videojs-contrib-hls
 ## Common problems
 ### Crossdomain requests
 crossdomain.xml
-See https://www.adobe.com/devnet/adobe-media-server/articles/cross-domain-xml-for-streaming.html .
+See:
+ * https://www.adobe.com/devnet/adobe-media-server/articles/cross-domain-xml-for-streaming.html
+ * https://github.com/clappr/clappr/issues/494
