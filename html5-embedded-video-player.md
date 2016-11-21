@@ -6,3 +6,8 @@ https://github.com/clappr/clappr/blob/master/doc/SUPPORTED_FORMATS.md
 Vasil has had positive experiences with https://github.com/dailymotion/hls.js and derivatives.
 
 https://github.com/videojs/videojs-contrib-hls
+
+## Common problems
+### Crossdomain requests
+crossdomain.xml
+See https://www.adobe.com/devnet/adobe-media-server/articles/cross-domain-xml-for-streaming.html .
