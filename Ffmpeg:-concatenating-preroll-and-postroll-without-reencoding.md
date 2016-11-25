@@ -32,6 +32,8 @@ Close, but no cigar. This produces a garbled file, if it doesn't barf out with c
 You probably want to have a closer look at `ffprobe` and `mediainfo`, two interesting a/v media file diagnostic tools.
 The encoding profiles are not close enough together. A diff of the output of these, and a closer look at the specific codec settings used to encode them might help.
 
+Great help from furq on irc.freenode.net#ffmpeg , as alway. This time, he suggested using `ffprobe -show_streams <filename.mp4>`.
+
 ## Reading materials
 https://trac.ffmpeg.org/wiki/Create%20a%20video%20slideshow%20from%20images#Usingasingleimageasaninput
 http://stackoverflow.com/questions/12368151/adding-silent-audio-to-mov-in-ffmpeg
