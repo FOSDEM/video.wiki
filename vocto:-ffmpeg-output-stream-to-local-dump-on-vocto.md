@@ -1,0 +1,1 @@
+https://trac.ffmpeg.org/wiki/Creating%20multiple%20outputs#Teepseudo-muxer
