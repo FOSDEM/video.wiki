@@ -44,6 +44,8 @@ for m in *.ts; do echo file "$m" >> concat.txt; done
 ffmpeg -f concat -i concat.txt -c copy out.ts
 </pre>
 
+On a somewhat recent ssd, a one hour presentation can be processed in under 15 seconds, with neglegible cpu time. It does not require setting up an empty audio stream for the image either. Only disadvantage is the need for temporary files, but as this is a short lived process, that should only be a minor problem. 
+
 ## Debugging and troubleshooting
 You probably want to have a closer look at `ffprobe` and `mediainfo`, two interesting a/v media file diagnostic tools.
 The encoding profiles are not close enough together. A diff of the output of these, and a closer look at the specific codec settings used to encode them might help.
