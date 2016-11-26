@@ -12,7 +12,7 @@ ffmpeg -f lavfi -i anullsrc=channel_layout=stereo:sample_rate=44100 -i postroll.
 
 We now have a h264 video stream and a silent aac audio stream.
 
-## Concatenate the files
+## Concatenate the files, attempt #1
 Let's create a job file that lists files to be concatenated:
 <pre>
 ffconcat version 1.0
@@ -27,6 +27,22 @@ Now let's run the concatenation job:
 <pre>ffmpeg -f concat -i files.txt -c copy output.mp4</pre>
 
 Close, but no cigar. This produces a garbled file, if it doesn't barf out with complaints.
+
+## Attempt 2: go through mpeg ts format
+Starting from the mp4 files:
+<pre>
+ffmpeg -i video.mp4 -c copy video.ts
+ffmpeg -i prerollsilentaudio.mp4 -c copy prerollsilentaudio.ts
+ffmpeg -i postrollsilentaudio.mp4 -c copy postrollsilentaudio.ts
+ffmpeg -f mpegts -i "concat:prerollsilentaudio.ts|video.ts|postrollsilentaudio.ts" -c copy -bsf:a aac_adtstoasc output.mp4
+</pre>
+
+...or starting from the image file:
+<pre>ffmpeg -loop 1 -i img.png -c:v libx264 -r 25 -frames:v 25 pre.ts
+ffmpeg -i video.mp4 -bsf:v h264_mp4toannexb -c copy video.ts
+for m in *.ts; do echo file "$m" >> concat.txt; done
+ffmpeg -f concat -i concat.txt -c copy out.ts
+</pre>
 
 ## Debugging and troubleshooting
 You probably want to have a closer look at `ffprobe` and `mediainfo`, two interesting a/v media file diagnostic tools.
