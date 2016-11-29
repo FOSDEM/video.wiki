@@ -18,10 +18,10 @@
 	* load fresh batteries in the microphones
 	* camera configuration
 	* microphone configuration
-	* installing cameras, testing
-		* 2 people teams each for AW, H, K, U   
-		* priority to Janson (Julien Detrooz?) and K1105 "Lafontaine"
-* 18:00 (?) per-room installation of everything
+* 16:00 per-room installation
+	* central monitoring & overview: Vasil(?), Mark
+	* parallel 2 people teams each for AW, H, K, U
+	* priority to Janson (Julien Detrooz?) and K1105 "Lafontaine"
 * per-room equipment
 	* 1 presenter box
 	* 1 camera box
@@ -35,9 +35,8 @@
 	* 2 VGA cables (laptop->presenter box, presenter box->beamer)
 	* (OPTIONAL) 1 HDMI->VGA converter
 	* (OPTIONAL) 1 HDMI cable for the converter
-
-* Testing
-* Returning cameras
+* testing
+* return cameras to central storage
 * 21:00 time-we-should-be-done-by
 
 ## Saturday
