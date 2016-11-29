@@ -8,6 +8,8 @@
 
 ## Friday
 
+* 09:00 Camera and microphone pickup at budgetcam locations
+
 * 12:00 * arrival on site
         * arrival of boxes and cabling
 
