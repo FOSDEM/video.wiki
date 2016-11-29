@@ -2,9 +2,9 @@
 
 ## Before FOSDEM
 
-* Prepare BOM per room
-* Setup boxes
-* Setup vocto
+* prepare BOM per room
+* setup boxes
+* setup vocto
 
 ## Friday
 
@@ -47,17 +47,17 @@
 * 09:10 Streaming start
 * 13:30 start replacing batteries
 * 18:30 END of the day
-* Copying recordings from the boxes
-* Moving cameras back to K
+* copy recordings from the boxes
+* move cameras back to secured storage
 
 ## Sunday
 
-* Start of the day: 08:30
-* Installing cameras, testing
-	* Priority to J
-* Streaming start: 09:40
-* 13:30 start replacing batteries
+* 08:30: install cameras
+	* testing
+	* priority: Janson, K1105 Lafontaine
+* 09:40: streaming start 
+* 13:30: start replacing batteries
 * 18:10 END of the day
-* Copying recordings from the boxes
-* Dismantling
-* 21:00 time-we-should-be-done-by
+	* copying recordings from the boxes
+	* dismantle
+* 20:00: video cleanup done
