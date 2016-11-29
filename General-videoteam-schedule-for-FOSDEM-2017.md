@@ -8,12 +8,12 @@
 
 ## Friday
 
-* 09:00 camera and microphone pickup at 3 rental company sites (Seb, Egb)
+* 09:00 camera and microphone pickup at 3 rental company sites: Seb, Egb
 * 12:00 arrival
-	* arrival on site: 6 ppl (Mark, Vasil+ 4 .bg)
+	* arrival on site: 6 ppl: Mark, Vasil+ 4 .bg
 	* arrival of flight cases (boxes and cabling)
 	* arrival of vocto boxes
-	* install vocto boxes
+	* install vocto boxes: Gerry, Mark, Vasil
 * 15:00 arrival of cameras and microphones
 	* load fresh batteries in the microphones
 	* camera configuration
