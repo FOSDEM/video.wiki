@@ -18,6 +18,20 @@
 * Loading fresh batteries in the microphones
 
 * 14:00 (?) Per-room installation of everything
+
+* per-room equipment
+	* 1 presenter box
+	* 1 camera box
+	* 1 camera with power supply
+	* 1 hdmi cable (camera->box)
+	* 1 XLR cable (microphone->camera)
+	* 1 set of sennheiser transmitter+receiver, lapel microphone
+	* 2 3.5->6.4 jack converters
+	* 1 3.5->3.5 audio cable (presenter laptop->box)
+	* 2 VGA cables (laptop->presenter box, presenter box->beamer)
+	* (OPTIONAL) 1 HDMI->VGA converter
+	* (OPTIONAL) 1 HDMI cable for the converter
+
 * Testing
 * Returning cameras
 * 20:00 time-we-should-be-done-by
