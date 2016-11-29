@@ -8,16 +8,15 @@
 
 ## Friday
 
-* 09:00 Camera and microphone pickup at budgetcam locations
+* 09:00 camera and microphone pickup at budgetcam locations (Seb, Egb)
 * 12:00 arrival
-	* arrival on site: Mark, Vasil+ 4 .bg
+	* arrival on site: 6 ppl (Mark, Vasil+ 4 .bg)
 	* arrival of flight cases (boxes and cabling)
 * 15:00 arrival of cameras and microphones
 	* load fresh batteries in the microphones
 	* camera configuration
 	* microphone configuration
-* 18:00 (?) Per-room installation of everything
-
+* 18:00 (?) per-room installation of everything
 * per-room equipment
 	* 1 presenter box
 	* 1 camera box
