@@ -10,10 +10,11 @@
 
 * 09:00 Camera and microphone pickup at budgetcam locations
 
-* 12:00 * arrival on site
+* 12:00 arrival
+        * arrival on site
         * arrival of boxes and cabling
 
-* 15:00 (?) arrival of cameras and microphones
+* 15:00 arrival of cameras and microphones
 
 * Loading fresh batteries in the microphones
 * Camera configuration
