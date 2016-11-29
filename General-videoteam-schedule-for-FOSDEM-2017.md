@@ -8,12 +8,10 @@
 
 ## Friday
 
-* 12:00 * Arrival on site
+* 12:00 * arrival on site
+        * arrival of boxes and cabling
 
-* 16:00 (?) Arrival of the equipment:
-	* Cameras
-	* Boxes and cabling
-	* Microphones
+* 17:00 (?) arrival of cameras and microphones
 
 * Loading fresh batteries in the microphones
 * Camera configuration
