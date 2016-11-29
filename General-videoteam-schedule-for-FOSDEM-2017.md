@@ -42,9 +42,10 @@
 
 ## Saturday
 
-* 08:20 Start of the day
+* 08:00 Start of the day
 * Installing cameras, testing
-	* Priority to J
+	* 2 people teams each for AW, H, K, U   
+	* priority to Janson (Julien Detrooz?) and K1104 "Lafontaine"
 * 09:10 Streaming start
 * 13:30 start replacing batteries
 * 18:30 END of the day
