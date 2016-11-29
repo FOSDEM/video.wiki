@@ -15,7 +15,7 @@
 	* arrival of vocto boxes
 	* install vocto boxes: Gerry, Mark, Vasil
 * 15:00 arrival of cameras and microphones
-	* load fresh batteries in the microphones
+	* load fresh audio batteries
 	* camera configuration
 	* microphone configuration
 * 16:00 per-room installation
@@ -43,12 +43,12 @@
 * 08:00 installing cameras, testing
 	* 2 people teams each for AW, H, K, U   
 	* priority to Janson (Julien Detrooz?) and K1105 "Lafontaine"
-* 09:10 Streaming start
+* 09:10 start streaming
 * 13:30 start replacing batteries
-* 18:30 END of the day
-* copy recordings from the boxes
-* move cameras back to secured storage
-
+* 18:30 END of the day:
+	* copy recordings from the boxes
+	* move cameras back to secured storage
+	* replace audio batteries
 ## Sunday
 
 * 08:30: install cameras
