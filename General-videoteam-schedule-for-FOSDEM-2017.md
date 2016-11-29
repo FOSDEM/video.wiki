@@ -11,7 +11,7 @@
 * 12:00 * arrival on site
         * arrival of boxes and cabling
 
-* 17:00 (?) arrival of cameras and microphones
+* 15:00 (?) arrival of cameras and microphones
 
 * Loading fresh batteries in the microphones
 * Camera configuration
