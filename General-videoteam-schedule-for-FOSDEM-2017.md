@@ -25,6 +25,7 @@
 	* 1 presenter box
 	* 1 camera box
 	* 1 camera with power supply
+	* 1 tripod
 	* 1 hdmi cable (camera->box)
 	* 1 XLR cable (microphone->camera)
 	* 1 set of sennheiser transmitter+receiver, lapel microphone
