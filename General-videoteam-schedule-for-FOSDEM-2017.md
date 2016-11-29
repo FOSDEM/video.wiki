@@ -8,7 +8,7 @@
 
 ## Friday
 
-* 09:00 camera and microphone pickup at budgetcam locations (Seb, Egb)
+* 09:00 camera and microphone pickup at 3 rental company sites (Seb, Egb)
 * 12:00 arrival
 	* arrival on site: 6 ppl (Mark, Vasil+ 4 .bg)
 	* arrival of flight cases (boxes and cabling)
