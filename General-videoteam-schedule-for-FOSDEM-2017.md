@@ -10,14 +10,16 @@
 
 * 12:00 * Arrival on site
 
-* 12:00 (?) Arrival of the equipment:
+* 16:00 (?) Arrival of the equipment:
 	* Cameras
 	* Boxes and cabling
 	* Microphones
 
 * Loading fresh batteries in the microphones
+* Camera configuration
+* Microphone configuration
 
-* 14:00 (?) Per-room installation of everything
+* 18:00 (?) Per-room installation of everything
 
 * per-room equipment
 	* 1 presenter box
@@ -34,7 +36,7 @@
 
 * Testing
 * Returning cameras
-* 20:00 time-we-should-be-done-by
+* 21:00 time-we-should-be-done-by
 
 ## Saturday
 
