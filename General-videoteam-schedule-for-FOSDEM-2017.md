@@ -8,7 +8,7 @@
 
 ## Friday
 
-* 12:00 (?) Arrival on site
+* 12:00 * Arrival on site
 
 * 12:00 (?) Arrival of the equipment:
 	* Cameras
