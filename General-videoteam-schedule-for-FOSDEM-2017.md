@@ -18,6 +18,9 @@
 	* load fresh batteries in the microphones
 	* camera configuration
 	* microphone configuration
+	* installing cameras, testing
+		* 2 people teams each for AW, H, K, U   
+		* priority to Janson (Julien Detrooz?) and K1105 "Lafontaine"
 * 18:00 (?) per-room installation of everything
 * per-room equipment
 	* 1 presenter box
@@ -39,10 +42,9 @@
 
 ## Saturday
 
-* 08:00 Start of the day
-* Installing cameras, testing
+* 08:00 installing cameras, testing
 	* 2 people teams each for AW, H, K, U   
-	* priority to Janson (Julien Detrooz?) and K1104 "Lafontaine"
+	* priority to Janson (Julien Detrooz?) and K1105 "Lafontaine"
 * 09:10 Streaming start
 * 13:30 start replacing batteries
 * 18:30 END of the day
