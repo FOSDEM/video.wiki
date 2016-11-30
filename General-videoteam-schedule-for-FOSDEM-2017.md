@@ -21,6 +21,7 @@
 * 16:00 per-room installation
 	* central monitoring & overview: Vasil(?), Mark
 	* parallel 2 people teams each for Janson&Lafontaine (priority), AW, H, K, U
+		* 6 sets of walkies (one per team)
 * per-room equipment
 	* 1 presenter box
 	* 1 camera box
