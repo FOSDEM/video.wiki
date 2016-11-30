@@ -47,6 +47,7 @@
 * 13:30 start replacing batteries
 * 18:30 END of the day:
 	* copy recordings from the boxes
+	* remotely switch off the boxes
 	* move cameras back to secured storage
 	* replace audio batteries
 ## Sunday
@@ -58,5 +59,6 @@
 * 13:30: start replacing batteries
 * 18:10 END of the day
 	* copying recordings from the boxes
+	* remotely switch off the boxes
 	* dismantle
 * 20:00: video cleanup done
