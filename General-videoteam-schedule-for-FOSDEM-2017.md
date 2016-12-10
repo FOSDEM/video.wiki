@@ -5,6 +5,10 @@
 * prepare BOM per room
 * setup boxes
 * setup vocto
+* prepare briefs for
+	* devroom managers
+	* volunteers
+	* speakers
 
 ## Friday
 
@@ -13,7 +17,7 @@
 	* arrival on site: 6 ppl: Mark, Vasil+ 4 .bg
 	* arrival of flight cases (boxes and cabling)
 	* arrival of vocto boxes
-	* install vocto boxes: Gerry, Mark, Vasil
+	* physically install vocto boxes: Gerry, Mark, Vasil
 * 15:00 arrival of cameras and microphones
 	* load fresh audio batteries
 	* camera configuration
@@ -35,6 +39,7 @@
 	* 2 VGA cables (laptop->presenter box, presenter box->beamer)
 	* (OPTIONAL) 1 HDMI->VGA converter
 	* (OPTIONAL) 1 HDMI cable for the converter
+* 19:00 explanations to devroom managers with demonstrations
 * testing
 * return cameras to central storage
 * 21:00 time-we-should-be-done-by
@@ -51,6 +56,7 @@
 	* remotely switch off the boxes
 	* move cameras back to secured storage
 	* replace audio batteries
+
 ## Sunday
 
 * 08:30: install cameras
