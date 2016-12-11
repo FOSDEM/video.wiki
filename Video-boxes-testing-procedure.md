@@ -1,6 +1,8 @@
 # Testing procedure for video boxes
 
-## Required hardware
+## You will need
+* wired ethernet (bridge?)
+* dhcp server
 * allen keys (size?)
 * laptop with wired ethernet
 * vga source
@@ -12,6 +14,7 @@
 * Open cover.
 * Remove SD card.
 * Install configuration SD card. Keep cover open.
+* Connect network cable.
 * Boot. The ssd gets cleaned up, and the machine boots properly.
 * Find out MAC address:
   * Check builtin lcd.
@@ -29,3 +32,5 @@
 * Shut down the video box.
 * Remove the configuration SD card.
 * Insert a preflashed production SD card.
+* Close the box.
+* Reboot it
