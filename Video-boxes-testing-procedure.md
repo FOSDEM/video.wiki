@@ -1,6 +1,6 @@
 # Testing procedure for video boxes
 
-## You will need
+## You will need/preparations
 * wired ethernet (bridge?)
 * dhcp server
 * allen keys (size?)
@@ -10,9 +10,13 @@
 * (optional) hdmi to vga converter
 * power strip
 
+* Wire laptop to switch. 
+* Set up camera.
+
 ## Testing procedure
 * Open cover.
 * Remove SD card.
+* Start flashing removed SD card.
 * Install nuke SD card. Keep cover open.
 * Connect network cable.
 * Boot. The ssd gets cleaned up, and the machine boots properly.
