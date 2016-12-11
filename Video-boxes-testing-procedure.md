@@ -2,8 +2,13 @@
 
 ## Required hardware
 * allen keys (size?)
-* laptop with wired ethernet, vga and hdmi
+* laptop with wired ethernet
+* vga source
+* hdmi source
+* (optional) hdmi to vga converter
+* power strip
 
+## Testing procedure
 * Open cover.
 * Remove SD card.
 * Install preflashed SD card. Keep cover open.
