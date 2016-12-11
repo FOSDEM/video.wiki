@@ -13,7 +13,7 @@
 ## Testing procedure
 * Open cover.
 * Remove SD card.
-* Install configuration SD card. Keep cover open.
+* Install nuke SD card. Keep cover open.
 * Connect network cable.
 * Boot. The ssd gets cleaned up, and the machine boots properly.
 * Find out MAC address:
