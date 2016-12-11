@@ -11,8 +11,8 @@
 ## Testing procedure
 * Open cover.
 * Remove SD card.
-* Install preflashed SD card. Keep cover open.
-* Boot.
+* Install configuration SD card. Keep cover open.
+* Boot. The ssd gets cleaned up, and the machine boots properly.
 * Find out MAC address:
   * Check builtin lcd.
   * If needed, check dhcp server leases table.
@@ -26,4 +26,6 @@
 * Check udp multicast output stream:
   * any output at all?
   * audio output
-  * 
+* Shut down the video box.
+* Remove the configuration SD card.
+* Insert a preflashed production SD card.
