@@ -23,4 +23,7 @@
   * audio through
   * vga through (requires screen with vga in)
 * Check scaler setting: 720p50.
-* Check udp multicast output stream.
+* Check udp multicast output stream:
+  * any output at all?
+  * audio output
+  * 
