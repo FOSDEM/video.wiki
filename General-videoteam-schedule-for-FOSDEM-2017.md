@@ -14,11 +14,10 @@
 
 * 09:00 camera and microphone pickup at 3 rental company sites: Seb, Egb
 * 09:00 start flashing boxes in K.1105
-* 12:00 arrival
-	* arrival on site: 6 ppl: Mark, Vasil+ 4 .bg
+	* arrival on site: 6 ppl: Mark, Vasil+ 4-6 .bg + otheres
 	* arrival of flight cases (boxes and cabling)
 	* arrival of vocto boxes
-	* physically install vocto boxes: Gerry, Mark, Vasil
+	* ansible push to all vocto boxes
 * 15:00 arrival of cameras and microphones
 	* load fresh audio batteries
 	* camera configuration
