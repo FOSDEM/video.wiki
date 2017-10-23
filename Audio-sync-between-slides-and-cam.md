@@ -1,0 +1,1 @@
+Embedding ntp synced wall clock time in the mpeg ts streams coming out of individual video boxes. Is that even possible? Would it enable us to get sync reliably below ~100ms?
