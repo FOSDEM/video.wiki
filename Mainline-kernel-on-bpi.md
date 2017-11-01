@@ -44,5 +44,10 @@ http://linux-sunxi.org/Display
 
 LeMaker wiki with information about the LCD: http://wiki.lemaker.org/BananaPro/Pi:LCD_Module
 
+## U-Boot tips
+env print
+setenv <envname> <foo>
+saveenv
+
 ## Random hint
 To generate a boot.scr from a plaintext file, run "mkimage -T script -A arm -d /srv/tftp/didaily/boot.scr.plaintext /srv/tftp/didaily/boot.scr"
