@@ -39,6 +39,9 @@ root@debian:~# dmesg|grep -B5 -A5 fb
 Boot into uboot. Toggle the backlight:
 <pre>gpio toggle PB2</pre>
 
+U-boot itself will only show its stdout on hdmi or serial:
+https://linux-sunxi.org/Mainline_U-boot#FB_console
+
 Have a look at the u-boot video config environment variables:
 https://github.com/u-boot/u-boot/blob/master/doc/README.video
 
