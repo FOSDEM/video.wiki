@@ -37,7 +37,8 @@ root@debian:~# dmesg|grep -B5 -A5 fb
 Boot into uboot. Toggle the backlight:
 <pre>gpio toggle PB2</pre>
 
-
+Have a look at the u-boot video config environment variables:
+https://github.com/u-boot/u-boot/blob/master/doc/README.video
 
 ## Random hint
 To generate a boot.scr from a plaintext file, run "mkimage -T script -A arm -d /srv/tftp/didaily/boot.scr.plaintext /srv/tftp/didaily/boot.scr"
