@@ -46,6 +46,8 @@ LeMaker wiki with information about the LCD: http://wiki.lemaker.org/BananaPro/P
 
 https://forum.armbian.com/topic/4138-migrating-bananapi-to-mainline-kernel/
 
+https://forum.armbian.com/topic/1905-enabling-lcd-in-u-boot-kernel-472/
+
 ## U-Boot tips
 env print
 setenv <envname> <foo>
