@@ -40,6 +40,11 @@ Boot into uboot. Toggle the backlight:
 Have a look at the u-boot video config environment variables:
 https://github.com/u-boot/u-boot/blob/master/doc/README.video
 
+...and at the compile time variables:
+https://github.com/u-boot/u-boot/blob/master/arch/arm/mach-sunxi/Kconfig
+
+http://linux-sunxi.org/LCD
+
 http://linux-sunxi.org/Display
 
 LeMaker wiki with information about the LCD: http://wiki.lemaker.org/BananaPro/Pi:LCD_Module
