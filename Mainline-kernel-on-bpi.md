@@ -25,8 +25,19 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
 <pre>dd bs=1k seek=8 if=u-boot-sunxi-with-spl.bin of=/dev/mmcblk0</pre>
 
 ## Trobuleshooting
+Check dmesg:
+<pre>
+root@debian:~# dmesg|grep -B5 -A5 fb
+[    0.205060] simple-framebuffer 7f817000.framebuffer: framebuffer at 0x7f817000, 0x7e9000 bytes, mapped to 0xf0900000
+[    0.205074] simple-framebuffer 7f817000.framebuffer: format=x8r8g8b8, mode=1920x1080x32, linelength=7680
+[    0.242054] Console: switching to colour frame buffer device 240x67
+[    0.277806] simple-framebuffer 7f817000.framebuffer: fb0: simplefb registered!
+</pre>
+
 Boot into uboot. Toggle the backlight:
 <pre>gpio toggle PB2</pre>
+
+
 
 ## Random hint
 To generate a boot.scr from a plaintext file, run "mkimage -T script -A arm -d /srv/tftp/didaily/boot.scr.plaintext /srv/tftp/didaily/boot.scr"
