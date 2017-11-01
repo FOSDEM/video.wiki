@@ -47,6 +47,9 @@ http://linux-sunxi.org/LCD
 
 http://linux-sunxi.org/Display
 
+Potentially relevant recent changes to the U-Boot video code:
+https://github.com/u-boot/u-boot/commits/master/arch/arm/mach-sunxi/Kconfig
+
 LeMaker wiki with information about the LCD: http://wiki.lemaker.org/BananaPro/Pi:LCD_Module
 
 https://forum.armbian.com/topic/4138-migrating-bananapi-to-mainline-kernel/
