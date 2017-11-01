@@ -14,4 +14,4 @@ CONFIG_VIDEO_LCD_BL_PWM="PB2"
 * Clone u-boot from git:
 <pre>git clone git://git.denx.de/u-boot.git</pre>
 * Install essential dependencies (arm cross compile tools and more):
-<pre>apt-get install crossbuild-essential-armhf gcc-arm-linux-gnueabihf libfdt-dev</pre>
+<pre>apt-get install crossbuild-essential-armhf gcc-arm-linux-gnueabihf libfdt-dev swig libpython-dev</pre>
