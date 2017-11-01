@@ -5,3 +5,9 @@
 * Tell u-boot to use the hdmi output as the default display instead of the serial console: <pre>setenv console tty0; saveenv; reset</pre>
 * Make sure to use the most recent version of the installer to avoid missing crucial udebs (kernel modules for storage ...). Hint: uname -r inside the installer...
 * LCD. Drm not released yet as of 20171101, coming in 4.15. Use simplefb. See http://linux-sunxi.org/LCD .
+U-boot config:<pre>
+CONFIG_VIDEO_LCD_MODE="x:320,y:240,depth:24,pclk_khz:7000,le:38,ri:20,up:15,lo:4,hs:30,vs:3,sync:3,vmode:0"
+CONFIG_VIDEO_LCD_POWER="PH12"
+CONFIG_VIDEO_LCD_BL_EN="PH8"
+CONFIG_VIDEO_LCD_BL_PWM="PB2"
+</pre>
