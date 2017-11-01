@@ -42,5 +42,7 @@ https://github.com/u-boot/u-boot/blob/master/doc/README.video
 
 http://linux-sunxi.org/Display
 
+LeMaker wiki with information about the LCD: http://wiki.lemaker.org/BananaPro/Pi:LCD_Module
+
 ## Random hint
 To generate a boot.scr from a plaintext file, run "mkimage -T script -A arm -d /srv/tftp/didaily/boot.scr.plaintext /srv/tftp/didaily/boot.scr"
