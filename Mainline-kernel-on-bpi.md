@@ -15,3 +15,15 @@ CONFIG_VIDEO_LCD_BL_PWM="PB2"
 <pre>git clone git://git.denx.de/u-boot.git</pre>
 * Install essential dependencies (arm cross compile tools and more):
 <pre>apt-get install crossbuild-essential-armhf gcc-arm-linux-gnueabihf libfdt-dev swig libpython-dev</pre>
+* Add the relevant lcd config from above to configs/Bananapi_defconfig
+* Compile u-boot:
+<pre>
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- Bananapi_defconfig
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
+</pre>
+* Install it onto the SD card:
+<pre>dd bs=1k seek=8 if=u-boot-sunxi-with-spl.bin of=/dev/mmcblk0</pre>
+
+
+## Random hint
+To generate a boot.scr from a plaintext file, run "mkimage -T script -A arm -d /srv/tftp/didaily/boot.scr.plaintext /srv/tftp/didaily/boot.scr"
