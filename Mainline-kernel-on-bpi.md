@@ -64,6 +64,8 @@ root@debian:~# dmesg|grep -B5 -A5 fb
 
 Clearly, the kernel sees the device. Does this mean our lcd is working, just not active? Do we still need extra kernel bootargs or other changes?
 
+TODO:<pre>root@debiab:~# cat /sys/class/graphics/fb0/modes</pre> might give useful feedback!
+
 ## Troubleshooting
 ### U-boot
 * Boot into u-boot. At least Gpio toggling the LCD backlight on/off works:
