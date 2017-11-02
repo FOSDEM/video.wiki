@@ -81,6 +81,8 @@ U:320x240p-65</pre>
 https://github.com/u-boot/u-boot/commits/master/arch/arm/mach-sunxi/Kconfig
 TODO: It might make sense to use the Debian source package u-boot instead of git master...
 
+* http://linux-sunxi.org/Mainline_Kernel_Howto#simplefb says "Don't forget to change your console in your boot.cmd/boot.scr to console=tty1 to enable the simple framebuffer driver."
+
 * To generate a u-boot boot.scr from a plaintext file, run "mkimage -T script -A arm -d /srv/tftp/didaily/boot.scr.plaintext /srv/tftp/didaily/boot.scr"
 
 * Useful commands:
