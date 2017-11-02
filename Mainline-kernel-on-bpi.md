@@ -64,11 +64,12 @@ Clearly, the kernel sees the device. Does this mean our lcd is working, just not
 
 ## Troubleshooting
 ### U-boot
-* Boot into uboot. Gpio toggling the LCD backlight on/off works:
+* Boot into u-boot. At least Gpio toggling the LCD backlight on/off works:
 <pre>gpio toggle PB2</pre>
 
 * Potentially relevant recent changes to the U-Boot video code?
 https://github.com/u-boot/u-boot/commits/master/arch/arm/mach-sunxi/Kconfig
+TODO: It might make sense to use the Debian source package u-boot instead of git master...
 
 * To generate a u-boot boot.scr from a plaintext file, run "mkimage -T script -A arm -d /srv/tftp/didaily/boot.scr.plaintext /srv/tftp/didaily/boot.scr"
 
