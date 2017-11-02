@@ -23,21 +23,18 @@
 * Make sure to use the most recent version of the installer to avoid missing crucial udebs (kernel modules for storage!). Hint: uname -r inside the installer...
 * Flash it:<pre>time zcat firmware.BananaPi.img.gz partition.img.gz > /dev/mmcblk0</pre>
 
-## U-Boot
-* Interrupt u-boot from debian installer by pressing a key
-* Tell u-boot to use the hdmi output as the default display instead of the serial console: <pre>setenv console tty0; saveenv; reset</pre>
-* LCD. Drm not released yet as of 20171101, coming in 4.15. Use simplefb. See http://linux-sunxi.org/LCD .
-U-boot build config:<pre>
+## Building a custom u-boot
+* Install essential dependencies (arm cross compile tools and more):
+<pre>apt-get install crossbuild-essential-armhf gcc-arm-linux-gnueabihf libfdt-dev swig libpython-dev</pre>
+* Clone u-boot from git:
+<pre>git clone git://git.denx.de/u-boot.git</pre>
+* Add the relevant lcd config from above to configs/Bananapi_defconfig. Got this from http://linux-sunxi.org/LCD :
+<pre>
 CONFIG_VIDEO_LCD_MODE="x:320,y:240,depth:24,pclk_khz:7000,le:38,ri:20,up:15,lo:4,hs:30,vs:3,sync:3,vmode:0"
 CONFIG_VIDEO_LCD_POWER="PH12"
 CONFIG_VIDEO_LCD_BL_EN="PH8"
 CONFIG_VIDEO_LCD_BL_PWM="PB2"
 </pre>
-* Clone u-boot from git:
-<pre>git clone git://git.denx.de/u-boot.git</pre>
-* Install essential dependencies (arm cross compile tools and more):
-<pre>apt-get install crossbuild-essential-armhf gcc-arm-linux-gnueabihf libfdt-dev swig libpython-dev</pre>
-* Add the relevant lcd config from above to configs/Bananapi_defconfig
 * Compile u-boot:
 <pre>
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- Bananapi_defconfig
@@ -46,8 +43,16 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
 * Install it onto the SD card:
 <pre>dd bs=1k seek=8 if=u-boot-sunxi-with-spl.bin of=/dev/mmcblk0</pre>
 
-## Trobuleshooting
-Check dmesg:
+## Running u-boot
+* U-boot output seems to be either serial or hdmi (confusingly called "vga" in the u-boot config.
+* For testing, it is really best to use an usbserial thingie to plug into the JTAG connector. Tricky interactions where default output to HDMI instead of LCD might catch you otherwise...
+* (not recommended) If you really have no usbserial to plug into the JTAG connector available, tell u-boot to use the hdmi output as the default display instead of the serial console:
+  * Interrupt u-boot from debian installer by pressing a key
+  * Permanently set the "console" environment variable to first screen (tty0) as opposed to serial (ttyS0) <pre>setenv console tty0; saveenv; reset</pre>
+
+
+## Troubleshooting
+Check dmesg after booting the linux kernel:
 <pre>
 root@debian:~# dmesg|grep -B5 -A5 fb
 [    0.205060] simple-framebuffer 7f817000.framebuffer: framebuffer at 0x7f817000, 0x7e9000 bytes, mapped to 0xf0900000
