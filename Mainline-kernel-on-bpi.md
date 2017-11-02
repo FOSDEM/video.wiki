@@ -8,6 +8,7 @@
     * original author: Luc Verhaegen, Hans de Goede (https://github.com/jwrdegoede)
     * simplest framebuffer driver
     * upstream in mainline already, present in Debian Stretch kernels too
+    * recent (4.15) kernel work by icenowy, signed off by Maxime Ripard (irc.freenode.net#linux-sunxi icenowy)
   * fbtft
     * original author: Noralf Trønnes
     * precursor to a proper drm driver that will appear in 4.15
