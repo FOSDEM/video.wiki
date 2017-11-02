@@ -53,13 +53,13 @@ console=ttyS0,115200</pre>
   * Permanently set the "console" environment variable to first screen (tty0) as opposed to serial (ttyS0) <pre>setenv console tty0; saveenv; reset</pre>
 
 ### Let's see what the kernel says
-* Check dmesg after booting the linux kernel:
+* Check dmesg after booting the linux kernel while using the serial console:
 <pre>
 root@debian:~# dmesg|grep -B5 -A5 fb
-[    0.205060] simple-framebuffer 7f817000.framebuffer: framebuffer at 0x7f817000, 0x7e9000 bytes, mapped to 0xf0900000
-[    0.205074] simple-framebuffer 7f817000.framebuffer: format=x8r8g8b8, mode=1920x1080x32, linelength=7680
-[    0.242054] Console: switching to colour frame buffer device 240x67
-[    0.277806] simple-framebuffer 7f817000.framebuffer: fb0: simplefb registered!
+[    0.203286] simple-framebuffer 7ffb5000.framebuffer: framebuffer at 0x7ffb5000, 0x4b000 bytes, mapped to 0xf0900000
+[    0.203300] simple-framebuffer 7ffb5000.framebuffer: format=x8r8g8b8, mode=320x240x32, linelength=1280
+[    0.205674] Console: switching to colour frame buffer device 40x30
+[    0.207085] simple-framebuffer 7ffb5000.framebuffer: fb0: simplefb registered!
 </pre>
 
 Clearly, the kernel sees the device. Does this mean our lcd is working, just not active? Do we still need extra kernel bootargs or other changes?
