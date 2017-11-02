@@ -44,7 +44,7 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
 <pre>dd bs=1k seek=8 if=u-boot-sunxi-with-spl.bin of=/dev/mmcblk0</pre>
 
 ## Running u-boot
-* U-boot output seems to be either serial or hdmi (confusingly called "vga" in the u-boot config.
+* U-boot output seems to be either serial or hdmi (confusingly called "vga" in the u-boot config). See https://linux-sunxi.org/Mainline_U-boot#FB_console.
 * For testing, it is really best to use an usbserial thingie to plug into the JTAG connector. Tricky interactions where default output to HDMI instead of LCD might catch you otherwise...
 * (not recommended) If you really have no usbserial to plug into the JTAG connector available, tell u-boot to use the hdmi output as the default display instead of the serial console:
   * Interrupt u-boot from debian installer by pressing a key
@@ -52,7 +52,24 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
 
 
 ## Troubleshooting
-Check dmesg after booting the linux kernel:
+### U-boot
+* Boot into uboot. Gpio toggling the LCD backlight on/off works:
+<pre>gpio toggle PB2</pre>
+
+* Potentially relevant recent changes to the U-Boot video code?
+https://github.com/u-boot/u-boot/commits/master/arch/arm/mach-sunxi/Kconfig
+
+* To generate a u-boot boot.scr from a plaintext file, run "mkimage -T script -A arm -d /srv/tftp/didaily/boot.scr.plaintext /srv/tftp/didaily/boot.scr"
+
+* Useful commands:
+<pre>env print
+setenv
+saveenv
+bootargs
+</pre>
+
+### Kernel
+* Check dmesg after booting the linux kernel:
 <pre>
 root@debian:~# dmesg|grep -B5 -A5 fb
 [    0.205060] simple-framebuffer 7f817000.framebuffer: framebuffer at 0x7f817000, 0x7e9000 bytes, mapped to 0xf0900000
@@ -61,40 +78,22 @@ root@debian:~# dmesg|grep -B5 -A5 fb
 [    0.277806] simple-framebuffer 7f817000.framebuffer: fb0: simplefb registered!
 </pre>
 
-Boot into uboot. Toggle the backlight:
-<pre>gpio toggle PB2</pre>
-
-U-boot itself will only show its stdout on hdmi or serial:
-https://linux-sunxi.org/Mainline_U-boot#FB_console
-
-Have a look at the u-boot video config environment variables:
+## Reading materials
+* u-boot video config environment variables:
 https://github.com/u-boot/u-boot/blob/master/doc/README.video
 
-...and at the compile time variables:
+* u-boot compile time variables:
 https://github.com/u-boot/u-boot/blob/master/arch/arm/mach-sunxi/Kconfig
 
-http://linux-sunxi.org/LCD
+### Linux-sunxi.org
+* http://linux-sunxi.org/LCD
+* http://linux-sunxi.org/Display
 
-http://linux-sunxi.org/Display
+### Lemaker 3.5" LCD specs
+http://wiki.lemaker.org/BananaPro/Pi:LCD_Module
 
-Potentially relevant recent changes to the U-Boot video code:
-https://github.com/u-boot/u-boot/commits/master/arch/arm/mach-sunxi/Kconfig
-
-LeMaker wiki with information about the LCD: http://wiki.lemaker.org/BananaPro/Pi:LCD_Module
-
-Armbian build scripts might contain some interesting info about the kernel bootargs:
+## Armbian
+* Armbian build scripts might contain some interesting info about the kernel bootargs:
 https://github.com/armbian/build/blob/master/config/bootscripts/boot-sunxi.cmd
-
-https://forum.armbian.com/topic/4138-migrating-bananapi-to-mainline-kernel/
-
-https://forum.armbian.com/topic/1905-enabling-lcd-in-u-boot-kernel-472/
-
-## U-Boot tips
-env print
-setenv <envname> <foo>
-saveenv
-
-
-
-## Random hint
-To generate a boot.scr from a plaintext file, run "mkimage -T script -A arm -d /srv/tftp/didaily/boot.scr.plaintext /srv/tftp/didaily/boot.scr"
+* https://forum.armbian.com/topic/4138-migrating-bananapi-to-mainline-kernel/
+* https://forum.armbian.com/topic/1905-enabling-lcd-in-u-boot-kernel-472/
