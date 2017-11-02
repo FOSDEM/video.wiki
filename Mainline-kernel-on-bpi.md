@@ -40,13 +40,16 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
 <pre>dd bs=1k seek=8 if=u-boot-sunxi-with-spl.bin of=/dev/mmcblk0</pre>
 
 ### Serial console setup
-http://linux-sunxi.org/LeMaker_Banana_Pi#Adding_a_serial_port
+* http://linux-sunxi.org/LeMaker_Banana_Pi#Adding_a_serial_port
 
 ### Running u-boot
 * U-boot output seems to be either serial or hdmi (confusingly called "vga" in the u-boot config). See https://linux-sunxi.org/Mainline_U-boot#FB_console.
 * For testing, it is really best to use an usbserial thingie to plug into the JTAG connector. Tricky interactions where default output to HDMI instead of LCD might catch you otherwise...
 * (not recommended) If you really have no usbserial to plug into the JTAG connector available, tell u-boot to use the hdmi output as the default display instead of the serial console:
   * Interrupt u-boot from debian installer by pressing a key
+  * Check the default environment variable "console":
+<pre>=> env print console
+console=ttyS0,115200</pre>
   * Permanently set the "console" environment variable to first screen (tty0) as opposed to serial (ttyS0) <pre>setenv console tty0; saveenv; reset</pre>
 
 ### Let's see what the kernel says
