@@ -83,6 +83,10 @@ saveenv
 bootargs
 </pre>
 
+* TODO: Check CONFIG_VIDEO_LCD_BL_PWM_ACTIVE setting ?
+
+* TODO: Lots of stuff seems to be changing in both u-boot and recent kernels. Rebuild the u-boot source package from Debian.
+
 ## Reading materials
 * A _lot_ has been in flux the last few weeks in terms of LCD support on the banana pi. See for example https://groups.google.com/forum/#!topic/linux-sunxi/08dBSvih8W4 .
 
