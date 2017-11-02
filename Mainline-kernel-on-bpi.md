@@ -64,9 +64,11 @@ root@debian:~# dmesg|grep -B5 -A5 fb
 
 Clearly, the kernel sees the device. Does this mean our lcd is working, just not active? Do we still need extra kernel bootargs or other changes?
 
-* A look at the framebuffer properties might give useful feedback:
-<pre>root@debiab:~# cat /sys/class/graphics/fb0/modes</pre>
-This is how it looks on the sunxi kernel
+* A look at the framebuffer properties while using the serial console might give useful feedback:
+<pre>root@debian:~# cat /sys/class/graphics/fb0/modes 
+U:320x240p-0
+</pre>
+Compare to how it looks on the sunxi kernel:
 <pre>root@aw1125-slides:~# cat /sys/class/graphics/fb0/modes
 U:320x240p-65</pre>
 
