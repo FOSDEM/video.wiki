@@ -3,19 +3,14 @@
 * Build a u-boot with specific lcd configuration applied.
   * This is a necessary (and apparently sufficient) condition for the kernel to see the lcd device.
   * This is (it appears) not a sufficient condition for the actual lcd device being used. Might require fiddling with kernel bootargs in u-boot configuration.
-* Use either of:
-  * simplefb (strongly preferred)
+* Use simplefb:
     * original author: Luc Verhaegen, Hans de Goede (https://github.com/jwrdegoede)
     * simplest framebuffer driver
     * upstream in mainline already, present in Debian Stretch kernels too
     * recent (4.15) kernel work by icenowy, signed off by Maxime Ripard (irc.freenode.net#linux-sunxi icenowy)
-  * fbtft
-    * original author: Noralf Trønnes
-    * precursor to a proper drm driver that will appear in 4.15
-    * in staging, will never make it to mainline itself
-    * would require either armbian or a custom compiled kernel
-    * See https://github.com/notro/fbtft/wiki/Development
-    * possibly relevant patches in Armbian: https://github.com/armbian/build/blob/master/patch/kernel/sun7i-default/fbtft_for_older.patch
+    * Some portions based upon fbtft
+      * See https://github.com/notro/fbtft/wiki/Development
+      * possibly relevant patches in Armbian: https://github.com/armbian/build/blob/master/patch/kernel/sun7i-default/fbtft_for_older.patch
 
 ## Let's get the LCD to work
 ### Debian installer
