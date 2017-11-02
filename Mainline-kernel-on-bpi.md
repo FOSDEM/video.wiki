@@ -43,6 +43,9 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
 * Install it onto the SD card:
 <pre>dd bs=1k seek=8 if=u-boot-sunxi-with-spl.bin of=/dev/mmcblk0</pre>
 
+### Serial console setup
+http://linux-sunxi.org/LeMaker_Banana_Pi#Adding_a_serial_port
+
 ### Running u-boot
 * U-boot output seems to be either serial or hdmi (confusingly called "vga" in the u-boot config). See https://linux-sunxi.org/Mainline_U-boot#FB_console.
 * For testing, it is really best to use an usbserial thingie to plug into the JTAG connector. Tricky interactions where default output to HDMI instead of LCD might catch you otherwise...
