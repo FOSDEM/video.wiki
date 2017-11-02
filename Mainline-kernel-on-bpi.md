@@ -1,3 +1,23 @@
+## Executive summary
+* Get a vanilla Debian installer for arm.
+* Build a u-boot with specific lcd configuration applied.
+  * This is a necessary (and apparently sufficient) condition for the kernel to see the lcd device.
+  * This is (it appears) not a sufficient condition for the actual lcd device being used. Might require fiddling with kernel bootargs in u-boot configuration.
+* Use either of:
+ * simplefb (strongly preferred)
+  * original author: Hans de Goede
+  * simplest framebuffer driver
+  * upstream in mainline already, present in Debian Stretch kernels too
+ * fbtft
+  * original author: Noralf Trønnes
+  * precursor to a proper drm driver that will appear in 4.15
+  * in staging, will never make it to mainline itself
+  * would require either armbian or a custom compiled kernel
+  * See https://github.com/notro/fbtft/wiki/Development
+  * possibly relevant patches in Armbian: https://github.com/armbian/build/blob/master/patch/kernel/sun7i-default/fbtft_for_older.patch
+
+
+## Debian installer
 * Debian installer for stretch
 * Get it from https://www.debian.org/releases/stable/armhf/ch05s01.html.en#boot-installer-sd-image .
 * Flash it:<pre>time zcat firmware.BananaPi.img.gz partition.img.gz > /dev/mmcblk0</pre>
