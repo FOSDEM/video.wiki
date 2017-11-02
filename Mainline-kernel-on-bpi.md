@@ -84,6 +84,8 @@ bootargs
 </pre>
 
 ## Reading materials
+* A _lot_ has been in flux the last few weeks in terms of LCD support on the banana pi. See for example https://groups.google.com/forum/#!topic/linux-sunxi/08dBSvih8W4 .
+
 * u-boot video config environment variables:
 https://github.com/u-boot/u-boot/blob/master/doc/README.video
 
