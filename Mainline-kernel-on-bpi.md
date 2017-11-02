@@ -88,10 +88,13 @@ bootargs
 * TODO: Lots of stuff seems to be changing in both u-boot and recent kernels. Rebuild the u-boot source package from Debian.
 
 ## Reading materials
-* A _lot_ has been in flux the last few weeks in terms of LCD support on the banana pi. See for example https://groups.google.com/forum/#!topic/linux-sunxi/08dBSvih8W4 .
+* A _lot_ has been in flux the last few weeks in terms of LCD support on the banana pi, both at the u-boot and the kernel level. See:
+  * https://groups.google.com/forum/#!topic/linux-sunxi/08dBSvih8W4 .
+  * https://github.com/u-boot/u-boot
 
 * u-boot video config environment variables:
 https://github.com/u-boot/u-boot/blob/master/doc/README.video
+(These config names might not be up to date anymore with the move to CONFIG_VIDEO_SUNXI!)
 
 * u-boot compile time variables:
 https://github.com/u-boot/u-boot/blob/master/arch/arm/mach-sunxi/Kconfig
