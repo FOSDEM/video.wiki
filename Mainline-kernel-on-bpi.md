@@ -5,7 +5,7 @@
   * This is (it appears) not a sufficient condition for the actual lcd device being used. Might require fiddling with kernel bootargs in u-boot configuration.
 * Use either of:
   * simplefb (strongly preferred)
-    * original author: Hans de Goede
+    * original author: Hans de Goede, https://github.com/jwrdegoede
     * simplest framebuffer driver
     * upstream in mainline already, present in Debian Stretch kernels too
   * fbtft
