@@ -57,6 +57,9 @@ https://github.com/u-boot/u-boot/commits/master/arch/arm/mach-sunxi/Kconfig
 
 LeMaker wiki with information about the LCD: http://wiki.lemaker.org/BananaPro/Pi:LCD_Module
 
+Armbian build scripts might contain some interesting info about the kernel bootargs:
+https://github.com/armbian/build/blob/master/config/bootscripts/boot-sunxi.cmd
+
 https://forum.armbian.com/topic/4138-migrating-bananapi-to-mainline-kernel/
 
 https://forum.armbian.com/topic/1905-enabling-lcd-in-u-boot-kernel-472/
