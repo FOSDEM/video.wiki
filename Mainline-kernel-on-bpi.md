@@ -16,14 +16,14 @@
     * See https://github.com/notro/fbtft/wiki/Development
     * possibly relevant patches in Armbian: https://github.com/armbian/build/blob/master/patch/kernel/sun7i-default/fbtft_for_older.patch
 
-
-## Debian installer
+## Let's get the LCD to work
+### Debian installer
 * Debian installer for stretch
 * Get it from https://www.debian.org/releases/stable/armhf/ch05s01.html.en#boot-installer-sd-image .
 * Make sure to use the most recent version of the installer to avoid missing crucial udebs (kernel modules for storage!). Hint: uname -r inside the installer...
 * Flash it:<pre>time zcat firmware.BananaPi.img.gz partition.img.gz > /dev/mmcblk0</pre>
 
-## Building a custom u-boot
+### Building a custom u-boot
 * Install essential dependencies (arm cross compile tools and more):
 <pre>apt-get install crossbuild-essential-armhf gcc-arm-linux-gnueabihf libfdt-dev swig libpython-dev</pre>
 * Clone u-boot from git:
@@ -43,13 +43,24 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
 * Install it onto the SD card:
 <pre>dd bs=1k seek=8 if=u-boot-sunxi-with-spl.bin of=/dev/mmcblk0</pre>
 
-## Running u-boot
+### Running u-boot
 * U-boot output seems to be either serial or hdmi (confusingly called "vga" in the u-boot config). See https://linux-sunxi.org/Mainline_U-boot#FB_console.
 * For testing, it is really best to use an usbserial thingie to plug into the JTAG connector. Tricky interactions where default output to HDMI instead of LCD might catch you otherwise...
 * (not recommended) If you really have no usbserial to plug into the JTAG connector available, tell u-boot to use the hdmi output as the default display instead of the serial console:
   * Interrupt u-boot from debian installer by pressing a key
   * Permanently set the "console" environment variable to first screen (tty0) as opposed to serial (ttyS0) <pre>setenv console tty0; saveenv; reset</pre>
 
+### Let's see what the kernel says
+* Check dmesg after booting the linux kernel:
+<pre>
+root@debian:~# dmesg|grep -B5 -A5 fb
+[    0.205060] simple-framebuffer 7f817000.framebuffer: framebuffer at 0x7f817000, 0x7e9000 bytes, mapped to 0xf0900000
+[    0.205074] simple-framebuffer 7f817000.framebuffer: format=x8r8g8b8, mode=1920x1080x32, linelength=7680
+[    0.242054] Console: switching to colour frame buffer device 240x67
+[    0.277806] simple-framebuffer 7f817000.framebuffer: fb0: simplefb registered!
+</pre>
+
+Clearly, the kernel sees the device. Does this mean our lcd is working, just not active? Do we still need extra kernel bootargs or other changes?
 
 ## Troubleshooting
 ### U-boot
@@ -66,16 +77,6 @@ https://github.com/u-boot/u-boot/commits/master/arch/arm/mach-sunxi/Kconfig
 setenv
 saveenv
 bootargs
-</pre>
-
-### Kernel
-* Check dmesg after booting the linux kernel:
-<pre>
-root@debian:~# dmesg|grep -B5 -A5 fb
-[    0.205060] simple-framebuffer 7f817000.framebuffer: framebuffer at 0x7f817000, 0x7e9000 bytes, mapped to 0xf0900000
-[    0.205074] simple-framebuffer 7f817000.framebuffer: format=x8r8g8b8, mode=1920x1080x32, linelength=7680
-[    0.242054] Console: switching to colour frame buffer device 240x67
-[    0.277806] simple-framebuffer 7f817000.framebuffer: fb0: simplefb registered!
 </pre>
 
 ## Reading materials
