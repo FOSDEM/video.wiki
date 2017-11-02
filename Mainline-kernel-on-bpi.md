@@ -71,6 +71,15 @@ U:320x240p-0
 Compare to how it looks on the sunxi kernel:
 <pre>root@aw1125-slides:~# cat /sys/class/graphics/fb0/modes
 U:320x240p-65</pre>
+The -0 in the mainline kernel should most probably not be a problem, as the hdmi screen gets driven perfectly well with a -0.
+
+* Let's dump the live device tree.
+<pre>                                          │           
+apt install device-tree-compiler
+dtc -I fs -O dts /sys/firmware/devicetree/base >/tmp/dts.txt                                       │               
+</pre>
+That yields two fairly similar files: http://glasno.st/dts_hdmi.txt and http://glasno.st/dts_nohdmi.txt . Only differences are in clocks...
+
 
 ## Troubleshooting
 ### U-boot
