@@ -1,3 +1,5 @@
+Status: all working except LCD.
+
 ## Executive summary
 * Get a vanilla Debian installer for arm.
 * Build a u-boot with specific lcd configuration applied.
