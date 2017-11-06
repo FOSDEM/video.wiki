@@ -122,9 +122,15 @@ bootargs
 * TODO: Lots of stuff seems to be changing in both u-boot and recent kernels. Rebuild the u-boot source package from Debian.
 
 ### Checking the framebuffer
-* Throw random stuff at the framebuffer and see how it reacts:
+* Boot into u-boot. Switch on the backlight:
+<pre>
+* Boot into linux. Throw random stuff at the framebuffer and see how it reacts:
 <pre>cat /dev/urandom > /dev/fb0</pre>
-
+* Output:
+  * http://gerry.safehex.be/tmp/fosdem/screen.mp4
+  * colored horizontal lines on the left part of the screen
+  * one color on the right 75% of the screen
+  * changes with every ```cat /dev/urandom > /dev/fb0```
 
 ## Reading materials
 * A _lot_ has been in flux the last few weeks in terms of LCD support on the banana pi, both at the u-boot and the kernel level. See:
