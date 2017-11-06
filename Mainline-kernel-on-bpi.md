@@ -107,6 +107,11 @@ bootargs
 
 * TODO: Lots of stuff seems to be changing in both u-boot and recent kernels. Rebuild the u-boot source package from Debian.
 
+### Checking the framebuffer
+* Throw random stuff at the framebuffer and see how it reacts:
+<pre>cat /dev/urandom > /dev/fb0</pre>
+
+
 ## Reading materials
 * A _lot_ has been in flux the last few weeks in terms of LCD support on the banana pi, both at the u-boot and the kernel level. See:
   * https://groups.google.com/forum/#!topic/linux-sunxi/08dBSvih8W4 .
@@ -126,8 +131,11 @@ https://github.com/u-boot/u-boot/blob/master/arch/arm/mach-sunxi/Kconfig
 ### Lemaker 3.5" LCD specs
 http://wiki.lemaker.org/BananaPro/Pi:LCD_Module
 
-## Armbian
+### Armbian
 * Armbian build scripts might contain some interesting info about the kernel bootargs:
 https://github.com/armbian/build/blob/master/config/bootscripts/boot-sunxi.cmd
 * https://forum.armbian.com/topic/4138-migrating-bananapi-to-mainline-kernel/
 * https://forum.armbian.com/topic/1905-enabling-lcd-in-u-boot-kernel-472/
+
+### General framebuffer debugging
+https://unix.stackexchange.com/questions/20458/how-to-use-dev-fb0-as-a-console-from-userspace-or-output-text-to-it#177209
