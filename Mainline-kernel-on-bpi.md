@@ -84,6 +84,20 @@ That yields two fairly similar files: http://glasno.st/dts_hdmi.txt and http://g
 
 
 ## Troubleshooting
+### Compare documented fex versus fex used
+* Get the .bin file from the working, running setup
+* Convert it to fex
+<pre>
+apt install sunxi-tools
+bin2fex lcd.bin
+</pre>
+* Compare it to the fex file from the LeMaker wiki.
+<pre>diff lcd.fex banana_pi_35lcd.fex</pre>
+* Hm, no difference there.
+
+### Calculate fex values into u-boot compile time values
+* No difference here.
+
 ### U-boot
 * Boot into u-boot. At least Gpio toggling the LCD backlight on/off works:
 <pre>gpio toggle PB2</pre>
