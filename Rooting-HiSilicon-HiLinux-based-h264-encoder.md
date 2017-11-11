@@ -15,3 +15,4 @@ MAC Address: 16:20:17:07:14:58 (Unknown)
 
 Nmap done: 1 IP address (1 host up) scanned in 1.69 seconds
 </pre>
+* Root file system is most probably on the flash chip. It's a https://www.digikey.com/product-detail/en/macronix/MX25L25635FMI-10G/1092-1149-ND/4211590  could always hook a soic-16 clip up to U25, dump the flash with any number of nice, cheap tools, extract the rootfs, and jtr etc/{password,shadow}
