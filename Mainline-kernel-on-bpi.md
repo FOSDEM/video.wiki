@@ -157,6 +157,9 @@ https://github.com/armbian/build/blob/master/config/bootscripts/boot-sunxi.cmd
 * https://forum.armbian.com/topic/4138-migrating-bananapi-to-mainline-kernel/
 * https://forum.armbian.com/topic/1905-enabling-lcd-in-u-boot-kernel-472/
 
+### Recent developments
+* https://lkml.org/lkml/2017/11/9/948
+
 ### General framebuffer debugging
 * https://unix.stackexchange.com/questions/20458/how-to-use-dev-fb0-as-a-console-from-userspace-or-output-text-to-it#177209
 * possibly relevant: https://renesasrulz.com/rz/f/rz---forum/6907/rza1-rsk-change-dev-fb0-to-320x240
