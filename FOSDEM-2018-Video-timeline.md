@@ -28,15 +28,22 @@
 * 17:00 (Egbert & Sebastian) van with cams & mics to Brussels
 
 ## Friday
-* 09:00
- * Vasil & Mark
- * per building video teams (6 .bg+ Johan VdW+ Luc V) arrive
-* set up the physical voctop rack
-* hang up the video monitoring rack
-* set up space under the auditorium: desk power extender, network, big monitor
-* ??:00 network has K1.105 ready for us
-* (who?) audio setup (cabling to video cam spots)
-* (tbc) Vasil sets up VOC (central part of video infrastructure):
+### 09:00
+* Vasil & Mark
+* per building video teams (6 .bg+ Johan VdW+ Luc V) arrive
+* tasks:
+ * unload voctops, video boxes, a/v gear, to K1.105 if available, to corridor in front of VOC otherwise 
+ * set up the physical voctop rack
+ * configure video cameras (see manual) 
+ * hang up the video monitoring screen
+ * set up space under the auditorium: desk power extender, network, big monitor
+* as soon as K1.105 is ready, move all a/v gear there
+* ??:00 network at K1.105
+
+* 12:00 campus is open to us
+  * XLR cabling setup to video cam spots
+  * set up tripods
+* Vasil sets up VOC (central part of video infrastructure):
  * testing uplink to streaming servers
  * monitoring station
  * unpacking video boxes in K1.105, attaching them to the switch to be ready for testing with cameras
