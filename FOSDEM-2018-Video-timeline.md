@@ -1,37 +1,33 @@
-=== September ===
+## September
 ||<#00ff00>Gerry ||
- *  arrange video rental with budgetcam.nl
- *  test new types of cameras combined with fosdem cam boxes
-=== October ===
- * FOSDEM video staff (Mark, Wouter S?): arrange audio meeting with AudioULB
+* V arrange video rental with budgetcam.nl
+* V test new types of cameras combined with fosdem cam boxes
 
-=== November ===
- * 20171118 & 2017111919 video hackday @office
- * ?20161112 (Mark, Jan G?, ?) inventory check & test @Jan G
- * (Gerry) order missing items @tme.eu
- * (Mark, Janis) start building spare boxes @lusis.eu
+## October
+* V FOSDEM video staff (Mark, Wouter S?): arrange audio meeting with AudioULB
+* inventory check
+* video boxes check
+* (Gerry) order missing items @tme.eu
 
-== December ===
- * 
+## November
+* 20171118 & 2017111919 video hackday @office
 
-=== early January ===
- * FOSDEM video staff: audio meeting with AudioULB
- * FOSDEM video staff: inform network team about special requirements:
+## December
+* 
+
+## Early January
+* FOSDEM video staff: audio meeting with AudioULB
+* FOSDEM video staff: inform network team about special requirements:
   * where do the network connections go
   * dns/MAC address/... requirements for video boxes
 
-=== 2 weeks before FOSDEM ===
- * tests every video box and every video box/camera model combination end to end
+## week before FOSDEM
+* FOSDEM video staff: print camera maps from git
 
-=== week before FOSDEM ===
- * FOSDEM video staff: print camera maps from git
+## Thursday evening 
+* Egbert & Sebastian van with cams & mics to Brussels
 
-=== Thursday evening ===
- * (who?) van with 5 flight cases with video boxes to Brussels
-   (From where?)
- * Pickup Mercedes Vito in Amsterdam for transport Video Camera's to Brussels
-
-=== Friday ===
+## Friday
  * Rental Video Transport:
   * 09:00 Leave to Campus Diemen Zuid to pickup 1 Volunteer (friend) to help guard and lift stuff
   * 09:15 Leave to Amsterdam-Noord
