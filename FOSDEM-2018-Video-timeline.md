@@ -24,8 +24,8 @@
 ## week before FOSDEM
 * FOSDEM video staff: print camera maps from git
 
-## Thursday evening 
-* (Egbert & Sebastian) van with cams & mics to Brussels
+## Thursday 20180201 
+* 17:00 (Egbert & Sebastian) van with cams & mics to Brussels
 
 ## Friday
 * network has K1.105 ready for us for with 24 port 100 Mbit switch, network cables and access to the Fosdem network DHCP server and dns 
@@ -79,18 +79,4 @@
 TBD $Safe_place
 
 === Monday ===
- * 0X:XX: Egbert + trusted volunteer drives back rental van with cameras to budgetcam.nl locations
- * before 11:00: cameras returned to budgetcam.nl Rotterdam & The Hague
- * Equipment returned before 11:00 
-
-* Rotterdam:
-- 8x Manfrotto MVH502 statief - 4x Sony HXR-NX100 - 4x Canon XF100
-* Den Haag:
-- 8x Manfrotto MVH502 statief - 4x Sony HXR-NX100 - 4x Canon XF100
-
-Return before 13:00 
-* Amsterdam: (West or North)
-- 10x Manfrotto MVH502 statief - 5x Sony HXR-NX100 - 5x Canon XF100
-Return rental van at aprox. 15:00 
-
-TBD $Budgetcam Amsterdam location
+* before 14:00: Egbert & Sebastian drive back a/v equipment to rental place
