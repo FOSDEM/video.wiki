@@ -14,15 +14,14 @@
 * 20171124 meeting a/v services
 
 ## December
-* 
+* brief network team:
+  * mac/ip/dns mappings for static dhcp leases
+  * where do the video network connections physically go?
 
 ## Early January
-* FOSDEM video staff: inform network team about special requirements:
-  * where do the network connections go
-  * dns/MAC address/... requirements for video boxes
+* print 5 copies of FOSDEM video manual
 
 ## week before FOSDEM
-* FOSDEM video staff: print camera maps from git
 
 ## Thursday 20180201 
 * 17:00 (Egbert & Sebastian) van with cams & mics to Brussels
