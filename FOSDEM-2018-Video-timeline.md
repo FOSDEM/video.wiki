@@ -28,8 +28,13 @@
 * 17:00 (Egbert & Sebastian) van with cams & mics to Brussels
 
 ## Friday
-* network has K1.105 ready for us for with 24 port 100 Mbit switch, network cables and access to the Fosdem network DHCP server and dns 
-* (tbc) Sebastian Schauenburg picks up rental van near Rotterdam
+* 09:00
+ * Vasil & Mark
+ * per building video teams (6 .bg+ Johan VdW+ Luc V) arrive
+* set up the physical voctop rack
+* hang up the video monitoring rack
+* set up space under the auditorium: desk power extender, network, big monitor
+* ??:00 network has K1.105 ready for us
 * (who?) audio setup (cabling to video cam spots)
 * (tbc) Vasil sets up VOC (central part of video infrastructure):
  * testing uplink to streaming servers
