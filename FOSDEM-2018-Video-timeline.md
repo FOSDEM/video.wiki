@@ -33,7 +33,7 @@
 * per building video teams (6 .bg+ Johan VdW+ Luc V) arrive
 * tasks:
   * unload voctops, video boxes, a/v gear (to K1.105 if available, otherwise to corridor in front of VOC)
-  * set up the physical voctop rack
+  * set up the physical voctop rack (can happen in corridor if needed)
   * configure video cameras (see manual) 
   * hang up the video monitoring screen
   * set up space under the auditorium: desk power extender, network, big monitor
