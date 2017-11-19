@@ -29,15 +29,18 @@
 
 ## Friday
 ### 09:00
-* Vasil & Mark
-* per building video teams (6 .bg+ Johan VdW+ Luc V) arrive
+* arrivals:
+  * cams & mics (Egbert & Sebastian)
+  * other video gear (from Leuven)
+  * Vasil & Mark
+  * 4x per building video teams (2 people each: 6 .bg+ Johan VdW+ Luc V)
 * tasks:
-  * unload voctops, video boxes, a/v gear (to K1.105 if available, otherwise to corridor in front of VOC)
-  * set up the physical voctop rack (can happen in corridor if needed)
+  * unload all a/v gear (to K1.105 if available, otherwise to corridor in front of VOC)
+  * set up the physical voctop rack (in corridor if needed & move afterwards)
   * configure video cameras (see manual) 
-  * hang up the video monitoring screen
-  * set up space under the auditorium: desk power extender, network, big monitor
-* as soon as K1.105 is ready, move all a/v gear there
+  * hang up video monitoring screen in VOC
+  * set up space under the auditorium: desk, chair, power extender, network, big monitor
+* K1.105 available? move all a/v gear there
 * ??:00 network at K1.105
 
 * 12:00 campus is open to us
