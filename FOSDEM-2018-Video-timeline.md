@@ -1,14 +1,12 @@
 === September ===
 ||<#00ff00>Gerry ||
  *  arrange video rental with budgetcam.nl
-   Payment?
-||<#00ff00>Jaron & Balder||
  *  test new types of cameras combined with fosdem cam boxes
 === October ===
  * FOSDEM video staff (Mark, Wouter S?): arrange audio meeting with AudioULB
 
 === November ===
- * 20161111 (Mark) video hackday @Hogestraat: minimal goal= deployable debian stable image for boxes: lcd, udp mpeg ts stream
+ * 20171118 & 2017111919 video hackday @office
  * ?20161112 (Mark, Jan G?, ?) inventory check & test @Jan G
  * (Gerry) order missing items @tme.eu
  * (Mark, Janis) start building spare boxes @lusis.eu
