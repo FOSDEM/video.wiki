@@ -46,6 +46,7 @@
   * install small soho router with 4 video boxes (for testing cameras)
   * configure video cameras (see manual)
 * DC network available
+  * install voctops onto vocto rack
 * ??:00 network at K1.105 available
 ### 12:00 campus officially open to us
 * per building video teams:
