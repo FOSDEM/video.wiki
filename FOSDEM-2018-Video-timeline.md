@@ -84,5 +84,5 @@
   * cameras to VOC cameras per building
 * 18:30: Egbert & Sebastian pack cameras into van, park @$safe_place, back to ULB (ETA: 20:00)
 
-=== Monday ===
+## Monday
 * before 14:00: Egbert & Sebastian drive back a/v equipment to rental place
