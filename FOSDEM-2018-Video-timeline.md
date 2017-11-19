@@ -34,18 +34,22 @@
   * other video gear (from Leuven)
   * Vasil & Mark
   * 4x per building video teams (2 people each: 6 .bg+ Johan VdW+ Luc V)
+
 * tasks:
   * unload all a/v gear (to K1.105 if available, otherwise to corridor in front of VOC)
   * set up the physical voctop rack (in corridor if needed & move afterwards)
-  * configure video cameras (see manual) 
   * hang up video monitoring screen in VOC
   * set up space under the auditorium: desk, chair, power extender, network, big monitor
-* K1.105 available? move all a/v gear there
-* ??:00 network at K1.105
 
-* 12:00 campus is open to us
+* K1.105 available?
+  * move all a/v gear there
+  * configure video cameras (see manual) 
+* ??:00 network at K1.105 available
+
+* 12:00 campus officially open to us
   * XLR cabling setup to video cam spots
-  * set up tripods
+  * ? set up tripods in rooms (unsupervised)
+
 * Vasil sets up VOC (central part of video infrastructure):
  * testing uplink to streaming servers
  * monitoring station
