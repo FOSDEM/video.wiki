@@ -20,6 +20,7 @@
 
 ## Early January
 * print 5 copies of FOSDEM video manual
+* print location sheets for every camera
 
 ## week before FOSDEM
 
@@ -38,7 +39,8 @@
   * set up the physical voctop rack (in corridor if needed & move afterwards)
   * hang up video monitoring screen in VOC
   * set up space under the auditorium: desk, chair, power extender, network, big monitor
-  * label a/v boxes & cameras with room to be used in
+  * label cameras, microphones and their bags and cases with room to be used in
+  * stick placement sheet in every camera bag
   * help with other tasks until K1.105 available
 * K1.105 available?
   * move all a/v gear there
