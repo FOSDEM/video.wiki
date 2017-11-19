@@ -50,15 +50,13 @@
 ### 12:00 campus officially open to us
 * per building video teams:
   * XLR cabling setup to video cam spots
-  * set up tripods in rooms (unsupervised)
+  * set up tripods, video boxes & power extensions in rooms (unsupervised); coordinate with network!
+  * empty flight case storage: 1 top floor of K, 1 in VOC, 1 AW under stairs, 1 upper H behind infodesk, 1 lower H under stairs
   * (until network available) help with other tasks
 * Vasil sets up VOC (central part of video infrastructure):
   * test uplink to streaming servers
   * monitoring station
- 
-* 15:30: cameras arrive in Brussels
-* 16:00: set up tripods, video boxes & power extension cords in all rooms; coordinate with network
-* empty flight case storage: 1 top floor of K, 1 in VOC, 1 AW under stairs, 1 upper H behind infodesk, 1 lower H under stairs
+
 * 18:00: VOC does an end to end streaming test of all cameras using the backup video box and the K.1.105 box. goals:
  * physical test of all cameras (pysical cameras, nót the camera models as that has been done before)
  * MAC/ip/dns mappings
