@@ -32,7 +32,7 @@
 * Vasil & Mark
 * per building video teams (6 .bg+ Johan VdW+ Luc V) arrive
 * tasks:
- * unload voctops, video boxes, a/v gear, to K1.105 if available, to corridor in front of VOC otherwise 
+ * unload voctops, video boxes, a/v gear (to K1.105 if available, otherwise to corridor in front of VOC)
  * set up the physical voctop rack
  * configure video cameras (see manual) 
  * hang up the video monitoring screen
