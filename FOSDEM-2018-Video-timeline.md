@@ -10,12 +10,13 @@
 
 ## November
 * V 20171118 & 2017111919 video hackday @office
+* define static dhcp leases for video boxes
+* 20171124 meeting a/v services
 
 ## December
 * 
 
 ## Early January
-* FOSDEM video staff: audio meeting with AudioULB
 * FOSDEM video staff: inform network team about special requirements:
   * where do the network connections go
   * dns/MAC address/... requirements for video boxes
@@ -24,43 +25,34 @@
 * FOSDEM video staff: print camera maps from git
 
 ## Thursday evening 
-* Egbert & Sebastian van with cams & mics to Brussels
+* (Egbert & Sebastian) van with cams & mics to Brussels
 
 ## Friday
- * Rental Video Transport:
-  * 09:00 Leave to Campus Diemen Zuid to pickup 1 Volunteer (friend) to help guard and lift stuff
-  * 09:15 Leave to Amsterdam-Noord
-  * 09:30 - 9:45 Amsterdam-Noord for  pick up first two orders (Zamenhofstraat 108 unit 201 , 1022 AG Amsterdam)
-  * 10:45 - 11:00 second pickup at The Hague (Binckhorstlaan 36 (unit M151) , 2516 BE Den Haag) 
-  * 11:45 - 12:00 Third Pickup at Rotterdam (Lloydstraat 13H , 3024 EA Rotterdam)
-  * 13:00 - 13:30 Pickup Staffmember at Hoogerheide + lunch
-  * 15:00 Arrival at Avenue Franklin Roosevelt 50, 1050 Bruxelles, ULB (NO Tinkering time)
-
-  * network has K1.105 ready for us for with 24 port 100 Mbit switch, network cables and access to the Fosdem network DHCP server and dns 
-  * (tbc) Sebastian Schauenburg picks up rental van near Rotterdam
-  * (who?) audio setup (cabling to video cam spots)
-  * (tbc) Vasil sets up VOC (central part of video infrastructure):
-   * testing uplink to streaming servers
-   * monitoring station
-   * unpacking video boxes in K1.105, attaching them to the switch to be ready for testing with cameras
-  * Bulgarian video volunteers report to Wouter S for help with network setup until cameras arrive/are tested (~16:00)
+* network has K1.105 ready for us for with 24 port 100 Mbit switch, network cables and access to the Fosdem network DHCP server and dns 
+* (tbc) Sebastian Schauenburg picks up rental van near Rotterdam
+* (who?) audio setup (cabling to video cam spots)
+* (tbc) Vasil sets up VOC (central part of video infrastructure):
+ * testing uplink to streaming servers
+ * monitoring station
+ * unpacking video boxes in K1.105, attaching them to the switch to be ready for testing with cameras
+* Bulgarian video volunteers report to Wouter S for help with network setup until cameras arrive/are tested (~16:00)
  
- * 15:30: cameras arrive in Brussels
- * 16:00: set up tripods, video boxes & power extension cords in all rooms; coordinate with network
-  * empty flight case storage: 1 top floor of K, 1 in VOC, 1 AW under stairs, 1 upper H behind infodesk, 1 lower H under stairs
- * 18:00: VOC does an end to end streaming test of all cameras using the backup video box and the K.1.105 box. goals:
-  * physical test of all cameras (pysical cameras, nót the camera models as that has been done before)
-  * MAC/ip/dns mappings
- * 18:00: prepare devroom boxes:
-  * microphone
-  * video camera
-  * spare batteries
-  * video cut credentials
-  * '''TODO''' devroom operating manual (including video)
-  * devroom manager t-shirt
-  * garbage bags
-  * signs: open/full/repeat question/x minutes left/...?
-  * NO water bottles (camera!)
+* 15:30: cameras arrive in Brussels
+* 16:00: set up tripods, video boxes & power extension cords in all rooms; coordinate with network
+* empty flight case storage: 1 top floor of K, 1 in VOC, 1 AW under stairs, 1 upper H behind infodesk, 1 lower H under stairs
+* 18:00: VOC does an end to end streaming test of all cameras using the backup video box and the K.1.105 box. goals:
+ * physical test of all cameras (pysical cameras, nót the camera models as that has been done before)
+ * MAC/ip/dns mappings
+* 18:00: prepare devroom boxes:
+ * microphone
+ * video camera
+ * spare batteries
+ * video cut credentials
+ * '''TODO''' devroom operating manual (including video)
+ * devroom manager t-shirt
+ * garbage bags
+ * signs: open/full/repeat question/x minutes left/...?
+ * NO water bottles (camera!)
 
 === Saturday ===
  * 08:30: 3x2 people set up main track & lightning talk cameras: Ferrer, Janson, La Fontaine.
