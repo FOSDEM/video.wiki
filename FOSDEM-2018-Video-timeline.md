@@ -53,23 +53,20 @@
   * set up tripods, video boxes & power extensions in rooms (unsupervised); coordinate with network!
   * empty flight case storage: 1 top floor of K, 1 in VOC, 1 AW under stairs, 1 upper H behind infodesk, 1 lower H under stairs
   * (until network available) help with other tasks
-* Vasil sets up VOC:
+* Vasil, Mark sets up VOC:
   * test uplink to streaming servers
   * monitoring station
-
-* 18:00: VOC does an end to end streaming test of all cameras using the backup video box and the K.1.105 box. goals:
- * physical test of all cameras (pysical cameras, nót the camera models as that has been done before)
- * MAC/ip/dns mappings
+## 14:00
+* per building video teams:
+  * install cams & mics in rooms
+  * report back to VOC for testing
+  * VOC does an end to end streaming test
 
 ## Saturday
-* 08:30: 3x2 people set up main track & lightning talk cameras: Ferrer, Janson, La Fontaine.
-* 08:30 - 09:15: devroom managers pick up from NOC/VOC:
-  * devroom box
-  * signed camera responsibility sheet
-  * room status: camera & mic present (web app if available, paper if not) 
- * 09:10: 3 teams (2 people per team: Bulgarians, each team with at least one walkie):
-  * do a full loop test per room
+* 08:30: per building teams:
+  * full loop test per room
   * room status: streaming
+* 09:30: VOC starts recording onto SSDs
 * 10:15: streaming up everywhere, monitored by video volunteers inside the room and VOC
 * 19:10: cleanup
   * VOC remotely switches off video boxes
