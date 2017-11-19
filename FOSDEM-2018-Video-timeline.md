@@ -1,16 +1,15 @@
 ## September
-||<#00ff00>Gerry ||
 * V arrange video rental with budgetcam.nl
 * V test new types of cameras combined with fosdem cam boxes
 
 ## October
 * V FOSDEM video staff (Mark, Wouter S?): arrange audio meeting with AudioULB
-* inventory check
-* video boxes check
-* (Gerry) order missing items @tme.eu
+* V inventory check
+* V video boxes check
+* V order missing items @tme.eu
 
 ## November
-* 20171118 & 2017111919 video hackday @office
+* V 20171118 & 2017111919 video hackday @office
 
 ## December
 * 
