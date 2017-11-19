@@ -39,6 +39,7 @@
   * set up the physical voctop rack (in corridor if needed & move afterwards)
   * hang up video monitoring screen in VOC
   * set up space under the auditorium: desk, chair, power extender, network, big monitor
+  * label a/v boxes & cameras with room to be used in
   * help with other tasks until K1.105 available
 * K1.105 available?
   * move all a/v gear there
@@ -75,15 +76,14 @@
   * VOC remotely switches off video boxes
   * a/v gear stay in locked, guarded rooms
 
-=== Sunday ===
- * 08:00-08:30: devroom managers pick up from NOC/VOC
- * 08:45: (or devroom opening time -15 minutes): streaming up everywhere, monitored by video volunteers inside the room and in VOC
- * 18:05: VOC remotely switches off video boxes
- * 18:05: 5 trusted volunteers each fill a flight case again (tick off check list per room!)
- * 18:20: Egbert & Sebastian + 2 trusted volunteers grab cameras per building, pack in van ("stacked and labeled in order of return")
- * 18:30: Egbert & Sebastian + 2 trusted volunteers drop cameras off @$safe_place, back to ULB (ETA: 20:00)
-
-TBD $Safe_place
+## Sunday
+* 08:00: VOC remotely switches on video boxes
+* 08:45: (or devroom opening time -15 minutes): streaming up everywhere, monitored by video volunteers inside the room and in VOC
+* 18:05: VOC remotely switches off video boxes
+* 18:05: teardown (per building video team):
+  * fill flight cases (tick off check list per room!)
+  * cameras to VOC cameras per building
+* 18:30: Egbert & Sebastian pack cameras into van, park @$safe_place, back to ULB (ETA: 20:00)
 
 === Monday ===
 * before 14:00: Egbert & Sebastian drive back a/v equipment to rental place
