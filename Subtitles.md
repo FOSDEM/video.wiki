@@ -6,12 +6,12 @@ https://developer.mozilla.org/en-US/Apps/Fundamentals/Audio_and_video_delivery/A
 <pre>ffmpeg -i test.srt test.vtt</pre>
 
 * Create a static html file that references the video and the subtitle file:
-<pre>
-<video id="video" controls preload="metadata">
+```
+ <video id="video" controls preload="metadata">
    <source src="test.mp4" type="video/mp4">
    <track label="English" kind="subtitles" srclang="en" src="test.vtt" default>
 </video>
-</pre>
+```
 
 * Tested working in FF. What about Chromium?
 
@@ -19,11 +19,11 @@ https://developer.mozilla.org/en-US/Apps/Fundamentals/Audio_and_video_delivery/A
 
 * Clappr integrates support for this:
 
-<pre> <html>
+```
+<html>
 <head>
   <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/clappr@latest/dist/clappr.min.js"></script>
 </head>
-
 
 <body>
   <div id="player"></div>
@@ -46,4 +46,4 @@ var player = new Clappr.Player({
 
 
 </html>
-</pre>
+```
