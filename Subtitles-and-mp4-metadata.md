@@ -15,6 +15,10 @@ Then check if metadata have been recorded into the mp4 correctly:
 ```
 AtomicParsley test.mp4 -t
 ```
+## Create subtitles and download them
+https://amara.org is as free a subtitling webapp as it gets. It is also used by the Debconf subtitles team.
+
+The debconf subs team has created a python script for syncing subtitle files from amara.org that might be useful for us: https://alioth.debian.org/plugins/scmgit/cgi-bin/gitweb.cgi?p=debconfsubs/debconfsubs.git;a=blob;f=scripts/2016/amara.py;h=54aa959ec37b0c66eab393ecfed36f79d76dfc40;hb=HEAD .
 
 
 ## Web based playback with subtitles? vtt format
