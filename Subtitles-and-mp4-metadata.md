@@ -29,7 +29,7 @@ ffmpeg -i test.srt test.vtt
 ## Web based playback with subtitles? Use javascript
 In theory, html5 should support subtitle track playback without any javascript. In practice, there are still a few rough edges.
 
-We use the clappr java script based player for streaming. Clappr has quite good builtin support for subtitle playback. An example:
+We use the clappr java script based player for streaming. It makes sense to also use that for later playback. Clappr has quite good builtin support for subtitle playback. An example:
 
 ```
 <html>
