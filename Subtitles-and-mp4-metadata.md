@@ -69,3 +69,18 @@ Embedding a subtitle track into an mp4 file is easy.
 ```
 ffmpeg -i infile.mp4 -i infile.srt -c:v copy -c:a copy -c:s mov_text outfile.mp4
 ```
+
+## Burn subtitles into the video
+Burning the subtitles into the video is probably not a great idea. Still, adding it here for completeness.
+
+It's easiest to use the libass library. Make sure your ffmpeg install has the library in the configuration --enable-libass.
+
+First convert the subtitles to .ass format:
+```
+ffmpeg -i test.srt test.ass
+```
+
+Then add them using a video filter (via libass):
+```
+ffmpeg -i test.mp4 -vf ass=test.ass test_subtitles_burned_in.mp4
+```
