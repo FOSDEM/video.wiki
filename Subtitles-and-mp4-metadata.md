@@ -63,7 +63,8 @@ var player = new Clappr.Player({
 ## Offline playback with subtitles? Embed the subtitle track in the mp4
 
 Embedding a subtitle track into an mp4 file is easy.
-```ffmpeg -i infile.mp4 -i infile.srt -c copy -c:s mov_text outfile.mp4
+```
+ffmpeg -i infile.mp4 -i infile.srt -c copy -c:s mov_text outfile.mp4
 ```
 ...or more explicitly:
 ```
