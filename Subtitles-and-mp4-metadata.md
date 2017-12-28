@@ -21,7 +21,7 @@ https://amara.org is as free a subtitling webapp as it gets. It is also used by 
 The debconf subs team has created a python script for syncing subtitle files from amara.org that might be useful for us: https://alioth.debian.org/plugins/scmgit/cgi-bin/gitweb.cgi?p=debconfsubs/debconfsubs.git;a=blob;f=scripts/2016/amara.py;h=54aa959ec37b0c66eab393ecfed36f79d76dfc40;hb=HEAD .
 
 
-## Web based playback with subtitles? vtt format
+## Web based playback with subtitles: usually vtt format
 
 Vtt is the w3c standard format for web based subtitle playback.
 * One can export subtitles in .vtt directly from amara.org.
@@ -63,6 +63,13 @@ var player = new Clappr.Player({
 
 </html>
 ```
+
+## Web based playback of subtitles embedded in an mp4
+Using mp4box.js, it should be possible to extract the subtitle track from an mp4 in the browser using javascript! Then it becomes easy to play with a html5/js player. Needs some investigation. See:
+* https://github.com/gpac/mp4box.js/
+* https://gpac.wp.imt.fr/2015/08/19/announcing-mp4box-js/
+* http://download.tsi.telecom-paristech.fr/gpac/mp4box.js/
+* https://stackoverflow.com/questions/27223702/is-it-possible-for-html5-video-to-play-subtitles-embedded-in-mp4-file-as-a-track
 
 ## Offline playback with subtitles? Embed the subtitle track in the mp4
 
