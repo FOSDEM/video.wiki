@@ -13,4 +13,6 @@ https://developer.mozilla.org/en-US/Apps/Fundamentals/Audio_and_video_delivery/A
 </video>
 </pre>
 
-* Tested working in FF, but not Chromium 63.
+* Tested working in FF. What about Chromium?
+
+* https://developer.mozilla.org/en-US/Apps/Fundamentals/Audio_and_video_delivery/Adding_captions_and_subtitles_to_HTML5_video
