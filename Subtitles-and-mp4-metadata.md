@@ -65,7 +65,29 @@ var player = new Clappr.Player({
 ```
 
 ## Web based playback of subtitles embedded in an mp4
-Using mp4box.js, it should be possible to extract the subtitle track from an mp4 in the browser using javascript! Then it becomes easy to play with a html5/js player. Needs some investigation. See:
+Using mp4box.js, it should be possible to extract the subtitle track from an mp4 in the browser using javascript! This enables one to play the video with embedded subtitles in a html5/js player.
+
+First, we install the required tools:
+```
+apt-get install gpac
+```
+Now we embed the subtitles into the mp4. It seems the embedded subtitles have to be in vtt format.
+This seems to confuse most other players than the custom mp4box.js one enough that they won't play the embedded subtitles. Totem even refuses to play the file with the embedded subtitles at all.
+
+Either we embed from a vtt formatted source file:
+```
+MP4Box -add subtitle.vtt:lang=en video.mp4
+```
+or alternatively, from srt:
+```
+MP4Box -add subtitle.srt:FMT=VTT:lang=en video.mp4
+```
+It should also be possible to add some text styling options to this. Needs investigation.
+
+Now we can play the mp4 with embedded subtitles in the browser. Only, since this is is javascript, it requires permissive CORS settings on the machine serving the actual video :( For testing, one can walk around this with
+```chromium --test-type --disable-web-security -user-data-dir /tmp```
+
+Further reading see:
 * https://github.com/gpac/mp4box.js/
 * https://gpac.wp.imt.fr/2015/08/19/announcing-mp4box-js/
 * http://download.tsi.telecom-paristech.fr/gpac/mp4box.js/
