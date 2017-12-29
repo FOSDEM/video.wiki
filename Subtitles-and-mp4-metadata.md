@@ -84,10 +84,12 @@ MP4Box -add subtitle.srt:FMT=VTT:lang=en video.mp4
 ```
 It should also be possible to add some text styling options to this. Needs investigation.
 
-Now we can play the mp4 with embedded subtitles in the browser. Only, since this is is javascript, it requires permissive CORS settings on the machine serving the actual video :( For testing, one can walk around this with
+Now we can play the mp4 with embedded subtitles in the browser based js player example at http://download.tsi.telecom-paristech.fr/gpac/mp4box.js/. Only, since this is is javascript, it requires permissive CORS settings on the machine serving the actual video :( For testing, one can walk around this with
 ```chromium --test-type --disable-web-security -user-data-dir /tmp```
 
 Further reading see:
+* https://en.wikipedia.org/wiki/MPEG-4_Part_17
+* https://github.com/google/ExoPlayer/issues/689
 * https://github.com/gpac/mp4box.js/
 * https://gpac.wp.imt.fr/2015/08/19/announcing-mp4box-js/
 * http://download.tsi.telecom-paristech.fr/gpac/mp4box.js/
