@@ -74,6 +74,8 @@
 * 19:10: cleanup
   * VOC remotely switches off video boxes
   * a/v gear stay in locked, guarded rooms
+* Move boxes and equipment from UA2.118 (Henriot) to UA2.220 (Guillissen)
+* Move boxes and equipment from UD2.208 (Decroly) to UA2.114 (Baudoux)
 
 ## Sunday
 * 08:00: VOC remotely switches on video boxes
