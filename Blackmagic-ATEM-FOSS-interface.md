@@ -10,4 +10,4 @@ The thing has been reverse engineered already, and some implementations exist:
 * https://github.com/kasperskaarhoj/SKAARHOJ-Open-Engineering/tree/master/BlackMagic%20Design%20Arduino%20Shield
 * https://www.youtube.com/watch?v=FlyyhGyPClE
 
-See also: http://skaarhoj.com/products/overview/ . Full line of decent hardware controllers for BMD devices.
+See also: http://skaarhoj.com/products/overview/ . Full line of decent hardware controllers for BMD devices. Indicative pricing at https://futurestore.nl/merk/skaarhoj/ .
