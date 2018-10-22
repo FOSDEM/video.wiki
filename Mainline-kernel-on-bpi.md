@@ -23,7 +23,7 @@ Status: all working except LCD.
 
 ### Building a custom u-boot
 * Install essential dependencies (arm cross compile tools and more):
-<pre>apt-get install crossbuild-essential-armhf gcc-arm-linux-gnueabihf libfdt-dev swig libpython-dev</pre>
+<pre>apt-get install bison crossbuild-essential-armhf flex gcc-arm-linux-gnueabihf libfdt-dev libpython-dev python swig</pre>
 * Clone u-boot from git:
 <pre>git clone git://git.denx.de/u-boot.git</pre>
 * Add the relevant lcd config from above to configs/Bananapi_defconfig. Got this from http://linux-sunxi.org/LCD :
