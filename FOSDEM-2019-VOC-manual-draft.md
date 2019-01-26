@@ -9,12 +9,14 @@
 * parallel-ssh
 * sproxy (git clone from https://github.com/FOSDEM/video-sproxy , make static binary, drop in $PATH)
 #### Firefox configuration for handling tcp links
+* Install mpvwrap from https://raw.githubusercontent.com/FOSDEM/video/master/software/mpvwrap/mpvwrap into $PATH (/usr/bin ?). Don't forget to chmod a+x it.
 * Start Firefox and open about:config
 * Right-click -> New -> Boolean -> Name: network.protocol-handler.expose.tcp -> Value -> false
 * Create a mpegts tcp video stream. This will create one locally on port 8899 (hardcoded):
 <pre>while true; do ffmpeg -re -i foo.mp4 -c copy -f mpegts - | sproxy; done</pre>
 * Create a html file with a link to tcp://localhost:8899.
-* Click the tcp://localhost:8899 link from Firefox. This registers mpv as the application to deal with tcp:// links and starts the video.
+* Click the tcp://localhost:8899 link from Firefox. This asks for an application to handle this with.
+* Registers mpvwrap as the application to deal with tcp:// links and starts the video.
 
 ### Study
  * read general video manual: https://github.com/FOSDEM/video/blob/master/instructions/FOSDEM_AV_manual.pdf
