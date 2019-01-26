@@ -19,7 +19,7 @@
    * Pick up the udp stream and create a local tcp unicast video stream on port 8899 (hardcoded) from it:
 <pre>ffmpeg -i udp://227.0.0.2:9000 -c copy -f mpegts - | sproxy</pre>
 * Create a html file with a link to tcp://localhost:8899.
-* Click the link from Firefox. This registers mpv as the application to deal with tcp:// links and starts the video.
+* Click the tpc://localhost:8899 link from Firefox. This registers mpv as the application to deal with tcp:// links and starts the video.
 
 ### Study
  * read general video manual: https://github.com/FOSDEM/video/blob/master/instructions/FOSDEM_AV_manual.pdf
