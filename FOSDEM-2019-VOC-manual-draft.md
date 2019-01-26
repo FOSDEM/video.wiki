@@ -2,13 +2,16 @@
 
 ## PRE-FOSDEM
 ## Preparation for VOC admins
+### Network preparations
+* Ask the video team to allow access to the video network from streamdump-external0.video.fosdem.org. For 2019, the ip's are: 176.9.123.213 / 2a01:4f8:151:82d0::2.
+
 ### Install packages on your machine:
 * ansible 2.7 (debian stable backports or debian buster)
 * avahi-daemon avahi-discover
 * mpv
 * parallel-ssh
 * sproxy (git clone from https://github.com/FOSDEM/video-sproxy , make static binary, drop in $PATH)
-#### Firefox configuration for handling tcp links
+### Firefox configuration for handling tcp links
 * Install mpvwrap from https://raw.githubusercontent.com/FOSDEM/video/master/software/mpvwrap/mpvwrap into $PATH (/usr/bin ?). Don't forget to chmod a+x it.
 * Start Firefox and open about:config
 * Right-click -> New -> Boolean -> Name: network.protocol-handler.expose.tcp -> Value -> false
@@ -48,7 +51,17 @@
 * video vlan:
   * 24 port switch
 
+
+
+### Erase stale data
+* Erase stale data from videoboxes, streamdumps, stream backends. See https://github.com/FOSDEM/infrastructure/blob/master/ansible/docs/video.md#erasing-all-data .
+
+### Enable stream dumps
+Enable dumps on streamdump0.video.fosdem.org, streamdump-external0.video.fosdem.org .
+
 ### Ansible
+* Canonical source: https://github.com/FOSDEM/infrastructure/blob/master/ansible/docs/video.md
+
 Some ad-hoc commands:
  * <pre>ansible --user=root -a "<command-here>" <group></pre>
  * Start the video recording on all video boxes:
