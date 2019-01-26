@@ -11,10 +11,8 @@
 #### Firefox configuration for handling tcp links
 * Start Firefox and open about:config
 * Right-click -> New -> Boolean -> Name: network.protocol-handler.expose.tcp -> Value -> false
-* Find a tcp:// video link:
- * If you're on the FOSDEM video network, you can grab a link from the control.video.fosdem.org section below.
- * Otherwise, here's how to fabricate your own. This will create a local tcp unicast video stream on port 8899 (hardcoded) from it:
-   * <pre>ffmpeg -re -i ~/video/varia/how_not_to_launch_a_rocket.mp4 -c copy -f mpegts - | sproxy</pre>
+* Create a mpegts tcp video stream. This will create one locally on port 8899 (hardcoded):
+<pre>ffmpeg -re -i foo.mp4 -c copy -f mpegts - | sproxy</pre>
 * Create a html file with a link to tcp://localhost:8899.
 * Click the tpc://localhost:8899 link from Firefox. This registers mpv as the application to deal with tcp:// links and starts the video.
 
