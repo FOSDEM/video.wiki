@@ -61,6 +61,9 @@
 
 ### Erase stale data
 * Erase stale data from videoboxes, streamdumps, stream backends. See https://github.com/FOSDEM/infrastructure/blob/master/ansible/docs/video.md#erasing-all-data .
+  * video-box: `ansible-playbook playbooks/site.yml --user root --limit video-box --extra-vars '{"destroy_all_videobox_data": True}'`
+  * video-streamer-backend: `ansible-playbook playbooks/site.yml --user root --limit video-streamer-backend --extra-vars '{"destroy_all_streambackend_data": True}'`
+  * video-stream-dump: `ansible-playbook playbooks/site.yml --user root --limit video-stream-dump --extra-vars '{"destroy_all_streamdump_data": True}'`
 
 ### Enable stream dumps
 Enable dumps on streamdump0.video.fosdem.org, streamdump-external0.video.fosdem.org .
