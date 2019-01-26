@@ -12,7 +12,7 @@
 * Start Firefox and open about:config
 * Right-click -> New -> Boolean -> Name: network.protocol-handler.expose.tcp -> Value -> false
 * Create a mpegts tcp video stream. This will create one locally on port 8899 (hardcoded):
-<pre>ffmpeg -re -i foo.mp4 -c copy -f mpegts - | sproxy</pre>
+<pre>while true; do ffmpeg -re -i foo.mp4 -c copy -f mpegts - | sproxy; done</pre>
 * Create a html file with a link to tcp://localhost:8899.
 * Click the tpc://localhost:8899 link from Firefox. This registers mpv as the application to deal with tcp:// links and starts the video.
 
