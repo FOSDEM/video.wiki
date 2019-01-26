@@ -3,9 +3,24 @@
 ## PRE-FOSDEM
 ## Preparation for VOC admins
 ### Install packages on your machine:
+* ansible 2.7 (debian stable backports or debian buster)
+* avahi-daemon avahi-discover
 * mpv
 * parallel-ssh
-* ansible 2.7 (debian stable backports or debian buster)
+* sproxy (git clone from https://github.com/FOSDEM/video-sproxy , make static binary, drop in $PATH)
+#### Firefox configuration for handling tcp links
+* Start Firefox and open about:config
+* Right-click -> New -> Boolean -> Name: network.protocol-handler.expose.tcp -> Value -> false
+* Find a tcp:// video link:
+ * If you're on the FOSDEM video network, you can grab a link from the control.video.fosdem.org section below.
+ * Otherwise, here's how to fabricate your own:
+   * Create a local udp multicast video stream from an mp4 file:
+<pre>ffmpeg -i foo.mp4 -c copy -f mpegts 'udp://227.0.0.2:9000&overrun_nonfatal=1&buffer_size=81921024&fifo_size=178481'</pre>
+   * Pick up the udp stream and create a local tcp unicast video stream on port 8899 (hardcoded) from it:
+<pre>ffmpeg -i udp://227.0.0.2:9000 -c copy -f mpegts - | sproxy</pre>
+* Create a html file with a link to tcp://localhost:8899.
+* Click the link from Firefox. This registers mpv as the application to deal with tcp:// links and starts the video.
+
 ### Study
  * read general video manual: https://github.com/FOSDEM/video/blob/master/instructions/FOSDEM_AV_manual.pdf
  * read up on ansible (see below)
@@ -102,4 +117,4 @@ TODO how to deploy a different room config to a spare box running the latest box
  
 TODO how to deploy a different room config to a spare voctop running the latest voctop config for another room (TODO would require a spare voctop to be deployed)
  
- 
+[test](mpv tcp://ud2220-cam.local:8899/?timeout=2000000)
