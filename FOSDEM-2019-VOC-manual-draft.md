@@ -33,8 +33,9 @@
 * set up metal racks
   * in K1105, move to server room when ready
   * video team and/or general volunteers
-* unpack laptops, switch(es?)
-  * Switch: 1x48port, last year was the Juniper from the office
+* unpack laptops, switch
+  * Juniper ex2200 (48 ports)
+  * attention: ports 44-47 are bond/trunk with 4x1g config!!, cable accordingly
 * power & network cabling
   * switch, voctops, streamdumper-local, control
   * take pictures of the physical setup for future documentation
