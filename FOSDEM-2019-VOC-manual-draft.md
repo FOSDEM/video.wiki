@@ -3,44 +3,44 @@
 ## PRE-FOSDEM
 ## Preparation for VOC admins
 ### Install packages on your machine:
- * mpv
- * parallel-ssh
- * ansible 2.7 (debian stable backports or debian buster)
+* mpv
+* parallel-ssh
+* ansible 2.7 (debian stable backports or debian buster)
 ### Study
  * read general video manual: https://github.com/FOSDEM/video/blob/master/instructions/FOSDEM_AV_manual.pdf
  * read up on ansible (see below)
 
 ## Friday buildup
 ## Physical buildup: server room
- * set up metal racks
-   * in K1105, move to server room when ready
-   * video team and/or general volunteers
- * unpack laptops, switch(es?)
-   * TODO what switching hardware?
-     * needs? 2*24 ports or 1*48? provided by network?
-     * what did we use last year?
- * power & network cabling
-   * switch, voctops, streamdumper-local, control
-   * take pictures of the physical setup for future documentation
-   * TODO who? only trusted people in the server room
+* set up metal racks
+  * in K1105, move to server room when ready
+  * video team and/or general volunteers
+* unpack laptops, switch(es?)
+  * TODO what switching hardware?
+  * needs? 2*24 ports or 1*48? provided by network?
+  * what did we use last year?
+* power & network cabling
+  * switch, voctops, streamdumper-local, control
+  * take pictures of the physical setup for future documentation
+  * TODO who? only trusted people in the server room
  
 ### Physical buildup: VOC
- * boxes with video related gear:
+* boxes with video related gear:
   * specific corner?
   * stack on tables?
   * remove lids
- * tables, chairs
- * power strip
- * big screen:
-   * straps
-   * x240 laptop
-   * mini dp to hdmi adapter
- * video vlan:
-   * 24 port switch
+* tables, chairs
+* power strip
+* big screen:
+  * straps
+  * x240 laptop
+  * mini dp to hdmi adapter
+* video vlan:
+  * 24 port switch
 
 ### Ansible
 Some ad-hoc commands:
- * ansible --user=root -a "<command-here>" <group>
+ * <pre>ansible --user=root -a "<command-here>" <group></pre>
  * Start the video recording on all video boxes:
    <pre>ansible --user=root -a "service video-recorder start" video-box</pre>
  * Check uptime on all video related boxes:
@@ -51,8 +51,8 @@ Some ad-hoc commands:
    <pre>ansible --user=root -m ping video-box</pre>
 
 ### Control.video.fosdem.org
- * overview screen of 26rooms
- * important urls:
+* overview screen of 26rooms
+* important urls:
   * https://control.video.fosdem.org/all.html : all cams, slides, composites
   * https://control.video.fosdem.org/cams.html : cams only
   * https://control.video.fosdem.org/aw.html : aw only
@@ -61,36 +61,29 @@ Some ad-hoc commands:
   * https://control.video.fosdem.org/k.html : k only
   * https://control.video.fosdem.org/ua.html : ua only (TODO)
   * https://control.video.fosdem.org/ud.html : ud only (TODO)
- * TODO split u overview into UA <-> UD
-   * outsourced by Vasil to Bulgarian gang
- * TODO redeploy control.video.fosdem.org
- * TODO grafana with all audio monitoring, again on a big screen
+    * TODO split u overview into UA <-> UD
+      * outsourced by Vasil to Bulgarian gang
+* TODO redeploy control.video.fosdem.org
+* TODO grafana with all audio monitoring, again on a big screen
   * url? who?
-• cycle through mpv playlist (strange voctomix delays, stuttering?)
-∘ create a playlist on the beforehand per type: videoboxes-slides
+* cycle through mpv playlist (strange voctomix delays, stuttering?)
+  *? create a playlist on the beforehand per type: videoboxes-slides
+* check correct artwork on voctops: background.raw
+* switch on dumpers: TODO how? anything to do?
+  * local dumper
+  * remote dumper
 
-• check correct artwork on voctops: background.raw
-
-
-• switch recording on on video boxes
-∘ how to do this in parallell? parallel-ssh?
-‣ grep slides.video.fosdem.org fosdem/infrastructure/ansible/hosts > videoboxes.hosts
-‣ grep cam.video.fosdem.org fosdem/infrastructure/ansible/hosts >> videoboxes.hosts
-‣ parallel-ssh -h videoboxes.hosts service video-recorder start
-
-• switch on dumpers: anything to do?
-∘ local
-∘ remote
-
-• restart the ingestion service on a specific video box?
-
-• watch the pre-mixing mp4 stream from a specific video box
-∘ port 8898 = to voctop? (starts slower, no point)
-∘ port 8899 = to dumper? (starts immediately)
-∘ mpv tcp://{{ config.room }}-cam.local:8898/?timeout=2000000
-∘ mpv tcp://{{ config.room }}-slides.local:8898/?timeout=2000000
-∘ mpv tcp://ud2120-voctop.video.fosdem.org:8899
-∘ ip to (m)dns mappings?
+* TODO restart the ingestion service on a specific video box?
+* watch the pre-mixing mp4 stream from a specific video box
+ * port 8898 = to voctop? (starts slower, no point)
+ * port 8899 = to dumper? (starts immediately)
+* Watch a specific cam box with the least delay possible:
+<pre>mpv tcp://{{ config.room }}-cam.local:8899/?timeout=2000000</pre>
+* Watch a specific slides box with the least delay possible:
+<pre>mpv tcp://{{ config.room }}-slides.local:8899/?timeout=2000000</pre>
+* Watch a specific voctop output stream with the least delay possible:
+TODO check<pre>mpv tcp://ud2120-voctop.video.fosdem.org:8899</pre>
+* ip to (m)dns mappings?
   * BOXNAME.local, just make sure you have avahi running
   * tcp://ud2120-voctop.local.... should work
   
