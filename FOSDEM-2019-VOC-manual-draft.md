@@ -26,9 +26,7 @@
   * in K1105, move to server room when ready
   * video team and/or general volunteers
 * unpack laptops, switch(es?)
-  * TODO what switching hardware?
-  * needs? 2*24 ports or 1*48? provided by network?
-  * what did we use last year?
+  * Switch: 1x48port, last year was the Juniper from the office
 * power & network cabling
   * switch, voctops, streamdumper-local, control
   * take pictures of the physical setup for future documentation
