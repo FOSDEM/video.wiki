@@ -11,6 +11,9 @@
 * mpv
 * parallel-ssh
 * sproxy (git clone from https://github.com/FOSDEM/video-sproxy , make static binary, drop in $PATH)
+## Ansible configuration
+* Make sure you have run `update-privatefiles.sh` before running ansible. See https://github.com/FOSDEM/infrastructure/blob/master/ansible/docs/video.md#video-boxes-video-box-role
+
 ### Firefox configuration for handling tcp links
 * Install mpvwrap from https://raw.githubusercontent.com/FOSDEM/video/master/software/mpvwrap/mpvwrap into $PATH (/usr/bin ?). Don't forget to chmod a+x it.
 * Start Firefox and open about:config
