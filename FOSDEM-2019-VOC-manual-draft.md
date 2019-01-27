@@ -80,6 +80,11 @@ Some ad-hoc commands:
    <pre>ansible --user=root -m shell -a "ip link | grep eth0" video-streamer-*</pre>
  * Check if all boxes respond:
    <pre>ansible --user=root -m ping video-box</pre>
+ * TODO Switch on the video stream dumpers:
+  * local dumper
+  * remote dumper
+ * TODO Restart the ingestion service on a specific video box:
+   <pre>TODO</pre>
 
 ### Control.video.fosdem.org
 As a VOC admin, you can use this web based control center to manage the raw video streams. You can control the scenes in the stream the general public will see, and you get one-click access to all underlying raw tcp video streams.
@@ -95,16 +100,6 @@ Important urls:
   * https://control.video.fosdem.org/k.html : k only
   * https://control.video.fosdem.org/ua.html : ua only
   * https://control.video.fosdem.org/ud.html : ud only
-
-* TODO redeploy control.video.fosdem.org
-* ?TODO redeploy a contro.video.fosdem.org cold spare
-* TODO grafana with all audio monitoring, again on a big screen
-  * url? who?
-* switch on dumpers: TODO how? anything to do?
-  * local dumper
-  * remote dumper
-
-* TODO restart the ingestion service on a specific video box?
 
 ### Raw streams
 A few important things to know when trying to directly watch the internal mpegts streams:
