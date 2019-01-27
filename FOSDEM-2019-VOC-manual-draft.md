@@ -106,21 +106,18 @@ Important urls:
   * remote dumper
 
 * TODO restart the ingestion service on a specific video box?
-* watch the pre-mixing mp4 stream from a specific video box
- * port 8898 = to voctop? (starts slower, no point)
- * port 8899 = to dumper? (starts immediately)
-* Watch a specific cam box with the least delay possible:
+### Raw streams
+A few important things to know when trying to directly watch the internal mpegts streams:
+ * All video vlan boxes are mdns addressable: $ROOM_NAME-slides.local, $ROOM_NAME-cam.local, $ROOM_NAME-voctop.local .
+ * All of them expose their mpegts video stream on port 8899. There is also a stream on port 8898 for slides and cams, but that is slower to respond because of buffering.
+
+To watch a specific box with the least delay possible:
 <pre>mpv tcp://{{ config.room }}-cam.local:8899/?timeout=2000000</pre>
-* Watch a specific slides box with the least delay possible:
-<pre>mpv tcp://{{ config.room }}-slides.local:8899/?timeout=2000000</pre>
-* Watch a specific voctop output stream with the least delay possible:
-TODO check<pre>mpv tcp://ud2120-voctop.video.fosdem.org:8899</pre>
-* ip to (m)dns mappings?
-  * BOXNAME.local, just make sure you have avahi running
-  * tcp://ud2120-voctop.local.... should work
-  
-TODO troubleshooting physical boxes returned (we have only 1 spare per type!)
- -> Mark?
+mpv tcp://{{ config.room }}-slides.local:8899/?timeout=2000000</pre>
+mpv tcp://ud2120-voctop.video.fosdem.org:8899</pre>
+
+### Troubleshooting physical boxes  
+We have only 1 spare per type, so we'll have to be creative here.
  
 TODO how to deploy a different room config to a spare box running the latest box config for another room (ansible) as quickly as possible
 * edit hosts in  your local checkout, set ansible_host to the IP of the target box
