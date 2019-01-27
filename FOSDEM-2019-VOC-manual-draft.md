@@ -31,7 +31,7 @@
  * read up on ansible (see below)
 
 ## Friday buildup
-## Physical buildup: server room
+### Physical buildup: server room
 * set up metal racks
   * in K1105, move to server room when ready
   * video team and/or general volunteers
@@ -57,14 +57,13 @@
 * video vlan:
   * 24 port switch (dumb, supplied by network team)
 
-
-
 ### Erase stale data
 * Erase stale data from videoboxes, streamdumps, stream backends. See https://github.com/FOSDEM/infrastructure/blob/master/ansible/docs/video.md#erasing-all-data .
   * video-box: `ansible-playbook playbooks/site.yml --user root --limit video-box --extra-vars '{"destroy_all_videobox_data": True}'`
   * video-streamer-backend: `ansible-playbook playbooks/site.yml --user root --limit video-streamer-backend --extra-vars '{"destroy_all_streambackend_data": True}'`
   * video-stream-dump: `ansible-playbook playbooks/site.yml --user root --limit video-stream-dump --extra-vars '{"destroy_all_streamdump_data": True}'`
 
+## During the conference
 ### Enable stream dumps
 Enable dumps on streamdump0.video.fosdem.org, streamdump-external0.video.fosdem.org .
 
@@ -106,6 +105,7 @@ Important urls:
   * remote dumper
 
 * TODO restart the ingestion service on a specific video box?
+
 ### Raw streams
 A few important things to know when trying to directly watch the internal mpegts streams:
  * All video vlan boxes are mdns addressable: $ROOM_NAME-slides.local, $ROOM_NAME-cam.local, $ROOM_NAME-voctop.local .
@@ -115,6 +115,11 @@ To watch a specific box with the least delay possible:
 <pre>mpv tcp://{{ config.room }}-cam.local:8899/?timeout=2000000
 mpv tcp://{{ config.room }}-slides.local:8899/?timeout=2000000
 mpv tcp://ud2120-voctop.video.fosdem.org:8899</pre>
+
+### Audio monitoring
+An visual overview of audio in all rooms will be available at:
+ * http://control.video.fosdem.org:3000
+ * TODO SuperQ provided URL
 
 ### Troubleshooting physical boxes  
 We have only 1 spare per type, so we'll have to be creative here.
