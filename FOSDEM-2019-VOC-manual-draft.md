@@ -112,7 +112,6 @@ mpv tcp://ud2120-voctop.video.fosdem.org:8899</pre>
 ### Audio monitoring
 An visual overview of audio in all rooms will be available at:
  * http://control.video.fosdem.org:3000
- * TODO SuperQ provided URL
 
 ### Troubleshooting physical boxes  
 We have only 1 spare per type, so we'll have to be creative here.
