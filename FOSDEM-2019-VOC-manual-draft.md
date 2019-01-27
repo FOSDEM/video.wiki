@@ -81,8 +81,8 @@ Some ad-hoc commands:
    <pre>ansible --user=root -m shell -a "ip link | grep eth0" video-streamer-*</pre>
  * Check if all boxes respond:
    <pre>ansible --user=root -m ping video-box</pre>
- * TODO Restart the ingestion service on a specific video box:
-   <pre>TODO</pre>
+ * Restart the ingestion service on a specific video box:
+TODO CHECK IF VALID   <pre>ansible --user=root -a "service bmd-receiver restart" video-box --limit aw1120-slides*</pre>
 
 ### Control.video.fosdem.org
 As a VOC admin, you can use this web based control center to manage the raw video streams. You can control the scenes in the stream the general public will see, and you get one-click access to all underlying raw tcp video streams.
