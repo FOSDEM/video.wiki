@@ -65,7 +65,8 @@
 
 ## During the conference
 ### Enable stream dumps
-Enable dumps on streamdump0.video.fosdem.org, streamdump-external0.video.fosdem.org .
+Enable dumps on streamdump0.video.fosdem.org, streamdump-external0.video.fosdem.org:
+* <pre>ansible --user=root -a "service video-streamdump-* start" video-stream-dump*</pre>
 
 ### Ansible
 * Canonical source: https://github.com/FOSDEM/infrastructure/blob/master/ansible/docs/video.md
