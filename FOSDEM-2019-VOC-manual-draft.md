@@ -112,18 +112,15 @@ A few important things to know when trying to directly watch the internal mpegts
  * All of them expose their mpegts video stream on port 8899. There is also a stream on port 8898 for slides and cams, but that is slower to respond because of buffering.
 
 To watch a specific box with the least delay possible:
-<pre>mpv tcp://{{ config.room }}-cam.local:8899/?timeout=2000000</pre>
-mpv tcp://{{ config.room }}-slides.local:8899/?timeout=2000000</pre>
+<pre>mpv tcp://{{ config.room }}-cam.local:8899/?timeout=2000000
+mpv tcp://{{ config.room }}-slides.local:8899/?timeout=2000000
 mpv tcp://ud2120-voctop.video.fosdem.org:8899</pre>
 
 ### Troubleshooting physical boxes  
 We have only 1 spare per type, so we'll have to be creative here.
  
-TODO how to deploy a different room config to a spare box running the latest box config for another room (ansible) as quickly as possible
+### Deploy a room to a spare videobox or voctop
+TODO To to deploy a different room config to a spare box running the latest box config for another room (ansible) as quickly as possible
 * edit hosts in  your local checkout, set ansible_host to the IP of the target box
 * ansible-playbook playbooks/site.yml  -i hosts.vk --limit BOXNAME.video.fosdem.org
 * update dhcp config with new MAC
-* DONE
-
- 
-TODO how to deploy a different room config to a spare voctop running the latest voctop config for another room (TODO would require a spare voctop to be deployed)
