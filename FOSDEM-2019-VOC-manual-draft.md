@@ -81,9 +81,6 @@ Some ad-hoc commands:
    <pre>ansible --user=root -m shell -a "ip link | grep eth0" video-streamer-*</pre>
  * Check if all boxes respond:
    <pre>ansible --user=root -m ping video-box</pre>
- * TODO Switch on the video stream dumpers:
-  * local dumper
-  * remote dumper
  * TODO Restart the ingestion service on a specific video box:
    <pre>TODO</pre>
 
