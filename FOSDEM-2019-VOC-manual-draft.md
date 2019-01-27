@@ -119,12 +119,10 @@ mpv tcp://ud2120-voctop.video.fosdem.org:8899</pre>
 ### Troubleshooting physical boxes  
 We have only 1 spare per type, so we'll have to be creative here.
  
-### Deploy a room to a spare videobox or voctop
+### Deploy a new room to a spare cam, slides or voctop box
 To quickly deploy a different room config to a spare box running the latest box config for another room:
-* Update the `hosts` file entry for the box you want to replace in the root of your local ansible checkout:
+* Update the `hosts` file entry for the cam, slides or voctop box you want to replace in the root of your local ansible checkout:
 <pre>sed -i 's/\(ROOMNAME-BOXTYPE.video.fosdem.org\)/\1 ansible_host=CURRENT_IP_OF_REPLACEMENT_BOX/g' hosts</pre>
-In practice, this would look like:
-<pre>sed -i 's/\(h1308-voctop.video.fosdem.org\)/\1 ansible_host=192.168.1.10/g' hosts</pre>
 * Deploy to the box from ansible:
 <pre>ansible-playbook playbooks/site.yml  -i hosts --limit ROOMNAME-BOXTYPE.video.fosdem.org</pre>
 * Update dhcp config with replacement box mac address & reload dhcp server. TODO
