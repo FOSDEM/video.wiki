@@ -91,15 +91,11 @@ Some ad-hoc commands:
   * https://control.video.fosdem.org/h.html : h only
   * https://control.video.fosdem.org/j.html : j only
   * https://control.video.fosdem.org/k.html : k only
-  * https://control.video.fosdem.org/ua.html : ua only (TODO)
-  * https://control.video.fosdem.org/ud.html : ud only (TODO)
-    * TODO split u overview into UA <-> UD
-      * outsourced by Vasil to Bulgarian gang
+  * https://control.video.fosdem.org/ua.html : ua only
+  * https://control.video.fosdem.org/ud.html : ud only
 * TODO redeploy control.video.fosdem.org
 * TODO grafana with all audio monitoring, again on a big screen
   * url? who?
-* cycle through mpv playlist (strange voctomix delays, stuttering?)
-  *? create a playlist on the beforehand per type: videoboxes-slides
 * check correct artwork on voctops: background.raw
 * switch on dumpers: TODO how? anything to do?
   * local dumper
@@ -119,9 +115,6 @@ TODO check<pre>mpv tcp://ud2120-voctop.video.fosdem.org:8899</pre>
   * BOXNAME.local, just make sure you have avahi running
   * tcp://ud2120-voctop.local.... should work
   
-• react to irc calls
-this is old, what should it do? ->• ffmpeg -i ~/video/varia/how_not_to_launch_a_rocket.mp4 -c copy -f mpegts 'udp://227.0.0.2:9000&overrun_nonfatal=1&buffer_size=81921024&fifo_size=178481'
-
 TODO troubleshooting physical boxes returned (we have only 1 spare per type!)
  -> Mark?
  
@@ -133,5 +126,3 @@ TODO how to deploy a different room config to a spare box running the latest box
 
  
 TODO how to deploy a different room config to a spare voctop running the latest voctop config for another room (TODO would require a spare voctop to be deployed)
- 
-[test](mpv tcp://ud2220-cam.local:8899/?timeout=2000000)
