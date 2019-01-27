@@ -55,7 +55,7 @@
   * x240 laptop
   * mini dp to hdmi adapter
 * video vlan:
-  * 24 port switch
+  * 24 port switch (dumb, supplied by network team)
 
 
 
@@ -83,8 +83,11 @@ Some ad-hoc commands:
    <pre>ansible --user=root -m ping video-box</pre>
 
 ### Control.video.fosdem.org
-* overview screen of 26rooms
-* important urls:
+As a VOC admin, you can use this web based control center to manage the raw video streams. You can control the scenes in the stream the general public will see, and you get one-click access to all underlying raw tcp video streams.
+
+Devroom video managers use one page each on this platform to switch scenes.
+
+Important urls:
   * https://control.video.fosdem.org/all.html : all cams, slides, composites
   * https://control.video.fosdem.org/cams.html : cams only
   * https://control.video.fosdem.org/aw.html : aw only
@@ -93,10 +96,11 @@ Some ad-hoc commands:
   * https://control.video.fosdem.org/k.html : k only
   * https://control.video.fosdem.org/ua.html : ua only
   * https://control.video.fosdem.org/ud.html : ud only
+
 * TODO redeploy control.video.fosdem.org
+* ?TODO redeploy a contro.video.fosdem.org cold spare
 * TODO grafana with all audio monitoring, again on a big screen
   * url? who?
-* check correct artwork on voctops: background.raw
 * switch on dumpers: TODO how? anything to do?
   * local dumper
   * remote dumper
