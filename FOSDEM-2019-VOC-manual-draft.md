@@ -115,6 +115,8 @@ An visual overview of audio in all rooms will be available at:
 
 ### Troubleshooting physical boxes  
 We have only 1 spare per type, so we'll have to be creative here.
+
+There is a box with video repair tools and spare parts. Currently box 69. See https://etherpad.fosdem.org/p/inventory . Ask Mark, Luc "libv" Verhaegen, Vasil or Gerry for more info if needed.
  
 ### Deploy a new room to a spare cam, slides or voctop box
 To quickly deploy a different room config to a spare box running the latest box config for another room:
