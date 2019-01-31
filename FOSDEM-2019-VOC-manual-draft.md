@@ -114,9 +114,14 @@ To watch a specific box with the least delay possible:
 mpv tcp://{{ config.room }}-slides.local:8899/?timeout=2000000
 mpv tcp://ud2120-voctop.video.fosdem.org:8899</pre>
 
+### Status monitoring
+Some Grafana dashboards for video system status:
+
+ * https://grafana.n.fosdem.net/d/gRPrJf_iz/videobox-status
+
 ### Audio monitoring
 An visual overview of audio in all rooms will be available at:
- * http://control.video.fosdem.org:3000
+ * https://grafana.n.fosdem.net/d/O8OLff_ik/audio-overview
 
 ### Troubleshooting physical boxes  
 We have only 1 spare per type, so we'll have to be creative here.
