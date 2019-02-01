@@ -137,3 +137,9 @@ To quickly deploy a different room config to a spare box running the latest box 
 * Update dhcp config with replacement box mac address & reload dhcp server. TODO
 * Don't forget to revert ansible to the canonical hosts file:
 <pre>git checkout -- hosts</pre>
+
+### check the resolution of a camera
+
+<pre>ssh root@k3201-cam.video.fosdem.org 'grep display /mnt/ssd/bmd-streamer.log|tail -n1' </pre>
+or 
+<pre>ffprobe tcp://k3201-cam.video.fosdem.org:8899/</pre>
