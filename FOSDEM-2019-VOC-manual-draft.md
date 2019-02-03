@@ -123,6 +123,13 @@ Some Grafana dashboards for video system status:
 An visual overview of audio in all rooms will be available at:
  * https://grafana.n.fosdem.net/d/O8OLff_ik/audio-overview
 
+### Alerts
+
+**VideoRecorderFailed** The `video-recorder.service` is marked as failed on a cam/slide box.
+
+* `systemctl status video-recorder.service`
+* `journalctl -u video-recorder.service`
+
 ### Troubleshooting physical boxes  
 We have only 1 spare per type, so we'll have to be creative here.
 
