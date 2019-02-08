@@ -1,0 +1,13 @@
+In our current setup, we make use of a hdmi scaler, an active hdmi splitter, a fpga based hw h.264 encoder which not only is a black box, it also is quite expensive.
+
+All of these things have to work together, and are hard to control. For instance, we are currently configuring the scaler through an IR led connected to the banana pi 3.5mm headphone socket, with specific pcm files being played to achieve specific menu steps.
+
+All of this is not only a mass of cables, it adds a lot of potential 
+
+If we can get HDMI into the A20 SoC, we can take advantage of a lot of functionality of the Allwinner A20, namely:
+- input scaling
+- open source h.264 encoding on cedrus
+- direct preview on the 3.5" lcd using overlays.
+- using the hdmi output for the projector, using the display engine for scaling to match the projector.
+
+If we create a custom HDMI to parallel RGB/YUV422/CCIR656 board, we can tie this into the camera input connector. From there we can
