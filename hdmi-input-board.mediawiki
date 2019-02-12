@@ -19,13 +19,17 @@ Finally, by having a scaler, then a splitter, then an encoder, we copy a lot of 
 == A solution ==
 
 If we can get HDMI into the A20 SoC (through the camera connection), we can take advantage of a lot of functionality of the Allwinner A20, namely:
-- input scaling
-- open source h.264 encoding on cedrus
-- direct preview on the 3.5" lcd using overlays.
-- using the hdmi output for the projector, using the display engine for scaling to match the projector.
+* input scaling
+* open source h.264 encoding on cedrus
+* direct preview on the 3.5" lcd using overlays.
+* using the hdmi output for the projector, using the display engine for scaling to match the projector.
 
 We then basically get a frame from the camera and scale it to a buffer, then use the same buffer 3 times; once for encoding, twice for scanout to both LCD and HDMI. While all of this will tax the system bus, nothing will be copied, apart from, of course, the h.264 encoded video.
 
-We will need to create a custom HDMI to parallel RGB/YUV422/CCIR656 board that we can tie into the camera input connector. From some preliminary research, the sii1227a seems like a suitable and readily available chip to base this board around.
+We will need to create a custom HDMI to parallel RGB/YUV422/CCIR656 board that we can tie into the camera input connector. And if that is done, we '''simply''' need to fix up and write the driver support, and then tie everything together... Easy... Right?
 
-Since the sii1227a outputs sound over i2s, and the banana pi does not have the A20 I2S pads connected, and instead has 2 line in channels on the camera connector, we also need to include a chip which takes i2s and turns it into analog audio. The AKM AK4386 seems like a cheap and ubiquitous solution for this.
+= Preliminary design choices =
+
+From some preliminary research, the sii1127a (sii1127actu) seems like a suitable and readily available chip to base this board around. This is hand solderable, outputs RGB/YUV422/CCIR656 according to configuration (over i2c), has a built in DDC bus and (uploadable) edid rom. Datasheet is readily available, and the usual electronics stores have masses of these in stock at 5-8usd.
+
+Since the sii1127a outputs sound over i2s, and the banana pi does not have the A20 I2S pads connected, and instead has 2 line in channels on the camera connector, we also need to include a chip which takes i2s and turns it into analog audio. The AKM AK4386 seems like a cheap and ubiquitous solution for this, and costs less than half a dollar.
