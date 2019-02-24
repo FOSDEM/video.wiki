@@ -116,6 +116,14 @@ How many do we need?
 * (preferably) one for running a pxe server to get things installed
 * (optional) one presentation laptop per room streamed
 
+## Beamers
+The rooms probably come with beamers. We'd like to know:
+* if these are 4/3 or 16/9
+* what resolution they support
+* what inputs they support: VGA, HDMI, or both
+* where these inputs are physically located in the room, compared to the speaker
+
 ## TODO
 * precrimped short & long network cables
-* 
+* power extension cords
+* room maps with network and power indicated
