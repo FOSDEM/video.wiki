@@ -6,7 +6,7 @@ You'll need:
 * camera gear: tripod, camera, hdmi or sdi cables
 * audio gear: lavallier microphones for speakers, wireless hand microphones for audience questions and panel discussions
 * preparation time
-* projectors
+* beamers
 * (optional) tested laptops
 
 Let's go over all of these in more detail.
@@ -22,9 +22,10 @@ HINT: We use the IKEA Koppla 3x USB chargers. They're cheap, decent quality and 
 ## A video operations room
 Not required when streaming just one room. Highly recommended otherwise.
 
-In this room, we need space for:
+In this room, we need:
 * a desk for two people and their laptops
 * a well ventilated household rack for streaming gear (video processing laptops, backup system, network switches, ...). We recommend the IKEA Omar 92x36x94 cm metal shelving rack if available in your corner of the world. It's cheap, decent quality, offers excellent venting, and stores compactly. One Omar rack will suffice for up to 8 rooms.
+* (recommended) a big lcd screen with hdmi input
 
 ## Network
 Don't worry if you don't immediately understand the below section. Ask the venue network administrator for help. Lacking that, consult with us and we'll do our best to help you the best we can.
