@@ -17,7 +17,9 @@ Experience teaches us it is very useful to have as much information about the ve
 * a roster of room names and their use during the conference
 * maps of the rooms, with power, wired network, audio and video connections clearly mapped out
 * precise map of the entire venue
-* pictures of the inside of the venue. HINT: mapillary.com might allow you to make a good view.
+* pictures of the inside of the venue:
+  * HINT: mapillary.com might allow you to make a good view
+* pictures, manuals, precise location of all a/v gear on site: beamers, audio mixers, microphones (!!!)
 * phone and email for:
   * venue network responsible (!!!)
   * venue a/v responsible (if applicable)
