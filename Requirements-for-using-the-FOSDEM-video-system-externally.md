@@ -69,7 +69,9 @@ For bigger rooms that require amplification of the presenter, or for smaller roo
 The setup will be similar to our [cabling diagram for large rooms at FOSDEM](https://raw.githubusercontent.com/FOSDEM/video/master/graph/cabling_large_rooms.png)
 
 ### Lavalier microphone
-We highly recommend the Sennheiser AVX ME2 lavalier microphone. There are five variants of this product available, each license free in its specific area:
+As long as the microphone receiver has XLR out, we'll probably manage.
+
+That said, we highly recommend the Sennheiser AVX ME2 lavalier microphone. There are five variants of this product available, each license free in its specific area:
   * EU (Sennheiser product code 505851)
   * UK (Sennheiser product code 505855)
   * US set 4 (Sennheiser product code 505861)
@@ -78,8 +80,27 @@ We highly recommend the Sennheiser AVX ME2 lavalier microphone. There are five v
   * US set 5 (Sennheiser product code 505867)
 
 ### Hand microphone
-We highly recommend the Sennheiser AVX ME835 hand microphone. There are four variants of this product available, each license free in its specific area:
+As long as the microphone receiver has XLR out, we'll probably manage. We highly recommend the Sennheiser AVX ME835 hand microphone. There are four variants of this product available, each license free in its specific area:
   * EU (Sennheiser product code 505853)
   * LA (Sennheiser product code 506159)
   * US (Sennheiser product code 505863)
   * UK (Sennheiser product code 505857)
+
+### Mixer
+Has the room itself got a mixer and amplification system already? Then we need detailed documentation: pictures of it its current state, and a pdf of the manual in English.
+
+No reliable mixer available? These are often difficult and not at all cost effective to rent, but they're relatively cheap. We have two  widely available recommendations for you:
+* The Yamaha MG10 is around 150€ and sufficient for our needs.
+* The Soundcraft Ui12 is a tad bit more expensive at around 225€ and much easier for us, as we can manage it from the network.
+
+### XLR cables
+Get a pile of XLR cables. They're not that expensive.
+
+In the large rooms, XLR cables will need to be run:
+* from the mixer to the camera
+* from the mixer to the room amplification system
+
+Get a few short ones too, as [DI boxes](https://en.wikipedia.org/wiki/DI_unit) (see also below) may be needed to cut out ground loops from the audio system in large rooms.
+
+### DI boxes
+It's safest to have one [DI box](https://en.wikipedia.org/wiki/DI_unit) available per large room.
