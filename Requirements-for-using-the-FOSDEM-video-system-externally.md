@@ -42,7 +42,7 @@ We can do with less. Our minimum is 2Mbit per room, but that sacrifices resilien
 In case no wired network is available at all, for streaming just one room, a 4g uplink can often be just manageable. No guarantees though, as **4g spectrum can be congested, especially at tech conferences**!
 
 ## Audio gear
-* lavallier microphone. We highly recommend the Sennheiser AVX ME2 lavalier microphone. There are five variants of this product available: EU, LA, US (Sennheiser product code 505863), and UK, each license free in its specific area:
+* lavallier microphone. We highly recommend the Sennheiser AVX ME2 lavalier microphone. There are five variants of this product available, each license free in its specific area:
   * EU (Sennheiser product code 505851)
   * UK (Sennheiser product code 505855)
   * US set 4 (Sennheiser product code 505861)
