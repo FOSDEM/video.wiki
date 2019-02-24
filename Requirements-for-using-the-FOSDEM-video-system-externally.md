@@ -23,12 +23,14 @@ HINT: We use the IKEA Koppla 3x USB chargers. They're cheap, decent quality and 
 Not required when streaming just one room. Highly recommended otherwise.
 
 In this room, we need:
+* quiet
 * a desk for two people and their laptops
 * a well ventilated household rack for streaming gear (video processing laptops, backup system, network switches, ...). We recommend the IKEA Omar 92x36x94 cm metal shelving rack if available in your corner of the world. It's cheap, decent quality, offers excellent venting, and stores compactly. One Omar rack will suffice for up to 8 rooms.
-* (recommended) a big lcd screen with hdmi input
+* (recommended) a big lcd screen with hdmi input cable, displayport->hdmi, vga->hdmi, mini displayport->hdmi adapter
+* 2x headphones with 3.5mm connector. We usually use Sennheiser HD20x series headphones, but anything decent quality will do.
 
 ## Network
-Don't worry if you don't immediately understand the below section. Ask the venue network administrator for help. Lacking that, consult with us and we'll do our best to help you the best we can.
+Don't worry if you don't immediately understand the below section. Ask the venue network administrator for help. Lacking that, consult with us and we'll do our best to help you as best as we can.
 
 ### Uplink
 Our ideal setup requires:
@@ -42,6 +44,8 @@ We can do with less. Our minimum is 2Mbit per room, but that sacrifices resilien
 * backup streaming server (2Mbit)
 
 We need the video network and uplink separated from the visitor wifi network. Thing might or might not work without that separation. We just can't guarantee anything because we're not in control.
+
+HINT: A decent estimate of outgoing bandwidth can be obtained from http://speedtest.net .
 
 ### Wired network
 If no wired network is available, we strongly prefer setting one up. If we're driving, we bring our own gear. In case we're flying in, we need:
