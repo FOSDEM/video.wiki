@@ -58,14 +58,27 @@ If no wired network is available, we strongly prefer setting one up. If we're dr
 HINT: In case no wired network and/or wired uplink is available at all, for streaming just one room, a 4g uplink can often be just manageable. No guarantees though, as **4g spectrum can be congested, especially at tech conferences**!
 
 ## Audio gear
-* lavallier microphone. We highly recommend the Sennheiser AVX ME2 lavalier microphone. There are five variants of this product available, each license free in its specific area:
+### Small rooms
+For small rooms that require no amplification of the speaker's voice and no panel discussions, you can get away with a [lavalier microphone](https://en.wikipedia.org/wiki/Lavalier_microphone) for the speaker. This can be plugged into the camera's XLR input directly. Optionally the internal microphone of the camera for audience questions, or the speaker can be asked to repeat the question.
+
+The setup will be similar to our [cabling diagram for small rooms at FOSDEM](https://raw.githubusercontent.com/FOSDEM/video/master/graph/cabling_small_rooms.png)
+
+## Bigger rooms
+For bigger rooms that require amplification of the presenter, or for smaller rooms where panel discussions are to be held, a different setup is required. You want a lavalier microphone for the main speaker and one or more hand microphones for audience or panel discussion. These plug into a mixer that feeds the room amplification system and/or the camera.
+
+The setup will be similar to our [cabling diagram for large rooms at FOSDEM](https://raw.githubusercontent.com/FOSDEM/video/master/graph/cabling_large_rooms.png)
+
+### Lavalier microphone
+We highly recommend the Sennheiser AVX ME2 lavalier microphone. There are five variants of this product available, each license free in its specific area:
   * EU (Sennheiser product code 505851)
   * UK (Sennheiser product code 505855)
   * US set 4 (Sennheiser product code 505861)
   * AU (Sennheiser product code 506155)
   * LA (Sennheiser product code 506158)
   * US set 5 (Sennheiser product code 505867)
-* hand microphone. We highly recommend the Sennheiser AVX ME835 hand microphone. There are four variants of this product available, each license free in its specific area:
+
+### Hand microphone
+We highly recommend the Sennheiser AVX ME835 hand microphone. There are four variants of this product available, each license free in its specific area:
   * EU (Sennheiser product code 505853)
   * LA (Sennheiser product code 506159)
   * US (Sennheiser product code 505863)
