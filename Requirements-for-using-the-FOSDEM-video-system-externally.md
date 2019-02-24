@@ -29,6 +29,7 @@ In this room, we need space for:
 ## Network
 Don't worry if you don't immediately understand the below section. Ask the venue network administrator for help. Lacking that, consult with us and we'll do our best to help you the best we can.
 
+### Uplink
 Our ideal setup requires:
 * a separate vlan for video streaming
 * 10 Mbit of outgoing bandwidth ("upload speed") per room streamed
@@ -39,13 +40,17 @@ We can do with less. Our minimum is 2Mbit per room, but that sacrifices resilien
 * external dumps of the individual slides (2Mbit), camera (2Mbit) and mixed (2Mbit) streams
 * backup streaming server (2Mbit)
 
-If no wired network is available, we strongly prefer setting up one. If we're driving, we bring our own gear. In case we're flying in, we need:
+We need the video network and uplink separated from the visitor wifi network. Thing might or might not work without that separation. We just can't guarantee anything because we're not in control.
+
+### Wired network
+If no wired network is available, we strongly prefer setting one up. If we're driving, we bring our own gear. In case we're flying in, we need:
 * 3x RJ45 crimping tools
 * 1x good quality cable testers
 * 3x 100 RJ45 plugs
-* 3x 305m roll of cat5e cable
+* 3x 305m roll of cat5e cable (or more, depending on the venue layout)
+* helping hands with some crimping experience
 
-HINT: In case no wired network is available at all, for streaming just one room, a 4g uplink can often be just manageable. No guarantees though, as **4g spectrum can be congested, especially at tech conferences**!
+HINT: In case no wired network and/or wired uplink is available at all, for streaming just one room, a 4g uplink can often be just manageable. No guarantees though, as **4g spectrum can be congested, especially at tech conferences**!
 
 ## Audio gear
 * lavallier microphone. We highly recommend the Sennheiser AVX ME2 lavalier microphone. There are five variants of this product available, each license free in its specific area:
