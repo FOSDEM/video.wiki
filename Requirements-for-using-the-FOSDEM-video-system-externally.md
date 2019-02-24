@@ -39,6 +39,11 @@ We can do with less. Our minimum is 2Mbit per room, but that sacrifices resilien
 * external dumps of the individual slides (2Mbit), camera (2Mbit) and mixed (2Mbit) streams
 * backup streaming server (2Mbit)
 
+If no wired network is available, we prefer setting up one. What is needed for this in case we're flying in:
+* 3x RJ45 crimping tools
+* 1x good quality cable testers
+* 2x 100 RJ45 plugs
+
 In case no wired network is available at all, for streaming just one room, a 4g uplink can often be just manageable. No guarantees though, as **4g spectrum can be congested, especially at tech conferences**!
 
 ## Audio gear
