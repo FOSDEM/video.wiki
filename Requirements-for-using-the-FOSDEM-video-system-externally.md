@@ -125,5 +125,7 @@ The rooms probably come with beamers. We'd like to know:
 
 ## TODO
 * precrimped short & long network cables
+* hdmi cables
+* usb power banks (in case Sennheiser mics are used)
 * power extension cords
 * room maps with network and power indicated
