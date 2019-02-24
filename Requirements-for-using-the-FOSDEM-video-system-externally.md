@@ -24,9 +24,7 @@ Not required when streaming just one room. Highly recommended otherwise.
 
 In this room, we need space for:
 * a desk for two people and their laptops
-* a rack for streaming gear (video processing laptops, network switches)
-
-HINT: We use the IKEA Omar 92x36x94 cm metal shelving rack. It's cheap, decent quality, stores compactly and easily available in much of the world.
+* a well ventilated household rack for streaming gear (video processing laptops, backup system, network switches, ...). We recommend the IKEA Omar 92x36x94 cm metal shelving rack if available in your corner of the world. It's cheap, decent quality, offers excellent venting, and stores compactly. One Omar rack will suffice for up to 8 rooms.
 
 ## Network
 Don't worry if you don't immediately understand the below section. Ask the venue network administrator for help. Lacking that, consult with us and we'll do our best to help you the best we can.
