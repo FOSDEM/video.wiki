@@ -18,6 +18,9 @@ Experience teaches us it is very useful to have as much information about the ve
 * maps of the rooms, with power, wired network, audio and video connections clearly mapped out
 * precise map of the entire venue
 * pictures of the inside of the venue. HINT: mapillary.com might allow you to make a good view.
+* phone and email for:
+ * venue network responsible (!!!)
+ * venue a/v responsible (if applicable)
 
 ## Power
 The FOSDEM video boxes are on a 110v/230v power supply with [CEE 7/7 plug](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets#CEE_7/7_plug).
