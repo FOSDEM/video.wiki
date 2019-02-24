@@ -39,12 +39,13 @@ We can do with less. Our minimum is 2Mbit per room, but that sacrifices resilien
 * external dumps of the individual slides (2Mbit), camera (2Mbit) and mixed (2Mbit) streams
 * backup streaming server (2Mbit)
 
-If no wired network is available, we prefer setting up one. What is needed for this in case we're flying in:
+If no wired network is available, we strongly prefer setting up one. If we're driving, we bring our own gear. In case we're flying in, we need:
 * 3x RJ45 crimping tools
 * 1x good quality cable testers
-* 2x 100 RJ45 plugs
+* 3x 100 RJ45 plugs
+* 3x 305m roll of cat5e cable
 
-In case no wired network is available at all, for streaming just one room, a 4g uplink can often be just manageable. No guarantees though, as **4g spectrum can be congested, especially at tech conferences**!
+HINT: In case no wired network is available at all, for streaming just one room, a 4g uplink can often be just manageable. No guarantees though, as **4g spectrum can be congested, especially at tech conferences**!
 
 ## Audio gear
 * lavallier microphone. We highly recommend the Sennheiser AVX ME2 lavalier microphone. There are five variants of this product available, each license free in its specific area:
