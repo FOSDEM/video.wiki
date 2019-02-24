@@ -7,7 +7,7 @@ You'll need:
 * audio gear: lavallier microphones for speakers, wireless hand microphones for audience questions and panel discussions
 * preparation time
 * beamers
-* (optional) tested laptops
+* laptops: for video processing, (optionally) for speakers 
 
 Let's go over all of these in more detail.
 
@@ -54,6 +54,8 @@ If no wired network is available, we strongly prefer setting one up. If we're dr
 * 3x 100 RJ45 plugs
 * 3x 305m roll of cat5e cable (or more, depending on the venue layout)
 * helping hands with some crimping experience
+
+A robust switch is also needed. At FOSDEM, we use a used 48 port Juniper EX2200 for the video network for 24 rooms. Each of the video boxes we bring has a builtin unmanaged Gbit switch with 3 ports exposed.
 
 HINT: In case no wired network and/or wired uplink is available at all, for streaming just one room, a 4g uplink can often be just manageable. No guarantees though, as **4g spectrum can be congested, especially at tech conferences**!
 
@@ -104,3 +106,16 @@ Get a few short ones too, as [DI boxes](https://en.wikipedia.org/wiki/DI_unit) (
 
 ### DI boxes
 It's safest to have one [DI box](https://en.wikipedia.org/wiki/DI_unit) available per large room.
+
+### Laptops
+We use a rendering farm of used Lenovo Thinkpad X2xx series laptops for processing the video streams locally. Anything x220 or higher will do.
+
+How many do we need?
+* one per room streamed
+* one for dumping streams
+* (preferably) one for running a pxe server to get things installed
+* (optional) one presentation laptop per room streamed
+
+## TODO
+* precrimped short & long network cables
+* 
