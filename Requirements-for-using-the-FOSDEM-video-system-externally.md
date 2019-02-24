@@ -5,8 +5,17 @@ You'll need:
 * a reliable wired network or tools to build one
 * camera gear: tripod, camera, hdmi or sdi cables
 * audio gear: lavallier microphones for speakers, wireless hand microphones for audience questions and panel discussions
+* preparation time
+* projectors
+* (optional) tested laptops
 
 Let's go over all of these in more detail.
+
+## Power
+The FOSDEM video boxes are on a 110v/230v power supply with [CEE 7/7 plug](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets#CEE_7/7_plug)./7_plug.
+Any other gear requiring mains power that we bring is equiped with a 230v https://en.wikipedia.org/wiki/Europlug .
+
+Our microphone sets (see below) are micro USB powered. You may want to get a few local high quality, high amperage multi-port USB chargers. We use the IKEA Koppla ones. They're cheap, decent quality and easily available in much of the world.
 
 ## Network
 Don't worry if you don't immediately understand the below section. Ask the venue network administrator for help. Lacking that, consult with us and we'll do our best to help you the best we can.
