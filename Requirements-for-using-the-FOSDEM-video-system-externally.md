@@ -1,4 +1,5 @@
 You'll need:
+* documentation about the venue
 * power
 * a quiet video operations control room
 * a reliable network uplink
@@ -10,6 +11,13 @@ You'll need:
 * laptops: for video processing, (optionally) for speakers 
 
 Let's go over all of these in more detail.
+
+## Documentation about the venue
+Experience teaches us it is very useful to have as much information about the venue as possible. We are especially keen on getting info on the following:
+* a roster of room names and their use during the conference
+* maps of the rooms, with power, wired network, audio and video connections clearly mapped out
+* precise map of the entire venue
+* pictures of the inside of the venue. HINT: mapillary.com might allow you to make a good view.
 
 ## Power
 The FOSDEM video boxes are on a 110v/230v power supply with [CEE 7/7 plug](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets#CEE_7/7_plug).
@@ -125,7 +133,9 @@ The rooms probably come with beamers. We'd like to know:
 
 ## TODO
 * precrimped short & long network cables
-* hdmi cables
+* hdmi cables (& vga if applicable, for projectors)
+* (optional) video adapters for speakers
 * usb power banks (in case Sennheiser mics are used)
 * power extension cords
 * room maps with network and power indicated
+* duct tape, straps
