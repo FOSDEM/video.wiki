@@ -9,7 +9,7 @@ You'll need:
 Let's go over all of these in more detail.
 
 ## Network
-Don't worry if you don't immediately understand the below section. Ask the venue network administrator for help. Lacking that, consult with us and we'll do our best to help the best we can.
+Don't worry if you don't immediately understand the below section. Ask the venue network administrator for help. Lacking that, consult with us and we'll do our best to help you the best we can.
 
 Our ideal setup requires:
 * a separate vlan for video streaming
@@ -18,6 +18,10 @@ Our ideal setup requires:
 * wired network access to our vlan from all rooms streamed 
 
 We can do with less, but that sacrifices some resilience:
+* We can cut our outgoing bandwidth down to 2 Mbit per room. You lose:
+ * external dumps of the individual slides (2Mbit), camera (2Mbit) and mixed (2Mbit) streams
+ * backup streaming server (2Mbit)
+* For streaming only one room, a 4g uplink can often be just manageable. No guarantees though, as 4g spectrum can be congested, especially at tech conferences!
 
 ## Audio gear
  * lavallier microphone. We highly recommend the Sennheiser AVX ME2 lavalier microphone. There are five variants of this product available: EU, LA, US (Sennheiser product code 505863), and UK, each license free in its specific area:
