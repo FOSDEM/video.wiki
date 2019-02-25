@@ -68,14 +68,16 @@ We need the video network and uplink separated from the visitor wifi network. Th
 HINT: A decent estimate of outgoing bandwidth can be obtained from http://speedtest.net .
 
 ### Wired network
-If no wired network is available, we strongly prefer setting one up. If we're driving, we bring our own gear. In case we're flying in, we need:
+If no wired network is available, we strongly prefer setting one up. Depending on the venue, a safe ballpark time budget is half a day plus three volunteers with some crimping experience.
+
+If we're driving, we bring our own gear. In case we're flying in, we need:
 * 3x RJ45 crimping tools
-* 1x good quality cable testers
+* 1x good quality cable tester
 * 3x 100 RJ45 plugs
 * 3x 305m roll of cat5e cable (or more, depending on the venue layout)
-* helping hands with some crimping experience
+* (depending on the venue) ladders
 
-A robust switch is also needed. At FOSDEM, we use a used 48 port Juniper EX2200 for the video network for 24 rooms. Each of the video boxes we bring has a builtin unmanaged Gbit switch with 3 ports exposed.
+A sufficiently large Gbit switch is also needed. Unmanaged will do. At FOSDEM, we use a second hand 48 port Juniper EX2200 for the video network for 24 rooms. Each of the video boxes we bring has a builtin unmanaged Gbit switch with 3 ports exposed.
 
 HINT: In case no wired network and/or wired uplink is available at all, for streaming just one room, a 4g uplink can often be just manageable. No guarantees though, as **4g spectrum can be congested, especially at tech conferences**!
 
@@ -88,15 +90,19 @@ Some hints on gear. If you don't want to read any tech specs, here's a few model
 * Sony NX-30
 * Sony NX-5
 * Sony PXW-X70 (recommended)
-* [Zoom Q8](https://www.zoom.co.jp/products/field-video-recording/video-recording/zoom-q8/specs) (cheap alternative, mini hdmi, wide angle lens and no optical zoom, can't run on AC!, battery life ~2hours)
+
+Cheap alternatives [Zoom Q8](https://www.zoom.co.jp/products/field-video-recording/video-recording/zoom-q8/specs) (cheap alternative, mini hdmi, wide angle lens and no optical zoom, can't run on AC!, battery life ~2hours)
 
 General requirements:
 * HDMI output (prefer HDMI, not mini or micro HDMI, as these shake loose more easily!)
 * 720p at 50 or 60 Hz
-* dual XLR audio input
+* XLR audio input
+ * Low budget camera's often only have a 3.5mm jack input. These need XLR to mini jack adapter "shoes".
 * hardware knobs for tuning the audio input
 * decent size image sensor
 * (for smaller rooms, see under audio) decent internal microphone
+
+For each camera, we also need a tripod. FOSDEM uses the Manfrotto 502.
 
 ## Audio gear
 ### Small rooms
