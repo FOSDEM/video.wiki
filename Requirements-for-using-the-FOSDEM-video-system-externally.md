@@ -29,7 +29,7 @@ Experience teaches us it is very useful to have as much information about the ve
   * FOSDEM team names, photos, phones and emails 
      * if outside the EU, local sim cards for each member of the FOSDEM team
 ## Power
-The FOSDEM video boxes are on a 110v/230v power supply with [CEE 7/7 plug](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets#CEE_7/7_plug).
+The FOSDEM video boxes are on a (TODO 110v)/230v power supply with [CEE 7/7 plug](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets#CEE_7/7_plug).
 Any other gear requiring mains power that we bring is equiped with a 230v https://en.wikipedia.org/wiki/Europlug .
 
 Our microphone sets (see below) are micro USB powered. You may want to get a few local high quality, high amperage multi-port USB chargers.
