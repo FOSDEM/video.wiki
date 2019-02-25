@@ -88,6 +88,7 @@ HINT: In case no wired network and/or wired uplink is available at all, for stre
 ## Camera gear
 Some hints on gear. If you don't want to read any tech specs, here's a few models that we've successfuly worked with:
 * Canon XF-100
+* Canon XF-205
 * Sony HXR-NX100 (recommended)
 * Sony HXR-NX5
 * Sony NX-3
