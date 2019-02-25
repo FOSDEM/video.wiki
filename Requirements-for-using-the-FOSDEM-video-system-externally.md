@@ -38,7 +38,7 @@ Not required when streaming just one room. Highly recommended otherwise.
 In this room, we need:
 * quiet
 * a desk for two people and their laptops
-* a well ventilated household rack for streaming gear (video processing laptops, backup system, network switches, ...). We recommend the IKEA Omar 92x36x94 cm metal shelving rack if available in your corner of the world. It's cheap, decent quality, offers excellent venting, and stores compactly. One Omar rack will suffice for up to 8 rooms.
+* a household rack with good airflow for streaming gear (video processing laptops, backup system, network switches, ...). We recommend the IKEA Omar 92x36x94 cm metal shelving rack if available in your corner of the world. It's cheap, decent quality, offers excellent airflow, and stores compactly. One Omar rack will suffice for up to 8 rooms.
 * (recommended) a big lcd screen with hdmi input cable, displayport->hdmi, vga->hdmi, mini displayport->hdmi adapter
 * 2x headphones with 3.5mm connector. We usually use Sennheiser HD20x series headphones, but anything decent quality will do.
 
