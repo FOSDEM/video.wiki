@@ -88,7 +88,7 @@ Some hints on gear. If you don't want to read any tech specs, here's a few model
 
 General requirements:
 * HDMI output (strongly prefer HDMI, not mini or micro HDMI, as these shake loose more easily!)
-* 720p at 50 Hz
+* 720p at 50 or 60 Hz
 * dual XLR audio input
 * hardware knobs for tuning the audio input
 * decent size image sensor
