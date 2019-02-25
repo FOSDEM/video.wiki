@@ -124,8 +124,9 @@ It's safest to have one [DI box](https://en.wikipedia.org/wiki/DI_unit) availabl
 We use a rendering farm of used Lenovo Thinkpad X220, x230, x240 series laptops for processing the video streams locally. Don't even have to be laptops really, even though it's really nice to have gear with a builtin ups and a screen that gives immediate feedback. Anything that suits these criteria will do:
 * reliably run Debian stable out of the box under high cpu loads
 * Gbit ethernet
-* >= 4Gb ram
-* >=128Gb ssd or HDD
+* at least 4Gb ram
+* at least 128Gb disk
+* a somewhat modern x64 cpu. For reference, we've successfully used systems with 2.5GHz Intel Core i5-2520M or Intel Core i5-4200U.
 
 How many do we need?
 * one for video processing per room streamed
@@ -133,6 +134,8 @@ How many do we need?
   * one for dumping all streams locally, requiring a >=2 Tb usb HDD 
   * one for running the local network mixing control web application
   * (preferably, in case of >3 rooms) one for running a pxe server to speed up installation
+
+HINT: It could really help your conference to have tested laptops ready for the presenters. The Lenovo x2xx series are excellent for this...
 
 ## Beamers
 The rooms probably come with beamers. We'd like to know:
