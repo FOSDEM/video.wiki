@@ -1,7 +1,7 @@
 You'll need:
 * documentation about the venue
 * power
-* a quiet video operations control room
+* (optional) a quiet video operations control room
 * a reliable network uplink
 * a reliable wired network or tools to build one
 * camera gear: tripod, camera, hdmi or sdi cables
@@ -39,10 +39,10 @@ Power extension cords and power strips. Some hints:
 * Provide _a lot_ of them. Double what you think you need is a good starting point.
 * Make sure to get models without on/off switch builtin. Someone will flip that switch, at the worst possible moment, guaranteed. We know, because it happened to us.
 
-## A video operations room
-Not required when streaming just one room. Highly recommended otherwise.
+## (optional) a video operations room
+Not required. Nice to have when streaming multiple rooms.
 
-In this room, we need:
+In the ideal room, we need:
 * quiet
 * a desk for two people and their laptops
 * a household rack with good airflow for streaming gear (video processing laptops, backup system, network switches, ...). We recommend the IKEA Omar 92x36x94 cm metal shelving rack if available in your corner of the world. It's cheap, decent quality, offers excellent airflow, and stores compactly. One Omar rack will suffice for up to 8 rooms.
