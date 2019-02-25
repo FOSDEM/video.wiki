@@ -32,6 +32,10 @@ Our microphone sets (see below) are micro USB powered. You may want to get a few
 
 HINT: We use the IKEA Koppla 3x USB chargers. They're cheap, decent quality and easily available in much of the world.
 
+Power extension cords and power strips. Some hints:
+* Provide _a lot_ of them. Double what you think you need is a good starting point.
+* Make sure to get models without on/off switch builtin. Someone will flip that switch, at the worst possible moment, guaranteed. We know, because it happened to us.
+
 ## A video operations room
 Not required when streaming just one room. Highly recommended otherwise.
 
@@ -84,7 +88,7 @@ For bigger rooms that require amplification of the presenter, or for smaller roo
 The setup will be similar to our [cabling diagram for large rooms at FOSDEM](https://raw.githubusercontent.com/FOSDEM/video/master/graph/cabling_large_rooms.png)
 
 ### Lavalier microphone
-As long as the microphone receiver has XLR out, we'll probably manage.
+As long as the microphone or its receiver has XLR out, we'll probably manage.
 
 That said, we highly recommend the Sennheiser AVX ME2 lavalier microphone. There are five variants of this product available, each license free in its specific area:
   * EU (Sennheiser product code 505851)
@@ -94,12 +98,16 @@ That said, we highly recommend the Sennheiser AVX ME2 lavalier microphone. There
   * LA (Sennheiser product code 506158)
   * US set 5 (Sennheiser product code 505867)
 
+If going with the Sennheiser, get a USB powerbank per room where you're using these. The microphones themselves easily survive for an entire day, but the receivers only survive for about four to five hours on a charge. A simple 10000mAh USB powerbank brings that up to several days, without potentially introducing any noise from AC charging.
+
 ### Hand microphone
 As long as the microphone receiver has XLR out, we'll probably manage. We highly recommend the Sennheiser AVX ME835 hand microphone. There are four variants of this product available, each license free in its specific area:
   * EU (Sennheiser product code 505853)
   * LA (Sennheiser product code 506159)
   * US (Sennheiser product code 505863)
   * UK (Sennheiser product code 505857)
+
+Again, if going with the Sennheiser, get a USB powerbank per room where you're using these. The microphones themselves easily survive for an entire day, but the receivers only survive for about four to five hours on a charge. A simple 10000mAh USB powerbank brings that up to several days, without potentially introducing any noise from AC charging.
 
 ### Mixer
 Has the room itself got a mixer and amplification system already? Then we need detailed documentation: pictures of it its current state, and a pdf of the manual in English.
@@ -116,6 +124,8 @@ In the large rooms, XLR cables will need to be run:
 * from the mixer to the room amplification system
 
 Get a few short ones too, as [DI boxes](https://en.wikipedia.org/wiki/DI_unit) (see also below) may be needed to cut out ground loops from the audio system in large rooms.
+
+It's also a good idea to get a few XLR gender changers. If an XLR cable has been taped down the wrong way round, these can help save a lot of time by just changing the gender at either side instead of ripping everything out.
 
 ### DI boxes
 It's safest to have one [DI box](https://en.wikipedia.org/wiki/DI_unit) available per large room.
@@ -148,7 +158,6 @@ The rooms probably come with beamers. We'd like to know:
 * precrimped short & long network cables
 * hdmi cables (& vga if applicable, for projectors)
 * (optional) video adapters for speakers
-* usb power banks (in case Sennheiser mics are used)
-* power extension cords
+* power extension cords and power strips
 * room maps with network and power indicated
 * duct tape, straps
