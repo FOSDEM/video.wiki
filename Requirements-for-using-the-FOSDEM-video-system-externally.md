@@ -95,7 +95,9 @@ Some hints on gear. If you don't want to read any tech specs, here's a few model
 * Sony NX-5
 * Sony PXW-X70 (recommended)
 
-Cheap alternatives [Zoom Q8](https://www.zoom.co.jp/products/field-video-recording/video-recording/zoom-q8/specs) (cheap alternative, mini hdmi, wide angle lens and no optical zoom, can't run on AC!, battery life ~2hours)
+Cheap alternatives come with sacrifices:
+* [Zoom Q8](https://www.zoom.co.jp/products/field-video-recording/video-recording/zoom-q8/specs): mini hdmi, wide angle lens and no optical zoom, worse image in low light conditions. Can't run on AC, battery life ~2hours, so requires extra batteries and a lot of babysitting. ~330€ incl VAT.
+* [Canon Vixia HF R800 (US model, NOT the EU 806 model!!)](https://www.amazon.com/Canon-VIXIA-HF-R800-Camcorder-Black/dp/B01N7OAH3I/) ~250 USD, needs XLR shoe (see below), TODO needs investigation of limitations.
 
 General requirements:
 * HDMI output (prefer HDMI, not mini or micro HDMI, as these shake loose more easily!)
