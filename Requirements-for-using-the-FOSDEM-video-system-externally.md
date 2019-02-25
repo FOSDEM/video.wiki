@@ -71,11 +71,15 @@ HINT: A decent estimate of outgoing bandwidth can be obtained from http://speedt
 If no wired network is available, we strongly prefer setting one up. Depending on the venue, a safe ballpark time budget is half a day plus three volunteers with some crimping experience.
 
 If we're driving, we bring our own gear. In case we're flying in, we need:
-* 3x RJ45 crimping tools
-* 1x good quality cable tester
+* 3x [RJ45 crimping tool](https://www.wikihow.com/Crimp-Rj45)
+* 3x [diagonal pliers](https://en.wikipedia.org/wiki/Diagonal_pliers)
+* 3x cable tester
 * 3x 100 RJ45 plugs
 * 3x 305m roll of cat5e cable (or more, depending on the venue layout)
 * (depending on the venue) ladders
+* [gaffer tape](https://en.wikipedia.org/wiki/Gaffer_tape) (needed anyway to tape down audio cables...)
+* straps: different sizes, neutral colors
+* 
 
 A sufficiently large Gbit switch is also needed. Unmanaged will do. At FOSDEM, we use a second hand 48 port Juniper EX2200 for the video network for 24 rooms. Each of the video boxes we bring has a builtin unmanaged Gbit switch with 3 ports exposed.
 
