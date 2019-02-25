@@ -172,10 +172,13 @@ The rooms probably come with beamers. We'd like to know:
 * what inputs they support: VGA, HDMI, or both
 * where these inputs are physically located in the room, compared to the speaker
 
-## TODO
+## Various & TODO
 * precrimped short & long network cables
-* hdmi cables (& vga if applicable, for projectors)
+* hdmi cables: three per room, 2m length (not much longer or much shorter)
+* vga cables if applicable, for projectors
 * (optional) video adapters for speakers
-* power extension cords and power strips
-* room maps with network and power indicated
 * duct tape, straps
+* communication with speakers:
+  * tech requirements for their slides
+  * connecting to the video system
+  * limitations (no audio from laptop without sync issues!)
