@@ -76,6 +76,24 @@ A robust switch is also needed. At FOSDEM, we use a used 48 port Juniper EX2200 
 
 HINT: In case no wired network and/or wired uplink is available at all, for streaming just one room, a 4g uplink can often be just manageable. No guarantees though, as **4g spectrum can be congested, especially at tech conferences**!
 
+## Camera gear
+Some hints on gear. If you don't want to read any tech specs, here's a few models that we've successfuly worked with:
+* Canon XF-100
+* Sony HXR-NX100 (recommended)
+* Sony HXR-NX5
+* Sony NX-3
+* Sony NX-30
+* Sony NX-5
+* Sony PXW-X70 (recommended)
+
+General requirements:
+* HDMI output (strongly prefer HDMI, not mini or micro HDMI, as these shake loose more easily!)
+* 720p at 50 Hz
+* dual XLR audio input
+* hardware knobs for tuning the audio input
+* decent size image sensor
+* (for smaller rooms, see under audio) decent internal microphone
+
 ## Audio gear
 ### Small rooms
 For small rooms that require no amplification of the speaker's voice and no panel discussions, you can get away with a [lavalier microphone](https://en.wikipedia.org/wiki/Lavalier_microphone) for the speaker. This can be plugged into the camera's XLR input directly. Optionally the internal microphone of the camera for audience questions, or the speaker can be asked to repeat the question.
