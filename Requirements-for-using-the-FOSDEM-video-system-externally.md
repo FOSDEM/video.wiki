@@ -85,7 +85,7 @@ Some hints on gear. If you don't want to read any tech specs, here's a few model
 * Sony NX-30
 * Sony NX-5
 * Sony PXW-X70 (recommended)
-* [Zoom Q8](https://www.zoom.co.jp/products/field-video-recording/video-recording/zoom-q8/specs) (cheap alternative, mini hdmi, wide angle lens and no optical zoom)
+* [Zoom Q8](https://www.zoom.co.jp/products/field-video-recording/video-recording/zoom-q8/specs) (cheap alternative, mini hdmi, wide angle lens and no optical zoom, can't run on AC!, battery life ~2hours)
 
 General requirements:
 * HDMI output (prefer HDMI, not mini or micro HDMI, as these shake loose more easily!)
