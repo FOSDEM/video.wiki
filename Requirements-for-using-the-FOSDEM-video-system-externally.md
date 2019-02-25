@@ -9,6 +9,7 @@ You'll need:
 * preparation time
 * beamers
 * laptops: for video processing, (optionally) for speakers
+* artwork
 * various bits and pieces
 
 Let's go over all of these in more detail.
@@ -189,6 +190,9 @@ The rooms probably come with beamers. We'd like to know:
 * what resolution they support
 * what inputs they support: VGA, HDMI, or both
 * where these inputs are physically located in the room, compared to the speaker
+
+## Artwork
+* an 1280 × 720 png file to serve as the background to the video. Example: https://github.com/FOSDEM/infrastructure/blob/master/ansible/playbooks/roles/video-voctop/files/config/background.png 
 
 ## Various & TODO
 * precrimped short & long network cables
