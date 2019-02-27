@@ -36,16 +36,6 @@ If we could use the full CSI bus, of CSI1, we can make use of 24bit data, at 75M
 
 If we however take the Olimex A20 Lime2, we have almost all necessary io pins available on extensions headers.
 
-the following available on the extension headers:
-* full LCD0 interface on the LCD connector
-* 5V, 3.3V on each connector
-* full I2S input on the GPIO-3 connector (PB5/MCLK, PB6/BCLK, PB7/LRCK, PB12/DI)
-* I2C on the GPIO-2 connector
-* CSI clock and sync, and the first byte on the GPIO-1 connector (PG0-PG3 and PG4-PG11)
-* The upper 7 bits of the middle byte on the GPIO-3 connector (PH09-PH15)
-* The full top byte on the GPIO-3 connector (PH16-PH23)
-* VGA: RGB (on GPIO1), LCD1_HSYNC and LCD1_VSYNC (also GPIO1), 
-
 The CSI1_D8 bit is sadly used by the LCD connector to provide LCD_PWR. Uwe made a very good suggestion to just ignore it. We fully expect this to be the lower bit of the Green channel, so in practice we will not notice this data missing. If it is the upper bit, then we need to slightly redesign the lime2 board to swap PH7 and PH8 around.
 
 Another advantage of using the lime2 is that we can develop a daughterboard that plugs on top of the existing board which will both be mechanically and electronically more stable than using yet another 40pin FPC. It offers us an affordable, relatively quick path to achieve our goal.
@@ -68,19 +58,19 @@ Another addition is attaching a VGA connector to the exposed pins, so we can dri
 
 == Used A20 pins ==
 
+* 5V, 3.3V are exposed on every Lime2 io extension connector
 * full LCD0 interface on the LCD connector, wired straight through (verify me) to a 40pin FPC connector to match the banana-pi M1 LCD connector.
-* 5V, 3.3V on each connector
 * full I2S input on the GPIO-3 connector (PB5/MCLK, PB6/BCLK, PB7/LRCK, PB12/DI) attached to the ADV7611 I2S interface.
 * I2C on the GPIO-1 (TWI1-SCK/SDA) connector connected to I2C on the ADV7611
-* For the CSI link:
+* For the CSI link attached to the ADV7611:
 ** clock and H/Vsync on the GPIO-1 connector (PG0, PG1, PG2, PG3)
 ** the first byte (R) on the GPIO-1 connector (PG4-PG11)
 ** The upper 7 bits of the middle byte (G) on the GPIO-3 connector (PH09-PH15)
 ** The top byte (B) on the GPIO-3 connector (PH16-PH23)
 * For the VGA connector:
- ** R, G, B on GPIO-1
- ** LCD1_HSYNC and LCD1_VSYNC on GPIO-3 (PH26, PH27)
- ** I2C from TWI2 on GPIO-1 (TWI2-SCK/SDA) for DDC.
+** R, G, B on GPIO-1
+** LCD1_HSYNC and LCD1_VSYNC on GPIO-3 (PH26, PH27)
+** I2C from TWI2 on GPIO-1 (TWI2-SCK/SDA) for DDC.
 
 = Software =
 
