@@ -28,15 +28,38 @@ We then basically get a frame from the camera and scale it to a buffer, then use
 
 We will need to create a custom HDMI to parallel RGB/YUV422/CCIR656 board that we can tie into the camera input connector. And if that is done, we '''simply''' need to fix up and write the driver support, and then tie everything together... Easy... Right?
 
+== Bandwidth? ==
+
+If we use the 8bit parallel bus of the banana-pi connector, then we are forced to use YUV422 (at half the chrominance, losing fidelity), and have to use both rising and falling edges. In order to hit 1280x720@60Hz, we have to drive what is basically a 150MHz parallel signal over a 40pin FPC.
+
+If we could use the full CSI bus, of CSI1, we can make use of 24bit data, at 75MHz. Sadly the banana pi does not provide those signals.
+
+If we however take the Olimex A20 Lime2, we have the following available on the extension headers:
+* full LCD0 interface on the LCD connector
+* 5V, 3.3V on each connector
+* full I2S input on the GPIO-3 connector (PB5/MCLK, PB6/BCLK, PB7/LRCK, PB12/DI)
+* I2C on the GPIO-2 connector
+* CSI clock and sync, and the first byte on the GPIO-1 connector (PG0-PG3 and PG4-PG11)
+* The upper 7 bits of the middle byte on the GPIO-3 connector (PH09-PH15)
+* The full top byte on the GPIO-3 connector (PH16-PH23)
+
+The CSI_D8 bit is sadly used by the LCD connector to provide LCD_PWR. Uwe made a very good suggestion to just ignore it. We fully expect this to be the lower bit of the Green channel, so in practice we will not notice this data missing. If it is the upper bit, then we need to slightly redesign the lime2 board to swap PH7 and PH8 around.
+
+Another advantage of using the lime2 is that we can develop a daughterboard that plugs on top of the existing board which will both be mechanically and electronically more stable than using yet another 40pin FPC. It offers us an affordable, relatively quick path to achieve our goal.
+
 = Preliminary design choices =
 
 The [https://www.analog.com/en/products/adv7611.html#product-overview Analog Devices ADV7611] is a suitable device that is readily available. It is hand solderable, outputs RGB/YUV422/CCIR656 according to configuration (over i2c), has a built in DDC bus and (uploadable) edid rom. [https://www.analog.com/media/en/technical-documentation/data-sheets/ADV7611.pdf Datasheet] and [https://www.analog.com/media/en/technical-documentation/user-guides/UG-180.pdf user manuals] are readily available, and [https://www.arrow.com/en/products/adv7611bswz-p-rl/analog-devices arrow has these in stock at around 8.5usd].
 
 What's more, we have a hdmi to VGA converter (ligawo 6518829) which employs this very chip, with another one of probably the same make (Link-mi LM-HV01) en route. This has a very straightforward 2-layer board design.
 
-Since the ADV7611 outputs sound over i2s, and the banana pi does not have the A20 I2S pads connected, and instead has 2 line in channels on the camera connector, we also need to include a chip which takes i2s and turns it into analog audio. The ligawo uses the Everest Semiconductor ES7144LV, a 10-pin 192kHZ D/A converter, which is hard to come by outside of china. The [https://eu.mouser.com/Search/Refine?Keyword=cs4344 Cirrus Logic CS4344] is a more expensive but readily available chip for this.
+For sound, we just plug straight through to the I2S io pins.
 
-We will need 5V input, which might as well be a micro-usb connector. Then we need a regulator for 3.3V and one for 1.8V for the ADV7611. The ADV7611 prefers a 28.6363MHz crystal. We will need a hdmi connector, and some ESD protection for it (which can be gleaned from the [https://github.com/OLIMEX/OLINUXINO/blob/master/HARDWARE/A20-OLinuXino-MICRO/Hardware%20revision%20K/A20-OLINUXINO-MICRO_Rev_K.pdf olimex olinuxino schematics]), and perhaps a driver for the 5V HPD pin. Then we will need a 40pin flat panel connector to match [https://github.com/BPI-SINOVOIP/BPI-Schematics/blob/master/M1/M1-Schematic.pdf the banana-pi M1 schematic], we might want to hook up power and reset to make life easy for the ADV7611.
+All of the lime extension connectors provide 5V and 3.3V. We will need a regulator for 1.8V for the ADV7611. The ADV7611 prefers a 28.6363MHz crystal.
+
+We will need a hdmi connector, and some ESD protection for it (which can be gleaned from the [https://github.com/OLIMEX/OLINUXINO/blob/master/HARDWARE/A20-OLinuXino-MICRO/Hardware%20revision%20K/A20-OLINUXINO-MICRO_Rev_K.pdf olimex olinuxino schematics]), and perhaps a driver for the 5V HPD pin.
+
+We might want to hook up power and reset to make life easy for the ADV7611, any free GPIO lines that cause the least routing issues can be chosen here.
 
 = Software =
 
@@ -72,6 +95,7 @@ And expand support to add 8bit support, edid upload, and further debugging.
 
 = Future =
 
-For our current version of the board, we can only really do YUV4:2:2 at 720p30, on an 8bit bus, with separate display enable and syncs.
+Since we are now starting with an olimex a20 lime2, we should have 24bit RGB878 colour running at full 1280x720@60Hz. This is close to ideal already.
 
-By designing an all-in board off of Olimex OSHW boards, we could wire all 24 lines of the CSI1 port and I2S directly. This would improve picture quality (full chrominance), and lower the data rate, and remove the Audio D/A converter, and throw out a lot of unnecessary hardware and connectors. When we then add a (at least) 3 port Gigabit ethernet switch (like a KSZ9567RTXI) on the board, then we have everything we need on a single board.
+A next step might be redesigning an all-in board from the lime design, where we could fix the missing bit issue.
+When we then add a (at least) 3 port Gigabit ethernet switch (like a KSZ9567RTXI) on the board, then we have everything we need then all we need is powersupply and an SSD.
