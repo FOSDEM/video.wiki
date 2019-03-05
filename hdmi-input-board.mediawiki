@@ -56,6 +56,16 @@ We might want to hook up power and reset to make life easy for the ADV7611, any 
 
 Another addition is attaching a VGA connector to the exposed pins, so we can drive either HDMI or VGA from the secondary display pipeline. The cubietruck schematic has a sample circuit, but we will have to drive H/VSync from LCD1_HSYNC/VSYNC.
 
+== Existing OSHW board design ==
+
+There was a project called "videobrick" started in the middle of 2014, to develop a HDMI input board for the olimex A10 lime, based off the ADV7611.
+
+Here is their [https://videobrick.wordpress.com/ blog], a talk at the [https://gstconf.ubicast.tv/videos/videobrick-open-hardware-project/ gstreamer conference], and [https://github.com/videobrick/ their github account], with both [https://github.com/videobrick/vb_hardware the hardware designs] and [https://github.com/videobrick/vb_software software work (for the allwinner kernel)].
+
+This is an amazing find and will massively boost our effort to design a daughterboard, as most of the groundwork has been done.
+
+There were some issues with this design, and as stated in the gstreamer talk, the designers of this board were not too familiar with driver development. The fact that tried to flow solderpaste in a non-modified pizza oven does not bode well for their electronics experience either ;) So maybe we can improve on this with our comparatively vast team of experienced people on both sides.
+
 == Used A20 pins ==
 
 * 5V, 3.3V are exposed on every Lime2 io extension connector
