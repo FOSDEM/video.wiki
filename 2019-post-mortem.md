@@ -1,4 +1,4 @@
-# FOSDEM 2019 video post-mortem
+# FOSDEM 2019 video post mortem
 
 ## Buildup
 
