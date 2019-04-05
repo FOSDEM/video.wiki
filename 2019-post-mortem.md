@@ -1,5 +1,3 @@
-This will be properly formatted and published on the GitHub wiki once it has been ACK'ed by Vasil/Mark
-
 # FOSDEM 2019 video post-mortem
 
 ## Buildup
