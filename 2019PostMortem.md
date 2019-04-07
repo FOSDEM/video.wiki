@@ -22,7 +22,19 @@
   - Way too relaxed, buildup lasted until 21:00 which was late (luc)
   - Network in U was a disaster, not laid down to the proper positions, We also had no idea what cables we required to go with the videoboxes (xlr, extension cords). We ended up being way too rushed to record this information. (luc)
   - Perhaps next year, after the equipment is labelled, people are assigned to whole buildings (2 teams for U), so buildings can be done in parallel and not in succession. This also makes it easier to streamline the  individual tasks of setting up a devroom. I assume that this was not done this year due to the fact that not as many people turned up as expected. (luc)
-
+  - Network was delayed quite a lot in H building (vladimir)
+    - Cables were pulled and crimped (vladimir)
+    - Switch was there and powered up (vladimir)
+    - No cables were connected (had to ask about 7 times untill somebody connected them) (vladimir)
+      - Maybe a network connectivity dashboard so we can see such issues (with some alerting) (vladimir)
+      - A standardized plan which port is for what (e.g. por 1-2 UP, port 3-16 WIFI, port 17-32 VIDEO) (vladimir)
+  - If possible start dropping video equipment early (will also help network team to know where to pull cables) (vladimir)
+  - Voctops with dhcp for in room checking before network is really up (vladimir)
+    - e.g. drop boxes cam etc, connect voctop and test if stuff is fine in place (vladimir)
+    - Be damn sure that those voctop's are reconfigured the moment they are not needed or network will kill us (vladimir)
+  - Was nice to have a list per box what is where, but maybe some more logic in it (or maybe i missed it). (vladimir)
+    - Related boxes should be sequentially numbered (vladimir)
+    - Boxes per building should also be sequentially numbered (vladimir)
 
 
 ## Teardown
@@ -65,6 +77,9 @@
     - not enough people, no very clear tasks (vasil)
     - irc isn't the best option, should look into matrix/rocketchat (vasil)
     - no single dashboard with all status (vasil)
+    - A lot of new tools were available (dashboards etc) but not communicated (vladimir)
+     - No central place where such info can be found (vladimir)
+     - Access to some restricted resources - HOW? (vladimir)
   - volunteers in general
     - more (vasil)
     - more trained ones (vasil)
@@ -92,6 +107,9 @@
   - UA2114 I don't know if it was the mixer or the receivers of the mics there, but just a gentle touch on the receiver either fixed or created a lot of buzz in the audio. I had to tape them a little bit in order to remove the buzz for one talk, but on the next, someone had already touched them and the buzz was back :( (marian)
   - UB5142 was way past reachable. I mean, that the time from either UA or UD video checkpoint is around 10-12min. We were happy that there were no issues with that room, but if there were any issues, we would have lost the whole talk that is affected. (marian)
   - From a devroom manager pov, all was amazing. Apart from one issue with the scaler/splitter playing up during one talk, we had no hiccups. (luc)
+  - It is becomming a recurring topic that devroom managers are generally undereducated and tend to play with stuff they must not (vladimir)
+    - What about some prerecorded general training and instrunctions what to do and more importantly NOT to do (vladimir)
+  - In H and U we generally want some way to box out the equipment (e.g. do not cross line) (vladimir)
 
 
 ## Monitoring
