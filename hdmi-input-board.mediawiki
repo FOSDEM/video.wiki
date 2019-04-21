@@ -81,10 +81,15 @@ There were some issues with this design, and as stated in the gstreamer talk, th
 ** The lower bit of the middle byte (G) from the LCD connector (PH08/LCD_PWR)
 ** The upper 7 bits of the middle byte (G) on the GPIO-3 connector (PH09-PH15)
 ** The top byte (B) on the GPIO-3 connector (PH16-PH23)
-* For the VGA connector:
+* For the VGA connector (make this a 2.54mm header to ease board design, trace length is not a big factor):
 ** R, G, B on GPIO-1
 ** LCD1_HSYNC and LCD1_VSYNC on GPIO-3 (PH26, PH27)
 ** I2C from TWI2 on GPIO-1 (TWI2-SCK/SDA) for DDC.
+* Audio extension connector (optional, for a future further daughterboard, trace length is not a factor).
+** Taken from GPIO-4, all straight through to a 2.54mm header.
+** +5V, +3.3V and GND from GPIO-1
+** LINEINL, LINEINR, FMINL, FMINR from GPIO-4
+** HPOUTL, HPCOM, HPOUTR from GPIO-1
 
 = Software =
 
