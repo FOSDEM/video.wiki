@@ -85,11 +85,12 @@ There were some issues with this design, and as stated in the gstreamer talk, th
 ** R, G, B on GPIO-1
 ** LCD1_HSYNC and LCD1_VSYNC on GPIO-3 (PH26, PH27)
 ** I2C from TWI2 on GPIO-1 (TWI2-SCK/SDA) for DDC.
-* Audio extension connector (optional, for a future further daughterboard, trace length is not a factor).
-** Taken from GPIO-4, all straight through to a 2.54mm header.
-** +5V, +3.3V and GND from GPIO-1
-** LINEINL, LINEINR, FMINL, FMINR from GPIO-4
+* Audio extension connector (optional 2.54mm header, for a future further daughterboard, trace length is not a factor).
+** +5V and GND from GPIO-1
+** +3.3V from either GPIO-1 or GPIO-4
 ** HPOUTL, HPCOM, HPOUTR from GPIO-1
+** MICIN1 from GPIO-1
+** MICIN2 from GPIO-4
 
 = Software =
 
