@@ -94,9 +94,6 @@ There were some issues with this design, and as stated in the gstreamer talk, th
 
 == LCD connection list ==
 <pre>
-GPIO1_37	FPC07		# PC21 == LCD_PWR
-GPIO1_39	FPC08		# PC22 == LCD_IO1
-
 LCD_01		FPC01		# +5V  == IPSOUT
 LCD_01		FPC03		# +5V  == IPSOUT
 LCD_02		FPC05		# GND  == GND0
@@ -127,9 +124,12 @@ LCD_27		FPC21		# PD06 == LCD_D06
 LCD_28		FPC23		# PD07 == LCD_D07
 LCD_29		FPC16		# PD26 == LCD_HSYNC
 LCD_30		FPC18		# PD27 == LCD_VSYNC
-LCD_31		FPC22		# PD24 == LCD_CLK (add 22Ohm resistor)
+LCD_31		FPC22		# PD24 == LCD_CLK (add 22 Ohm resistor, according to bpi schematic)
 LCD_32		FPC14		# PD25 == LCD_DE
 LCD_36		FPC10		# PB02 == PWM0
+
+GPIO1_37	FPC07		# PC21 == LCD_PWR (can be trivially rewired to any free io line)
+GPIO1_39	FPC08		# PC22 == LCD_IO1 (can be trivially rewired to any free io line)
 
 NC		FPC02		# --  == TWI_SDA
 NC		FPC04		# --  == TWI-SCK
