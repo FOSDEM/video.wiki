@@ -93,7 +93,8 @@ There were some issues with this design, and as stated in the gstreamer talk, th
 ** MICIN2 from GPIO-4
 
 == LCD connection list ==
-<pre>GPIO1_37	FPC07		# PC21 == LCD_PWR
+<pre>
+GPIO1_37	FPC07		# PC21 == LCD_PWR
 GPIO1_39	FPC08		# PC22 == LCD_IO1
 
 LCD_01		FPC01		# +5V  == IPSOUT
