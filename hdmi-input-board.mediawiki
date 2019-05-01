@@ -75,8 +75,9 @@ There were some issues with this design, and as stated in the gstreamer talk, th
 ** Any free gpio line (any free one from GPIO-1 seems sensible) can be used as LCD_PWR.
 * full I2S input on the GPIO-3 connector (PB5/MCLK, PB6/BCLK, PB7/LRCK, PB12/DI) attached to the ADV7611 I2S interface.
 * I2C on the GPIO-1 (TWI1-SCK/SDA) connector connected to I2C on the ADV7611
-* For the CSI link attached to the ADV7611:
-** clock and H/Vsync on the GPIO-1 connector (PG0, PG1, PG2, PG3)
+* For the CSI link attached to the ADV7611
+** PCLK and H/Vsync on the GPIO-1 connector (PG0 and PG2, PG3)
+** DE is not needed for CSI1.
 ** the first byte (R) on the GPIO-1 connector (PG4-PG11)
 ** The lower bit of the middle byte (G) from the LCD connector (PH08/LCD_PWR)
 ** The upper 7 bits of the middle byte (G) on the GPIO-3 connector (PH09-PH15)
