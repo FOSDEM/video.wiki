@@ -129,8 +129,8 @@ LCD_31		FPC22		# PD24 == LCD_CLK (add 22 Ohm resistor, according to bpi schemati
 LCD_32		FPC14		# PD25 == LCD_DE
 LCD_36		FPC10		# PB02 == PWM0
 
-GPIO1_37	FPC07		# PC21 == LCD_PWR (can be trivially rewired to any free io line)
-GPIO1_39	FPC08		# PC22 == LCD_IO1 (can be trivially rewired to any free io line)
+GPIO1_38	FPC07		# PC24 == LCD_PWR (can be trivially rewired to any free io line)
+GPIO1_40	FPC08		# PC23 == LCD_IO1 (can be trivially rewired to any free io line)
 
 NC		FPC02		# --  == TWI_SDA
 NC		FPC04		# --  == TWI-SCK
