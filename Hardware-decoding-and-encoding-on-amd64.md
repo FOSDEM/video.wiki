@@ -35,3 +35,8 @@ real	2m21,818s
 user	0m57,474s
 sys	0m1,475s
 </pre>
+
+## Two steps at once: hardware decoding and recoding
+<pre>
+time gst-launch-1.0 -v filesrc location=/tmp/test.mp4 ! qtdemux ! vaapidecodebin ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=/tmp/testdecode_reencode.mp4
+</pre>
