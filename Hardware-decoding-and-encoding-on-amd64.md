@@ -13,8 +13,8 @@ apt install gstreamer1.0-vaapi i965-va-driver vainfo weston
 
 We're running wayland, so let's start a weston session:
 <pre>
-weston
-LANG=C weston-terminal
+LANG=C weston
+weston-terminal
 time gst-launch-1.0 -v filesrc location=/tmp/test.mp4 ! qtdemux ! vaapidecodebin ! vaapisink fullscreen=true
 real=2m21.558s
 user=0m2.238s
