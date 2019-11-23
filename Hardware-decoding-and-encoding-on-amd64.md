@@ -44,3 +44,8 @@ real	0m17.031s
 user	0m1.738s
 sys	0m1.386s
 </pre>
+
+## Audio and video decoding
+<pre>
+gst-launch-1.0 --gst-debug-level=2 filesrc location=/tmp/test.mp4 ! qtdemux name=demux demux.audio_0 ! queue ! decodebin ! audioconvert ! audioresample ! autoaudiosink demux.video_0 ! queue ! decodebin ! videoconvert ! videoscale ! autovideosink 
+</pre>
