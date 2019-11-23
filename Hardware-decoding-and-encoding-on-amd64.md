@@ -20,3 +20,18 @@ real=2m21.558s
 user=0m2.238s
 sys=0m1.516s
 </pre>
+
+Let's compare to non-accelerated:
+<pre>
+time mpv /tmp/test.mp4 
+Playing: /tmp/test.mp4
+ (+) Video --vid=1 (*) (h264 1920x1080 25.000fps)
+VO: [gpu] 1920x1080 yuv420p
+V: 00:02:21 / 00:02:21 (99%)
+
+Exiting... (End of file)
+
+real	2m21,818s
+user	0m57,474s
+sys	0m1,475s
+</pre>
