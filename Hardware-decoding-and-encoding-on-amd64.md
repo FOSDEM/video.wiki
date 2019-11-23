@@ -50,6 +50,10 @@ Input #0, mpegts, from 'tcp://185.175.218.128:8898/?timeout=2000000':
     Stream #0:1[0x101]: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 234 kb/s
 </pre>
 
+## Decoding and reencoding
+apt install i965-va-driver-shaders
+ffmpeg -hwaccel vaapi -hwaccel_output_format vaapi -hwaccel_device /dev/dri/renderD128 -i vaapi_test/h264high_audio.mp4 -c:v h264_vaapi /tmp/output.mp4
+
 ## Decoding test
 We're running wayland, so let's start a weston session:
 <pre>
