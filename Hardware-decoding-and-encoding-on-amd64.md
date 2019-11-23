@@ -37,6 +37,19 @@ vainfo: Supported profile and entrypoints
 </pre>
 Our hardware (Sandy Bridge) does not support h264 Baseline decoding or encoding! We have this confirmed by testing!
 
+Luckily, our boxes' h264 streams are high profile:
+<pre>
+ffprobe tcp://185.175.218.128:8898/?timeout=2000000
+Input #0, mpegts, from 'tcp://185.175.218.128:8898/?timeout=2000000':
+  Duration: N/A, start: 13814.131344, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : Service01
+      service_provider: FFmpeg
+    Stream #0:0[0x100]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 59.94 fps, 59.94 tbr, 90k tbn, 119.88 tbc
+    Stream #0:1[0x101]: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 234 kb/s
+</pre>
+
 ## Decoding test
 We're running wayland, so let's start a weston session:
 <pre>
