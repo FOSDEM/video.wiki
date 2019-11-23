@@ -3,14 +3,41 @@ We can use cheap atom hardware for decoding and encoding in software.
 - Any somewhat half recent hardware, starting from Sandy bridge (2011) has support for this: https://en.wikipedia.org/wiki/Intel_Quick_Sync_Video#Hardware_decoding_and_encoding
 - https://cgit.freedesktop.org/gstreamer/gstreamer-vaapi/tree/README#n55
 
-## Hardware decoding
-Let's do some decoding test first:
-
+## Prerequisites
 Install some required packages:
 <pre>
 apt install gstreamer1.0-vaapi i965-va-driver vainfo weston
 </pre>
 
+## Capabilities
+Let's see what hardware decoding and encoding capabilities our hardware has:
+<pre>
+vainfo
+libva info: VA-API version 1.4.0
+libva info: va_getDriverName() returns 0
+libva info: Trying to open /usr/lib/x86_64-linux-gnu/dri/i965_drv_video.so
+libva info: Found init function __vaDriverInit_1_4
+libva info: va_openDriver() returns 0
+vainfo: VA-API version: 1.4 (libva 2.4.0)
+vainfo: Driver version: Intel i965 driver for Intel(R) Sandybridge Mobile - 2.3.0
+vainfo: Supported profile and entrypoints
+      VAProfileMPEG2Simple            :	VAEntrypointVLD
+      VAProfileMPEG2Main              :	VAEntrypointVLD
+      VAProfileH264ConstrainedBaseline:	VAEntrypointVLD
+      VAProfileH264ConstrainedBaseline:	VAEntrypointEncSlice
+      VAProfileH264Main               :	VAEntrypointVLD
+      VAProfileH264Main               :	VAEntrypointEncSlice
+      VAProfileH264High               :	VAEntrypointVLD
+      VAProfileH264High               :	VAEntrypointEncSlice
+      VAProfileH264StereoHigh         :	VAEntrypointVLD
+      VAProfileVC1Simple              :	VAEntrypointVLD
+      VAProfileVC1Main                :	VAEntrypointVLD
+      VAProfileVC1Advanced            :	VAEntrypointVLD
+      VAProfileNone                   :	VAEntrypointVideoProc
+</pre>
+Our hardware (Sandy Bridge) does not support h264 Baseline decoding or encoding! We have this confirmed by testing!
+
+## Decoding test
 We're running wayland, so let's start a weston session:
 <pre>
 LANG=C weston
