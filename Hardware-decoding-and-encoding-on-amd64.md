@@ -15,7 +15,7 @@ We're running wayland, so let's start a weston session:
 <pre>
 LANG=C weston
 weston-terminal
-time gst-launch-1.0 -v filesrc location=/tmp/test.mp4 ! qtdemux ! vaapidecodebin ! vaapisink fullscreen=true
+time gst-launch-1.0 -v filesrc location=/tmp/test_video_only.mp4 ! qtdemux ! vaapidecodebin ! vaapisink fullscreen=true
 real=2m21.558s
 user=0m2.238s
 sys=0m1.516s
