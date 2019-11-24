@@ -91,6 +91,12 @@ ffmpeg -y -nostdin -hwaccel vaapi -hwaccel_output_format vaapi -hwaccel_device /
 	tcp://localhost:10000
 </pre>
 
+## Hardware
+- http://www.thinkwiki.org/wiki/Category:X220== intel 2xxx cpu == crap h264 encoding
+- http://www.thinkwiki.org/wiki/Category:X240== intel 4xxx cpu == ? h264 encoding
+- http://www.thinkwiki.org/wiki/Category:X250== intel 5xxx cpu == decent h264 encoding
+- https://ark.intel.com/content/www/us/en/ark/products/83254/intel-nuc-kit-nuc5i5ryk.html == intel 5250 cpu == decent h264 encoding
+
 ## Legacy crap test using gstreamer
 ### Decoding test
 We're running wayland, so let's start a weston session:
