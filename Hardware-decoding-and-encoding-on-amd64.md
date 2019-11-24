@@ -109,6 +109,17 @@ ls -1 *.dot | xargs -I{} dot -Tpng {} -o{}.png
 eog *.png
 </pre>
 
+## Ffmpeg
+
+Prerequisites:
+<pre>apt install i965-va-driver-shaders</pre>
+
+Minimal example:
+
+<pre>
+ffmpeg -hwaccel vaapi -hwaccel_output_format vaapi -hwaccel_device /dev/dri/renderD128 -i tcp://185.175.218.128:8898 -c:v h264_vaapi /tmp/output.mp4
+</pre>
+
 
 Working source-something script. Note that you need to do hwdownload to get the data to you from the GPU, and it helps if you do the scaling in the card before getting it to the rest. Not sure if FPS and SAR/DAR can be handled in there.
 
