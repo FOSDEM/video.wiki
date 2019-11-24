@@ -6,7 +6,7 @@ We can use cheap atom hardware for decoding and encoding in software.
 ## Prerequisites
 Install some required packages:
 <pre>
-apt install gstreamer1.0-vaapi i965-va-driver vainfo weston
+apt install gstreamer1.0-vaapi i965-va-driver vainfo
 </pre>
 
 ## Capabilities
@@ -50,72 +50,15 @@ Input #0, mpegts, from 'tcp://185.175.218.128:8898/?timeout=2000000':
     Stream #0:1[0x101]: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 234 kb/s
 </pre>
 
-## Decoding and reencoding
-apt install i965-va-driver-shaders
-ffmpeg -hwaccel vaapi -hwaccel_output_format vaapi -hwaccel_device /dev/dri/renderD128 -i vaapi_test/h264high_audio.mp4 -c:v h264_vaapi /tmp/output.mp4
-
-## Decoding test
-We're running wayland, so let's start a weston session:
-<pre>
-LANG=C weston
-weston-terminal
-time gst-launch-1.0 -v filesrc location=/tmp/test_video_only.mp4 ! qtdemux ! vaapidecodebin ! vaapisink fullscreen=true
-real=2m21.558s
-user=0m2.238s
-sys=0m1.516s
-</pre>
-
-Let's compare to non-accelerated:
-<pre>
-time mpv /tmp/test.mp4 
-Playing: /tmp/test.mp4
- (+) Video --vid=1 (*) (h264 1920x1080 25.000fps)
-VO: [gpu] 1920x1080 yuv420p
-V: 00:02:21 / 00:02:21 (99%)
-
-Exiting... (End of file)
-
-real	2m21,818s
-user	0m57,474s
-sys	0m1,475s
-</pre>
-
-## Two steps at once: hardware decoding and recoding
-<pre>
-time gst-launch-1.0 -v filesrc location=/tmp/test.mp4 ! qtdemux ! vaapidecodebin ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=/tmp/testdecode_reencode.mp4
-
-real	0m17.031s
-user	0m1.738s
-sys	0m1.386s
-</pre>
-
-## Audio and video decoding
-This works, but it's not using vaapi h264 decoding:
-<pre>
-gst-launch-1.0 filesrc location=/tmp/test.mp4 ! qtdemux name=demux demux.audio_0 ! queue ! decodebin ! audioconvert ! audioresample ! autoaudiosink demux.video_0 ! queue ! decodebin ! autovideosink 
-</pre>
-
-Setting gst debug levels might be helpful to discover some pipeline elements:
-<pre>
-gst-launch-1.0  --gst-debug-level=2 filesrc location=/tmp/test.mp4 ! qtdemux name=demux demux.audio_0 ! queue ! decodebin ! audioconvert ! audioresample ! autoaudiosink demux.video_0 ! queue ! decodebin ! autovideosink 
-</pre>
-
-One can visually examine the pipeline playbin generates:
-<pre>
-cd /tmp
-export GST_DEBUG_DUMP_DOT_DIR='/tmp/'
-gst-launch-1.0 -v playbin uri=file:///tmp/test.mp4
-ls -1 *.dot | xargs -I{} dot -Tpng {} -o{}.png
-eog *.png
-</pre>
-
 ## Ffmpeg
+### Decoding and reencoding
+Prerequisites:
+<pre>apt install i965-va-driver-shaders</pre>
+
+ffmpeg -hwaccel vaapi -hwaccel_output_format vaapi -hwaccel_device /dev/dri/renderD128 -i vaapi_test/h264high_audio.mp4 -c:v h264_vaapi /tmp/output.mp4
 
 https://trac.ffmpeg.org/wiki/Hardware/VAAPI
 http://www.ffmpeg.org/ffmpeg-codecs.html#VAAPI-encoders
-
-Prerequisites:
-<pre>apt install i965-va-driver-shaders</pre>
 
 Minimal example:
 
@@ -146,4 +89,61 @@ ffmpeg -y -nostdin -hwaccel vaapi -hwaccel_output_format vaapi -hwaccel_device /
 	-c:a pcm_s16le \
 	-f matroska \
 	tcp://localhost:10000
+</pre>
+
+## Legacy crap test using gstreamer
+### Decoding test
+We're running wayland, so let's start a weston session:
+<pre>
+apt install weston
+LANG=C weston
+weston-terminal
+time gst-launch-1.0 -v filesrc location=/tmp/test_video_only.mp4 ! qtdemux ! vaapidecodebin ! vaapisink fullscreen=true
+real=2m21.558s
+user=0m2.238s
+sys=0m1.516s
+</pre>
+
+Let's compare to non-accelerated:
+<pre>
+time mpv /tmp/test.mp4 
+Playing: /tmp/test.mp4
+ (+) Video --vid=1 (*) (h264 1920x1080 25.000fps)
+VO: [gpu] 1920x1080 yuv420p
+V: 00:02:21 / 00:02:21 (99%)
+
+Exiting... (End of file)
+
+real	2m21,818s
+user	0m57,474s
+sys	0m1,475s
+</pre>
+
+### Two steps at once: hardware decoding and recoding
+<pre>
+time gst-launch-1.0 -v filesrc location=/tmp/test.mp4 ! qtdemux ! vaapidecodebin ! vaapih264enc rate-control=cbr tune=high-compression ! qtmux ! filesink location=/tmp/testdecode_reencode.mp4
+
+real	0m17.031s
+user	0m1.738s
+sys	0m1.386s
+</pre>
+
+### Audio and video decoding
+This works, but it's not using vaapi h264 decoding:
+<pre>
+gst-launch-1.0 filesrc location=/tmp/test.mp4 ! qtdemux name=demux demux.audio_0 ! queue ! decodebin ! audioconvert ! audioresample ! autoaudiosink demux.video_0 ! queue ! decodebin ! autovideosink 
+</pre>
+
+Setting gst debug levels might be helpful to discover some pipeline elements:
+<pre>
+gst-launch-1.0  --gst-debug-level=2 filesrc location=/tmp/test.mp4 ! qtdemux name=demux demux.audio_0 ! queue ! decodebin ! audioconvert ! audioresample ! autoaudiosink demux.video_0 ! queue ! decodebin ! autovideosink 
+</pre>
+
+One can visually examine the pipeline playbin generates:
+<pre>
+cd /tmp
+export GST_DEBUG_DUMP_DOT_DIR='/tmp/'
+gst-launch-1.0 -v playbin uri=file:///tmp/test.mp4
+ls -1 *.dot | xargs -I{} dot -Tpng {} -o{}.png
+eog *.png
 </pre>
