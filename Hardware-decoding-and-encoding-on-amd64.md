@@ -111,6 +111,9 @@ eog *.png
 
 ## Ffmpeg
 
+https://trac.ffmpeg.org/wiki/Hardware/VAAPI
+http://www.ffmpeg.org/ffmpeg-codecs.html#VAAPI-encoders
+
 Prerequisites:
 <pre>apt install i965-va-driver-shaders</pre>
 
