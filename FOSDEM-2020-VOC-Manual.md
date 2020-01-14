@@ -1,8 +1,8 @@
-# FOSDEM 2019 VOC manual
+# FOSDEM 2020 VOC manual
 
 ## PRE-FOSDEM
 ## Check artwork
- * (done) Check backround.raw in ansible has been updated for the current edition.
+ * Check backround.raw in ansible has been updated for the current edition.
 ## Preparation for VOC admins
 ### Network preparations
 * Ask the video team to allow access to the video network from streamdump-external0.video.fosdem.org and streambackend0.video.fosdem.org. For 2020, the ip's are: 78.47.61.216, 95.216.72.141, 2a01:4f8:c0c:24b7::1, 2a01:4f9:2b:8ef::1.
