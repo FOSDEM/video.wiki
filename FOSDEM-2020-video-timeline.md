@@ -12,14 +12,15 @@
 
 ## Thursday 20190130 
 * 16:00: van with cams & mics to penta hotel Brussels: Sebastian & Egbert
-* 21:00-22:00: rental gear inventory tagging @penta hotel: .bg gang
+* 21:00-22:00: rental gear arrives @penta hotel
+* 22:00-23:00: .bg gang tags rental gear and stores it @penta hotel
 
 ## Friday
 ### 09:00
 * 09:00: load rental gear @penta hotel: .bg gang, Egbert, Sebastian
-* 09:00 arrivals:
-  * cams & mics (?)
-  * other video gear (from Leuven)
+* 09:30 arrivals:
+  * rental gear
+  * other video gear from Leuven
   * Vasil & Mark
   * per building video teams
 * tasks:
