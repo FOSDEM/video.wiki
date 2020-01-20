@@ -11,18 +11,17 @@
 * rental gear inventory in digital form
 
 ## Thursday 20200130
-* 16:00: van with cams & mics to penta hotel Brussels: Sebastian & Egbert
+* 16:00: Egbert & Sebastian drive rental gear van to penta hotel Brussels:
   * includes dinner stop @Sebastian's to avoid peak trafic
 * 21:00: .bg gang arrives back @penta hotel
 * 21:00-22:00: rental gear arrives @penta hotel
-* 22:00-23:00: .bg gang tags rental gear and stores it @penta hotel rooms
+* 22:00-23:00: .bg gang tags rental gear, stores it @penta hotel rooms
 
 ## Friday 20200131
 ### 09:00
-* 09:00: load rental gear @penta hotel into .nl van: .bg gang, Egbert, Sebastian
-* 09:00-10:00: other video gear from Leuven arrives @ULB: Pieter, Jan
-* 09:15: .bg gang taxi or tram to ULB
-* 09:30: rental gear, .bg gang, Julien, Luc, Mark arrive @ULB
+* 09:00: .bg gang, Egbert, Sebastian load rental gear @penta hotel into .nl van: 
+* 09:00-10:00: Jan, own video gear, Pieter arrive @ULB 
+* 09:30: rental gear, .bg gang, Egbert, Julien, Luc, Mark arrive @ULB
 
 * tasks:
   * unload all a/v gear (to K1.105 if available, otherwise to corridor in front of VOC)
