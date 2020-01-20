@@ -13,7 +13,8 @@
 ## Thursday 20200130
 * 16:00: van with cams & mics to penta hotel Brussels: Sebastian & Egbert (includes dinner stop @Sebastian's to avoid peak trafic)
 * 21:00: .bg gang arrives back @penta hotel
-* 21:00-22:00: rental gear arrives @penta hotel* 22:00-23:00: .bg gang tags rental gear and stores it @penta hotel
+* 21:00-22:00: rental gear arrives @penta hotel
+* 22:00-23:00: .bg gang tags rental gear and stores it @penta hotel rooms
 
 ## Friday 20200131
 ### 09:00
