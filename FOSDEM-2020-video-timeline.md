@@ -11,13 +11,13 @@
 * rental gear inventory in digital form
 
 ## Thursday 20190130 
-* 16:00: van with cams & mics to Leuven: Sebastian & Egbert
-* 20:00: rental gear inventory @FOSDEM office: Julien & Luc
-* 23:00: rental gear to penta hotel, unload into individual .bg gang rooms
+* 16:00: van with cams & mics to penta hotel Brussels: Sebastian & Egbert
+* 21:00-22:00: rental gear inventory tagging @penta hotel: .bg gang
 
 ## Friday
 ### 09:00
-* arrivals:
+* 09:00: load rental gear @penta hotel: .bg gang, Egbert, Sebastian
+* 09:00 arrivals:
   * cams & mics (?)
   * other video gear (from Leuven)
   * Vasil & Mark
@@ -28,7 +28,6 @@
   * hang up video monitoring screen in VOC
   * install extra video monitoring screen in VOC
   * set up space under the auditorium: desk, chair, power extender, network, big monitor
-  * label cameras, microphones and their bags and cases with room to be used in
   * stick placement sheet in every camera bag
   * help with other tasks until K1.105 available
 * K1.105 available?
