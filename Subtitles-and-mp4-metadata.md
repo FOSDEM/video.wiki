@@ -120,3 +120,6 @@ Then add them using a video filter (via libass):
 ```
 ffmpeg -i test.mp4 -vf ass=test.ass test_subtitles_burned_in.mp4
 ```
+
+## To be sorted
+- https://developer.mozilla.org/en-US/docs/Web/Guide/Audio_and_video_delivery/Adding_captions_and_subtitles_to_HTML5_video (thanks pierres for the hint)
