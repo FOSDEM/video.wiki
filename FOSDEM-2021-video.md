@@ -9,6 +9,10 @@
   - https://salsa.debian.org/debconf-video-team/vogol
 
 ## Production and scaling
+### Dimensioning
+- BBB's freeswitch likes bare metal hardware or reserved cpu virtualisation. https://freeswitch.org/confluence/display/FREESWITCH/Performance+Testing+and+Configurations#PerformanceTestingandConfigurations-RecommendedConfigurations
+
+### Guidelines
 - We deploy on Debian stable.
 - We use Debian packages from the debian repositories as much as possible. If we need something upstreamed, that can be looked at.
 - We use ansible as the deployment tool.
