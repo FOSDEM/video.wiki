@@ -11,6 +11,9 @@
 ## Production and scaling
 ### Dimensioning
 - BBB's freeswitch likes bare metal hardware or reserved cpu virtualisation. https://freeswitch.org/confluence/display/FREESWITCH/Performance+Testing+and+Configurations#PerformanceTestingandConfigurations-RecommendedConfigurations
+- 4 threads for voctomix, 6 for bbb, so (Vasil's recommendation) either
+  - hexacore dual thread/core bare metal
+  - or vm's with 10 reserved threads
 
 ### Guidelines
 - We deploy on Debian stable.
