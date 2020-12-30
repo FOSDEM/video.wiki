@@ -4,9 +4,8 @@
 ## Production and scaling
 ### Dimensioning
 
-Vasil's recommendation is 4 threads for voctomix, 6 for bbb, so either:
-- hexacore dual thread/core bare metal
-- or vm's with 10 reserved threads
+Vasil's recommendation is 4 threads for voctomix
+- test vm's with 4 or more reserved threads
 
 ### Guidelines
 - We deploy on Debian stable.
