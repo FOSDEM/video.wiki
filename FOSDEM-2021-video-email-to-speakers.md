@@ -16,7 +16,7 @@ Please adhere to the following technical requirements for your FOSDEM 2021 prese
 - audio codec: aac audio codec
 - audio sample rate: 48 KHz mono
 - audio bitrate: 128 Kbit/s
-- media container: whatever is easiest for you.
+- media container: mp4
 
 The upload system will verify that you did indeed follow the above constraints. If you didn't, the video will be transcoded first (but this will take longer).
 
