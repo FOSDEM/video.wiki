@@ -1,3 +1,7 @@
+UPDATE: Seel also these excellent and more complete hints by speakers and devroom managers:
+- https://news.perlfoundation.org/post/fosdem_2021_speaker_guidance
+- https://www.flickr.com/photos/runningwithbulls/50829935862/in/dateposted/
+
 Dear FOSDEM speaker,
 
 Regarding the video recording of your FOSDEM 2021 presentation, we have some practical hints and technical requirements. Feel free to make generous use of the hints, and please follow the technical requirements as closely as possible.
