@@ -21,8 +21,9 @@ Please adhere to the following technical requirements for your FOSDEM 2021 prese
 - audio sample rate: 48 KHz mono
 - audio bitrate: 128 Kbit/s
 - media container: mp4
+- maximum file size: 1 Gb. If you surpass this video size, your upload may fail, and the result will not be deterministic.
 
-The upload system will verify that you did indeed follow the above constraints. If you didn't, the video will be transcoded first (but this will take longer).
+The upload system will verify that you did indeed follow the above constraints.  If you didn't take them into account, the video should be transcoded first. This will take longer.
 
 Upload:
 You can upload your recording through https://penta.fosdem.org/submission . You will find an upload link there for each event.
