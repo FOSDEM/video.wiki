@@ -27,4 +27,5 @@ hcloud server create --name streamdump0.video.fosdem.org --image debian-11 --dat
 echo "Creating volumes"
 hcloud volume create --server streamdump0.video.fosdem.org --name streamdump --size 4096  --format ext4 --automount
 hcloud volume create --server validate.video.fosdem.org --name validate --size 1024  --format ext4 --automount
+hcloud server list| tr -s ' '| cut -d' ' -f 2,4,5 > ip_mappings.txt
 </pre>
