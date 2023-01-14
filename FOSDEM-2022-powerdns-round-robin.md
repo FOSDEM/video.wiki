@@ -23,13 +23,19 @@ https://doc.powerdns.com/authoritative/guides/basic-database.html
 
 vi /etc/powerdns/pdns.conf
 
+```
 launch=gsqlite3
 gsqlite3-database=/var/lib/powerdns/pdns.sqlite3
-enabe-lua-records
+enable-lua-records
+```
 
+```
 sqlite3 /var/lib/powerdns/pdns.sqlite3 < /usr/share/doc/pdns-backend-sqlite3/schema.sqlite3.sql
 chown -R pdns:pdns /var/lib/powerdns
 systemctl restart pdns
+```
 
+```
 pdnsutil create-zone fs.openfest.org ns1.fs.openfest.org
 pdnsutil edit-zone fs.openfest.org
+```
