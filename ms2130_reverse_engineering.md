@@ -121,3 +121,6 @@ Areas superficially examined:
   - d145b5d8488: 1600*900
   - 934c951800a: 800*600
   - 13ccb518508: none
+
+### How to distinguish 1024*768 from 720p?
+<pre>grep -r 000000b0 ./|sort|grep -e 1024768 -e 720p</pre>
