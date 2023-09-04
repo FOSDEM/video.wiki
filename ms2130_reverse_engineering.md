@@ -4,15 +4,17 @@ Example:
 
 ## Analysing the RAM
 ### Strategy
-- Diff two ram hex dumps from different resolutions. This gets rid of the large regions that are exactly the same between them. Interesting areas:
+- Diff two ram hex dumps from different resolutions. This gets rid of the large regions that are exactly the same between them.
+- Now look at these regions in two dumps with the same resolutions. Ignore the bits with differences within the same resolution. These likely are not what we are looking for.
 
-- 0000-0010 verschillende waarden tussen identieke resoluties
-- 0020? identieke waarde tussen 16/9 en 4/3
+Areas superficially examined:
+- ~~0000-0010~~: different value between identical resolutions
+- 0020? identical value between 16/9 and 4/3
 - 0060
-- 0070 iets start hier met een hex-woord geschoven
-- 0080 hexword geshift
-- 0090 einde hexwoord-shift
-- 00a0 mogelijk interessant (720p en none identiek, de rest uniek per res)
+- 0070 something starts here, shifted by a hex word between some dumps
+- 0080 hex word shift between some dumps
+- 0090 end hex word shift
+- 00a0 possibly interesting: 720p and none identical, others quite unique by resolution
 - 00b0 - 1000 mogelijk interessant (1024, 720, none identiek, de rest uniek per res)
 - 1030 mogelijk interessant: 1024, 720, none identiek, de rest uniek per res
 - 1040 mogelijk interessant: 1024, 720, none identiek, de rest uniek per res
@@ -73,7 +75,6 @@ Example:
 - fc10 inconsistenties
 
 
-- Now look at these regions in two dumps with the same resolutions. Ignore the bits with differences within the same resolution. These likely are not what we are looking for.
 
 
 ### 1170
