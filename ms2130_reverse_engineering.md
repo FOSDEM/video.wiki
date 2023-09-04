@@ -132,3 +132,7 @@ Areas superficially examined:
 hex value 7:
 - 1024*768: 0
 - 720p: 4
+
+hex value 8,9,10,11:
+- 1200*800: 1bbd
+- 1280*1024: 2a32
