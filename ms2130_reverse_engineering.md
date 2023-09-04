@@ -5,73 +5,72 @@ Example:
 ## Analysing the RAM
 ### Strategy
 - Diff two ram hex dumps from different resolutions. This gets rid of the large regions that are exactly the same between them. Interesting areas:
-<pre>
-0000-0010 verschillende waarden tussen identieke resoluties
-0020? identieke waarde tussen 16/9 en 4/3
-0060
-0070 iets start hier met een hex-woord geschoven
-0080 hexword geshift
-0090 einde hexwoord-shift
-00a0 mogelijk interessant (720p en none identiek, de rest uniek per res)
-00b0 - 1000 mogelijk interessant (1024, 720, none identiek, de rest uniek per res)
-1030 mogelijk interessant: 1024, 720, none identiek, de rest uniek per res
-1040 mogelijk interessant: 1024, 720, none identiek, de rest uniek per res
-1050 (identiek tussen alles behalve 1600x900)
-1060 (identiek tussen alles behalve 1600x900)
-1070 1280960 en 1600900 identiek; 1024768, 720, none identiek
-1080 1024768, 720p, none identiek; 1600900 en 1280960 uniek
-10a0- 10b0 1024768, 720p, none identiek; 1280960 en 1600900 uniek
-10c0 1600900 uniek, de rest identiek
-10d0 1280960 uniek, 1600900 uniek
-10e0 1280960 uniek, 1600900 uniek; 1024768, 720p, none identiek
-10f0 1280960 uniek, 1600900 uniek; 1024768, 720p, none identiek
-1100 idem
-1110 idem
-1140: idem. hex 16, 17, 18, 30, 31, 32 zijn significant
-1170: hex 5, 6, 7, 12, 14 zijn significant; ALLE WAARDEN UNIEK
-1490-16f0
-1950-19c0
-1a40 verschillende warden tussen identieke resoluties
-1bb0
-1bc0
-1bd0
-1be0
-1c30: hex 5 mogelijk belangrijk
-1c50-1fc0 grote blob verschil (beeld?)
-2000-4090 grote blob verschil (beeld?)
-40b0-7ff0 grote blob verschil (beeld?)
-d150: hex 2 mogelijk belangrijk, idem tussen 1280x960 en 1600x900
-e090 verschillende waarden tussen identieke resoluties
-e140 1024 en none identiek, de rest uniek
-e150
-e160
-e170
-e180
-e190
-e260 mogelijk insignificant verschil
-e300 verschillende waarden tussen identieke resoluties
-e330 ... dit zou wel eens heel interessant kunnen zijn
-e340
-e360 mogelijk insignificant verschil
-e390
-e3a0 mogelijk insignificant verschil
-e3c0 mogelijk insignificant verschil (volledig leeg bij 1600x900)
-ef90 mogelijk insignificant verschil (andere waarde bij 1600x900)
-efb0 mogelijk insignificant verschil (andere waarde bij 1600x900)
-f040
-f0c0 mogelijk interessant: hex 3, hex 15, 18, 19, 20
-f130
-f170
-f1a0
-f3b0 hex 26 mogelijk significant, idem tussen 1280x960 en 1600x900
-f530
-f600-610 ... dit zou wel eens heel interessant kunnen zijn
-f650-f660 ... dit zou wel eens heel interessant kunnen zijn
-f840 kleine inconsistentie binnen zelfde resolutie
-f850 terug idem tussen 1280x960 en 1600x900
-fc00 inconsistenties
-fc10 inconsistenties
-</pre>
+
+- 0000-0010 verschillende waarden tussen identieke resoluties
+- 0020? identieke waarde tussen 16/9 en 4/3
+- 0060
+- 0070 iets start hier met een hex-woord geschoven
+- 0080 hexword geshift
+- 0090 einde hexwoord-shift
+- 00a0 mogelijk interessant (720p en none identiek, de rest uniek per res)
+- 00b0 - 1000 mogelijk interessant (1024, 720, none identiek, de rest uniek per res)
+- 1030 mogelijk interessant: 1024, 720, none identiek, de rest uniek per res
+- 1040 mogelijk interessant: 1024, 720, none identiek, de rest uniek per res
+- 1050 (identiek tussen alles behalve 1600x900)
+- 1060 (identiek tussen alles behalve 1600x900)
+- 1070 1280960 en 1600900 identiek; 1024768, 720, none identiek
+- 1080 1024768, 720p, none identiek; 1600900 en 1280960 uniek
+- 10a0- 10b0 1024768, 720p, none identiek; 1280960 en 1600900 uniek
+- 10c0 1600900 uniek, de rest identiek
+- 10d0 1280960 uniek, 1600900 uniek
+- 10e0 1280960 uniek, 1600900 uniek; 1024768, 720p, none identiek
+- 10f0 1280960 uniek, 1600900 uniek; 1024768, 720p, none identiek
+- 1100 idem
+- 1110 idem
+- 1140: idem. hex 16, 17, 18, 30, 31, 32 zijn significant
+- 1170: hex 5, 6, 7, 12, 14 zijn significant; ALLE WAARDEN UNIEK
+- 1490-16f0
+- 1950-19c0
+- 1a40 verschillende warden tussen identieke resoluties
+- 1bb0
+- 1bc0
+- 1bd0
+- 1be0
+- 1c30: hex 5 mogelijk belangrijk
+- 1c50-1fc0 grote blob verschil (beeld?)
+- 2000-4090 grote blob verschil (beeld?)
+- 40b0-7ff0 grote blob verschil (beeld?)
+- d150: hex 2 mogelijk belangrijk, idem tussen 1280x960 en 1600x900
+- e090 verschillende waarden tussen identieke resoluties
+- e140 1024 en none identiek, de rest uniek
+- e150
+- e160
+- e170
+- e180
+- e190
+- e260 mogelijk insignificant verschil
+- e300 verschillende waarden tussen identieke resoluties
+- e330 ... dit zou wel eens heel interessant kunnen zijn
+- e340
+- e360 mogelijk insignificant verschil
+- e390
+- e3a0 mogelijk insignificant verschil
+- e3c0 mogelijk insignificant verschil (volledig leeg bij 1600x900)
+- ef90 mogelijk insignificant verschil (andere waarde bij 1600x900)
+- efb0 mogelijk insignificant verschil (andere waarde bij 1600x900)
+- f040
+- f0c0 mogelijk interessant: hex 3, hex 15, 18, 19, 20
+- ~~f130
+- f170
+- f1a0~~
+- f3b0 hex 26 mogelijk significant, idem tussen 1280x960 en 1600x900
+- f530
+- f600-610 ... dit zou wel eens heel interessant kunnen zijn
+- f650-f660 ... dit zou wel eens heel interessant kunnen zijn
+- f840 kleine inconsistentie binnen zelfde resolutie
+- f850 terug idem tussen 1280x960 en 1600x900
+- fc00 inconsistenties
+- fc10 inconsistenties
 
 
 - Now look at these regions in two dumps with the same resolutions. Ignore the bits with differences within the same resolution. These likely are not what we are looking for.
