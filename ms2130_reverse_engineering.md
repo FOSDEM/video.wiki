@@ -4,7 +4,19 @@ Example:
 
 ## Analysing the RAM
 ### 1170
-00001170 looks interesting:
+- 00001170 seems to have interesting hex values 1, 2, 4, 5, 6, 11
+  - 1024*768: a8f2a5
+  - 1200*800: 80f62f
+  - 1280*1024: 80f62f
+  - 1280*768: 80f62f
+  - 1280*960: 80f6af
+  - 1440*576: 80f62f
+  - 1440*900: 80f62f
+  - 1600*900: a0d62f
+  - 720*576: 80f62f
+  - 1280*720: a8f2a5
+  - 800*600: 80f62f
+  - no external input: a8f2a5
 
 <pre>
 ./ram_1024768_in_1080p_out_run1.hex:00001170: ea89 f2a1 a4c5 21c3 e0c0 0902 1c03 0501  ......!.........
