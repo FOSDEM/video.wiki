@@ -1,7 +1,24 @@
+## Test scenario
+- have video-status, video-receiver services running;
+- have a loop-out (helps see this faster);
+- have a ffmpeg with blackdetect running for the tcp stream (ffmpeg -i tcp://185.175.218.154:8899/ -vf "blackdetect=d=0.1" -an -f null -)
+- in parallel to the above, run either service 'video-statuskeeper' or 'ms213x-status status --json --loop 1000 --filename /tmp/ms213x-status' for the normal situation
+- for the faster trigger, run <pre>ms213x-status status --loop 1</pre>
+
+The faster trigger should blank the loop out within few minutes. The yuncun cheap seems to hold out the most in this case. The demo board dies the fastest.
+
+
 ## observations and remarks
 - Running with 720p30 is less unstable than 1080p.
-- We are triggering dual reads of the ms2131 device RAM area with our current setup.
+- We are reading 16 bytes of ms2131 device RAM to check for resolution and signal. This triggers instability:
+  - blinking screen
+  - 
+- RAM polling instability. We can reproduce the issue within a minute by polling continuously.
+  - Lowering the polling frequency 
+  - Not optimal. We are triggering dual reads of the ms2131 device RAM area with our current setup.
 - The usb hub is running quite hot. Heat sinks could help.
+
+
 
 ## Yuncun cheap
 
