@@ -29,6 +29,7 @@ The faster trigger should blank the loop out within few minutes. The yuncun chea
 - minimise the stability impact of a single resolution and/or signal polling event
   - avoid reading RAM twice (TODO)
 - avoid polling alltogether
+  - get both 4/3 and 16/9 regions with overlays
 - poll different memory regions
 
 ## Individual test results
