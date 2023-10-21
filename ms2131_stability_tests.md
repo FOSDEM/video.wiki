@@ -32,6 +32,7 @@ The faster trigger should blank the loop out within few minutes. The yuncun chea
   - get both 4/3 and 16/9 regions with overlays
   - detect source resolution through hdmi splitter's serial port
 - poll different memory regions
+- keeping pushing the same picture for a few seconds when the ms2131 freezes is not too bad of a fsckup
 
 ## Individual test results
 ### Yuncun cheap
