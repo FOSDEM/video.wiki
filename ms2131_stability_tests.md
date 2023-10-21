@@ -11,12 +11,14 @@ The faster trigger should blank the loop out within few minutes. The yuncun chea
 ## observations and remarks
 - Running with 720p30 is less unstable than 1080p.
 - We are reading 16 bytes of ms2131 device RAM to check for resolution and signal. This triggers instability:
-  - blinking screen
-  - 
+  - Both loopout screen and capture start blinking.
+  - The MS2131 device sometimes starts reporting bogus resolution and sometimes bogus signal.
+  - The MS2131 device sometimes shows just black capture output with proper output on the hdmi loopout.
+  - The MS2131 device finally sometimes stops working properly alltogether.
 - RAM polling instability. We can reproduce the issue within a minute by polling continuously.
   - Lowering the polling frequency 
   - Not optimal. We are triggering dual reads of the ms2131 device RAM area with our current setup.
-- The usb hub is running quite hot. Heat sinks could help.
+- The usb hub is running quite hot. Heat sinks could help here.
 
 
 
