@@ -34,11 +34,14 @@ The faster trigger should blank the loop out within few minutes. The yuncun chea
 - poll different memory regions
 - keeping pushing the same picture for a few seconds when the ms2131 freezes is not too bad of a fsckup
 
+
+
 ## Individual test results
 ### Yuncun cheap
 
 ### Yuncun less cheap
 
 ### Lin-ker
+- On engineering sample A, polling for signal by <pre>time sudo ./cli read RAM 0xf6e9 1 --loop=1</pre> lasts a very long time.
 
 ### Hagibis
