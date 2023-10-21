@@ -30,7 +30,7 @@ The faster trigger should blank the loop out within few minutes. The yuncun chea
   - avoid reading RAM twice (TODO)
 - avoid polling alltogether
   - get both 4/3 and 16/9 regions with overlays
-  - hdmi splitter with serial port
+  - detect source resolution through hdmi splitter's serial port
 - poll different memory regions
 
 ## Individual test results
