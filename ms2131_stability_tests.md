@@ -22,7 +22,7 @@ The faster trigger should blank the loop out within few minutes. The yuncun chea
 
 
 ## Wonky resolution and/or signal polling: ideas to improve stability or get rid of it entirely (hare brained and other)
-- two ms21xx devices: one to poll for resolution, one to capture video
+- ~~two ms21xx devices: one to poll for resolution, one to capture video~~
 - something with black detection
 - compare time until it falls over on different ms2131 devices
 - minimise resolution and/or signal polling frequency
