@@ -31,3 +31,6 @@ xxd /tmp/hagibis_flash_full.bin</pre>
 
 - Compare the edid tool to the 256 bytes from flash. Yay! We have it!
 <pre>diff edid_hagibis.bin hagibis_flash_edid.bin</pre>
+
+## Editing EDID
+wxedid
