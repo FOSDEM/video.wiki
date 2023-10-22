@@ -33,4 +33,8 @@ xxd /tmp/hagibis_flash_full.bin</pre>
 <pre>diff edid_hagibis.bin hagibis_flash_edid.bin</pre>
 
 ## Editing EDID
-wxedid
+- wxedid
+  - Debian: 0.21
+  - upstream: 0.29
+  - limited
+- https://www.analogway.com/emea/products/software-tools/aw-edid-editor/ (non-free)
