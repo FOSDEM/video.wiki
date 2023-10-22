@@ -38,3 +38,9 @@ xxd /tmp/hagibis_flash_full.bin</pre>
   - upstream: 0.29
   - limited
 - https://www.analogway.com/emea/products/software-tools/aw-edid-editor/ (non-free)
+
+## Getting the device to use a modified EDID
+- Naively trying to write the modified EDID to RAM where we found it at 0x1b33:
+<pre>sudo ./cli write-file RAM 0x1b33 /home/mark/Downloads/edid_hagibis_modified.bin</pre>
+- This does not yield the expected result:
+<pre>sudo ./cli read RAM 0x1b33 256 --filename=/tmp/edid_hagibis_modified_reread_from_ram.bin</pre>
