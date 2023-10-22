@@ -1,0 +1,33 @@
+## Reading EDID
+
+- Install necessary software
+<pre>sudo apt install read-edid i2c-dev</pre>
+
+- Get the devices
+<pre>sudo get-edid|grep 'buses found'</pre>
+
+2 potential busses found: 6 7
+
+Query the interesting bus and get it human readable
+<pre>sudo get-edid -b 7 | parse-edid</pre>
+
+Yes, that's the one!
+
+- Dump the edid
+<pre>sudo get-edid -b 7 > fosdem_usbc_portable_screen.bin</pre>
+
+Dumped edid information for all ms2131 devices we have can be found in the repo.
+
+## Finding the edid in the firmware
+- Convert the binary edid dump we just made to something more human readable.
+<pre>xxd edid_hagibis.bin > edid_hagibis.hex</pre>
+
+- Dump the device flash and make it human readable
+<pre>sudo ./cli --log-level=7 read FLASH 0 --filename=/tmp/hagibis_flash_full.bin
+xxd /tmp/hagibis_flash_full.bin</pre>
+
+- Grep around for the edid info. Find something promising at 0x005a. Dump it from flash.
+<pre>sudo ./cli --log-level=7 read FLASH 0x005a 256 --filename=/tmp/hagibis_flash_edid.bin</pre>
+
+- Compare the edid tool to the 256 bytes from flash. Yay! We have it!
+<pre>diff edid_hagibis.bin hagibis_flash_edid.bin</pre>
