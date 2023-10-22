@@ -50,3 +50,5 @@ xxd /tmp/hagibis_flash_full.bin</pre>
 <pre>./ms213x-status firmware --filename hagibis_flash_modified_nocrc.bin --mode write</pre>
 - Check the new crc in the binary:
 <pre>./ms213x-status firmware --filename hagibis_flash_modified_nocrc.bin</pre>
+- Upload the new firmware to the device:
+<pre>sudo ./cli --log-level=7 write-file --verify FLASH 0 /home/mark/Downloads/hagibis_flash_modified_goodcrc.bin</pre>
