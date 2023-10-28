@@ -2,6 +2,11 @@
 | device | fw | hub | device case | case | vid src | location | uptime | qty | stack | polling | remarks |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | hagibis | stock | n | n |  n | tester | office | >12h | 4 | stock Debian | n | stopped test |
+| hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | y (standard)  | crashed |
+| hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | y (0x0000)  | crashed |
+| hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | y (0x1fd0)  | crashed |
+| hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | n  | crashed |
+
 
 ## Test scenario
 - have video-status, video-receiver services running;
