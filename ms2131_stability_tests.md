@@ -1,6 +1,6 @@
 ## Test log
 | device | fw | hub | device case | case | vid src | location | uptime | qty | stack | polling | remarks |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | hagibis | stock | n | n |  n | tester | office | >12h | 4 | stock Debian | n | stopped test |
 
 ## Test scenario
