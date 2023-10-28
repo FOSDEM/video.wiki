@@ -50,3 +50,8 @@ The faster trigger should blank the loop out within few minutes. The yuncun chea
 - On engineering sample A, polling for signal by <pre>time sudo ./cli read RAM 0xf6e9 1 --loop=1</pre> lasts a very long time.
 
 ### Hagibis
+
+
+#### In Sofia
+
+- 5 separate tests with hub included, different components stopped (the last were with all possible), video source an old camera, hangs within 10-15 minutes. Also disabling the usb_suspend thing was tested and had no effect.
