@@ -13,7 +13,7 @@
 | hagibis | fosdem | n | y |  n | laptop | gerry | 1h | 1 | desktop w/Arch | y (0x0000 1ms) | stopped test |
 | hagibis | stock | y | n | n | tester | office | in progress | 2 | stock Debian | n | hub in metal case |
 | hagibis | stock | y | y | n | tester | office | 2'29" | 1 | stock Debian | n | hub in metal case, loopout connected |
-| hagibis | stock | y | y | n | tester | office | in progress | 1 | stock Debian | n | hub in metal case |
+| hagibis | stock | y | y | n | tester | office | 1h8'51" | 1 | stock Debian | n | hub in metal case, loopout not connected |
 
 ## Test scenario
 - have video-status, video-receiver services running;
