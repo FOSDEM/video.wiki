@@ -16,6 +16,7 @@
 | hagibis | stock | y | y | n | tester | office 3| 02:29 | 1 | stock Debian | n | hub in metal case, loopout connected, |
 | hagibis | stock | y | y | n | tester | office 2 | 01:08:51 | 1 | stock Debian | n | hub in metal case, no loopout connected |
 | hagibis | stock | y | y | n | tester | office 2| 01:46 | 1 | stock Debian | n | hub in metal case, no loopout connected, after soft reboot |
+| hagibis | stock | y | n | n | tester | office 1 | 01:07 | 1 | stock Debian | n | hub in metal case, after cold reboot w/power unplugged |
 
 ## Test scenario
 - have video-status, video-receiver services running;
