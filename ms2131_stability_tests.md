@@ -1,3 +1,8 @@
+## Test log
+| device | fw | hub | device case | case | vid src | location | uptime | qty | remarks |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| hagibis | stock | n | n |  n | | tester | office | >12h | 4 | stopped test |
+
 ## Test scenario
 - have video-status, video-receiver services running;
 - have a loop-out (helps see this faster);
