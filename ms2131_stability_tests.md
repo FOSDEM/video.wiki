@@ -58,15 +58,32 @@ Preliminary conclusions:
 
 - test r (office):
   - x270 3
-  - cheap Benfei usb3 switch, connected t x270 usb-a left
+  - cheap Benfei usb3 switch, connected to x270 usb-a left
   - ms2131 connected to usb hub
-  - ethernet connected to usb hub
+  - ethernet connected to usb hub, ip .246
  
 - test s (office):
   - x270 2
-  - cheap Benfei usb3 switch, connected t x270 usb-a left
+  - cheap Benfei usb3 switch, connected to x270 usb-a left
   - ms2131 connected to usb hub
-  - ethernet connected to usb hub
+  - ethernet connected to usb hub, ip .247
+
+- test t (office):
+  - x270 1
+  - capture box
+  - uniaccessories usb-c switch inside box
+  - usb-c cable with usb-a adapter, connected to x270 usb-a left
+  - ms2131 connected inside box
+  - ethernet connected inside box
+
+- test u (office):
+  - x270 0
+  - capture box
+  - uniaccessories usb-c switch inside box
+  - usb-c cable with usb-a adapter, connected to x270 usb-a left
+  - ms2131 connected inside box
+  - ethernet connected inside box
+
 
 ### 20231022 test scenario
 - have video-status, video-receiver services running;
