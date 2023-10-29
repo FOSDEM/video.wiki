@@ -12,7 +12,7 @@ Preliminary conclusions:
 | hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | y (0x1fd0)  | crashed |
 | hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | n  | crashed |
 | hagibis | stock |n  |n | y | camera hv30 | initlab | >30m | 1 | standard | n  | survived |
-| hagibis | stock |n  |n | y | camera hv30 | initlab | >30m | 1 | standard | y (0x1fd0)  | IN PROGRESS |
+| hagibis | stock |n  |n | y | camera hv30 | initlab | >30m | 1 | standard | y (0x1fd0)  | survived |
 | hagibis | fosdem | n | y |  n | laptop | gerry | 10h | 1 | desktop w/Arch | n | stopped test |
 | hagibis | fosdem | n | y |  n | laptop | gerry | 3h30m | 1 | desktop w/Arch | y (0x0000 1ms) | stopped test |
 | hagibis | stock | y | n | n | tester | office | 01:23:18 | 1 | stock Debian | n | hub in metal case |
@@ -22,6 +22,9 @@ Preliminary conclusions:
 | hagibis | stock | y | y | n | tester | office 2| 01:46 | 1 | stock Debian | n | hub in metal case, no loopout connected, after soft reboot |
 | hagibis | stock | y | n | n | tester | office 1 | 01:07 | 1 | stock Debian | n | hub in metal case, after cold reboot w/power unplugged |
 | hagibis | stock | y | n | n | tester | office 0 | 47:41 | 1 | stock Debian | n | hub in metal case, after cold reboot w/power unplugged |
+| hagibis | stock |n  |n | y | camera hv30 | initlab | >10h | 1 | standard | y (v1.2.0)  | survived |
+| hagibis | stock |y  |n | y | camera hv30 | initlab | >30m | 1 | standard | y (v1.2.0, 1ms)  | survived |usb-c-to-usb-a
+| hagibis | stock |y  |n | y | camera hv30 | initlab | 5m | 1 | standard | y (v1.0.0, 1ms)  | crash |usb-c-to-usb-a, old poll range
 
 - test n (Gerry):
  - hagibis, stock firmware, metal case
