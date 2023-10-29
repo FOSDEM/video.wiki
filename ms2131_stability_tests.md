@@ -23,10 +23,10 @@ Preliminary conclusions:
 | hagibis | stock | y | n | n | tester | office 1 | 01:07 | 1 | stock Debian | n | hub in metal case, after cold reboot w/power unplugged |
 | hagibis | stock | y | n | n | tester | office 0 | 47:41 | 1 | stock Debian | n | hub in metal case, after cold reboot w/power unplugged |
 | hagibis | stock |n  |n | y | camera hv30 | initlab | >10h | 1 | standard | y (v1.2.0)  | survived, boxbg2
-| hagibis | stock |y  |n | y | camera hv30 | initlab | >30m | 1 | standard | y (v1.2.0, 1ms)  | survived, boxbg2, usb-c-to-usb-a
-| hagibis | stock |y  |n | y | camera hv30 | initlab | 5m | 1 | standard | y (v1.0.0, 1ms)  | crash, boxbg2, usb-c-to-usb-a, old poll range
+| hagibis | stock |y  |n | y | camera hv30 | initlab | >30m | 1 | standard | y (v1.2.0, 1ms poll)  | survived, boxbg2, usb-c-to-usb-a
+| hagibis | stock |y  |n | y | camera hv30 | initlab | 5m | 1 | standard | y (v1.0.0, 1ms poll)  | crash, boxbg2, usb-c-to-usb-a, old poll range
 | hagibis | stock |y  |n | y | x270 hdmi | initlab | >24h | 1 | standard | y (1.2.0)  | survived, boxbg1
-
+| hagibis | stock |n  |n | y | camera hv30 | initlab | 30m | 1 | standard | y (v1.2.0, 1ms poll)  | survived, Vasil's t14
 
 - test n (Gerry):
  - hagibis, stock firmware, metal case
