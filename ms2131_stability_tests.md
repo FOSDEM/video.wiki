@@ -1,4 +1,8 @@
-## Test log
+## Stability testing
+Preliminary conclusions:
+- The interplay of the uniaccessories hub and the x270's usb-c uplink causes instability.
+
+### Test log
 
 | device | fw | hub | ms2131 case | case | vid src | location | uptime | qty | stack | polling | remarks |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,7 +23,13 @@
 | hagibis | stock | y | n | n | tester | office 1 | 01:07 | 1 | stock Debian | n | hub in metal case, after cold reboot w/power unplugged |
 | hagibis | stock | y | n | n | tester | office 0 | 47:41 | 1 | stock Debian | n | hub in metal case, after cold reboot w/power unplugged |
 
-## Test scenario
+- test n (Gerry):
+ - hagibis, stock firmware, metal case
+ - usb-c hub, metal case, manufacturer supplied usb-c cable plus a usb-a adapter, connected to x270 usb-a port
+ - ms2131 polling, 1ms frequency
+ - running for > 05:30:00 and counting
+
+### 20231022 test scenario
 - have video-status, video-receiver services running;
 - have a loop-out (helps see this faster);
 - have a ffmpeg with blackdetect running for the tcp stream (ffmpeg -i tcp://185.175.218.154:8899/ -vf "blackdetect=d=0.1" -an -f null -)
@@ -29,7 +39,7 @@
 The faster trigger should blank the loop out within few minutes. The yuncun cheap seems to hold out the most in this case. The demo board dies the fastest.
 
 
-## observations and remarks
+### observations and remarks
 - Running with 720p30 is less unstable than 1080p.
 - We are reading 16 bytes of ms2131 device RAM to check for resolution and signal. This triggers instability:
   - Both loopout screen and capture start blinking.
@@ -42,7 +52,7 @@ The faster trigger should blank the loop out within few minutes. The yuncun chea
 - The usb hub is running quite hot. Heat sinks could help here.
 
 
-## Wonky resolution and/or signal polling: ideas to improve stability or get rid of it entirely (hare brained and other)
+### Wonky resolution and/or signal polling: ideas to improve stability or get rid of it entirely (hare brained and other)
 - ~~two ms21xx devices: one to poll for resolution, one to capture video~~
 - something with black detection
 - compare time until it falls over on different ms2131 devices
@@ -57,17 +67,17 @@ The faster trigger should blank the loop out within few minutes. The yuncun chea
 
 
 
-## Individual test results
-### Yuncun cheap
+### Individual test results
+#### Yuncun cheap
 
-### Yuncun less cheap
+#### Yuncun less cheap
 
-### Lin-ker
+#### Lin-ker
 - On engineering sample A, polling for signal by <pre>time sudo ./cli read RAM 0xf6e9 1 --loop=1</pre> lasts a very long time.
 
-### Hagibis
+#### Hagibis
 
 
-#### In Sofia
+##### In Sofia
 
 - 5 separate tests with hub included, different components stopped (the last were with all possible), video source an old camera, hangs within 10-15 minutes. Also disabling the usb_suspend thing was tested and had no effect.
