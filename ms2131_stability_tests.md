@@ -71,19 +71,14 @@ Preliminary conclusions:
 - test t (office):
   - x270 1
   - capture box
-  - uniaccessories usb-c switch inside box
-  - usb-c cable with usb-a adapter, connected to x270 usb-a left
-  - ms2131 connected inside box
-  - ethernet connected inside box
+  - ms2131 connected directly to x270 left
+  - ethernet connected directly to x270 right, ip .154
 
 - test u (office):
   - x270 0
   - capture box
-  - uniaccessories usb-c switch inside box
-  - usb-c cable with usb-a adapter, connected to x270 usb-a left
-  - ms2131 connected inside box
-  - ethernet connected inside box
-
+  - ms2131 connected directly to x270 left
+  - ethernet connected directly to x270 right, ip .158
 
 ### 20231022 test scenario
 - have video-status, video-receiver services running;
