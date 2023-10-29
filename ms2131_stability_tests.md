@@ -34,27 +34,39 @@ Preliminary conclusions:
  - ms2131 polling, 1ms frequency
  - running for > 05:30:00 and counting
 
-- test 0 (Gerry):
+- test 0 (office):
  - x270 1
  - Anker PowerExpand 8-in-1 usb-c 10 Gbps Data Hub, connected to usb-c
  - ms2131 connected to usb-c hub
  - no usb ethernet hub connected
  - stable for 26 hours, manually stopped
 
-- test p (Gerry):
+- test p (office):
   - x270 3
   - Anker 7-in-1 usb=c 1H2C2AC-SIM, connected to usb-c
   - ms2131 connected to usb-c hub
   - no usb ethernet hub connected
   - barfed out after approximately 03:20:00
 
-- test q (Gerry):
+- test q (office):
   - x270 2
   - uniaccessories usb-c hub
   - usb-c-to-usb-a adaptor, connected to x270 usb-a left
   - ms2131 connected to usb-c hub
   - no usb ethernet hub connected
   - stable for 26 hours, manually stopped
+
+- test r (office):
+  - x270 3
+  - cheap Benfei usb3 switch, connected t x270 usb-a left
+  - ms2131 connected to usb hub
+  - ethernet connected to usb hub
+ 
+- test s (office):
+  - x270 2
+  - cheap Benfei usb3 switch, connected t x270 usb-a left
+  - ms2131 connected to usb hub
+  - ethernet connected to usb hub
 
 ### 20231022 test scenario
 - have video-status, video-receiver services running;
