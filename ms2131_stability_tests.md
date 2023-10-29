@@ -7,12 +7,12 @@ Preliminary conclusions:
 | device | fw | hub | ms2131 case | case | vid src | location | uptime | qty | stack | polling | remarks |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | hagibis | stock | n | n |  n | tester | office | >12h | 4 | stock Debian | n | stopped test |
-| hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | y (standard)  | crashed |
-| hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | y (0x0000)  | crashed |
-| hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | y (0x1fd0)  | crashed |
-| hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | n  | crashed |
-| hagibis | stock |n  |n | y | camera hv30 | initlab | >30m | 1 | standard | n  | survived |
-| hagibis | stock |n  |n | y | camera hv30 | initlab | >30m | 1 | standard | y (0x1fd0)  | survived |
+| hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | y (standard)  | crashed, boxbg2
+| hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | y (0x0000)  | crashed, boxbg2
+| hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | y (0x1fd0)  | crashed, boxbg2
+| hagibis | stock |y  |n | y | camera hv30 | initlab | 10m | 1 | standard | n  | crashed, boxbg2
+| hagibis | stock |n  |n | y | camera hv30 | initlab | >30m | 1 | standard | n  | survived, boxbg2
+| hagibis | stock |n  |n | y | camera hv30 | initlab | >30m | 1 | standard | y (0x1fd0)  | survived, boxbg2
 | hagibis | fosdem | n | y |  n | laptop | gerry | 10h | 1 | desktop w/Arch | n | stopped test |
 | hagibis | fosdem | n | y |  n | laptop | gerry | 3h30m | 1 | desktop w/Arch | y (0x0000 1ms) | stopped test |
 | hagibis | stock | y | n | n | tester | office | 01:23:18 | 1 | stock Debian | n | hub in metal case |
@@ -22,9 +22,11 @@ Preliminary conclusions:
 | hagibis | stock | y | y | n | tester | office 2| 01:46 | 1 | stock Debian | n | hub in metal case, no loopout connected, after soft reboot |
 | hagibis | stock | y | n | n | tester | office 1 | 01:07 | 1 | stock Debian | n | hub in metal case, after cold reboot w/power unplugged |
 | hagibis | stock | y | n | n | tester | office 0 | 47:41 | 1 | stock Debian | n | hub in metal case, after cold reboot w/power unplugged |
-| hagibis | stock |n  |n | y | camera hv30 | initlab | >10h | 1 | standard | y (v1.2.0)  | survived |
-| hagibis | stock |y  |n | y | camera hv30 | initlab | >30m | 1 | standard | y (v1.2.0, 1ms)  | survived |usb-c-to-usb-a
-| hagibis | stock |y  |n | y | camera hv30 | initlab | 5m | 1 | standard | y (v1.0.0, 1ms)  | crash |usb-c-to-usb-a, old poll range
+| hagibis | stock |n  |n | y | camera hv30 | initlab | >10h | 1 | standard | y (v1.2.0)  | survived, boxbg2
+| hagibis | stock |y  |n | y | camera hv30 | initlab | >30m | 1 | standard | y (v1.2.0, 1ms)  | survived, boxbg2, usb-c-to-usb-a
+| hagibis | stock |y  |n | y | camera hv30 | initlab | 5m | 1 | standard | y (v1.0.0, 1ms)  | crash, boxbg2, usb-c-to-usb-a, old poll range
+| hagibis | stock |y  |n | y | x270 hdmi | initlab | >24h | 1 | standard | y (1.2.0)  | survived, boxbg1
+
 
 - test n (Gerry):
  - hagibis, stock firmware, metal case
