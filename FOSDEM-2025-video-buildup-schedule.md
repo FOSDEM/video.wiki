@@ -1,9 +1,9 @@
 ## principles
 - one voc room per building (2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119)
-- one kit per room
+- one kit per speaker room
 - keep the rental gear secure at all times
 
-## principle: one kit per room
+## one kit per speaker room
 
 | qty | item | remarks |
 | --- | --- | --- |
