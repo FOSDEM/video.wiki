@@ -20,6 +20,8 @@
 | 1 | 5m XLR cable | capture box -> room audio system |
 | 1 | 3-way power socket | with 2m extension cable |
 | 1 | portable p/a set | only in S rooms with no ULB audio |
+| 1 | roll gaffer tape | for taping down cables |
+| 5 | zip ties 40cm narrow | for tieing down video boxes in tripods |
 
 ## per building VOC rooms buildup
 - network uplink
