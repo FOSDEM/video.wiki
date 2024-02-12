@@ -11,7 +11,64 @@
 - K VOC = central, deals with voctops & streaming infra
 - one kit per speaker room
 - keep the rental gear secure at all times
-- as few room openings and closures as possible
+- open/close/lock, as few room openings/closures as possible
+
+## timing
+- 1 FOSDEM set/room, labeled
+- dedicated (smaller) video van
+- 09:30: first video staff arrives to wait for rental gear arrival
+- 11:00 or on arrival: everyone joins #video-backstage
+- 11:30: rental gear arrives
+  - volunteer 1: 10 stapled copies of all rental gear (requires copying machine setup/going into copy shop/...)
+  - #10 volunteers (2 for each of 5 item types) check and mark 5 physical rental gear lists (1 per item type)
+    - are the headphones working?
+    - are all parts to all cameras, tripods, microphones there?
+    - give physical copies to video buildup coordinator, send digital copies to video@fosdem.org
+  - END: +-12:30
+- 12:00: K1.110 (=central NOC/VOC) and server room video setup
+  - responsible: Vasil
+  - # volunteers required: 4?
+  - build voctop racks
+  - set up voctops
+  - ansible deploy last minute voctop fixes
+  - END: +- 14:00
+- swarm over campus for individual room setups
+  - in, out, lock
+  - VOC room per building slightly ahead of streaming rooms
+  - order:
+    - H first (H2.111, H2.213, H2.214 manual lock?)
+    - AW
+    - UA, UB, UD (UD2.119 manual lock?)
+    - upper K (extra chairs needed, so easier later
+    - K1105, Janson: as late as possible, but before Pierre Thomas leaves on Friday
+  - no FOSDEM supported video in BoF rooms
+  - keep 
+
+## roles
+- dispatcher:
+  - dispatches room building teams, VOC builder, incoming rental gear checker, courier, driver
+  - driver: drives video van (Ivan "Vanko" Dingskes)
+  - requests room openings and closings within FOSDEM to central FOSDEM matrix channel, NOT directly
+  - gets room opened/closed ACK in cntral FOSDEM matrix channel
+  - logs room builder team dispatchings in matrix channel
+  - speaks/writes French in case exceptionally urgent contact with security is needed
+  - moves with video team, adjusts nickname suffix to show where (s)he is
+- voc builder:
+  - Saturday & Sunday building responsible
+  - sets up building VOC
+  - safeguards per building VOC room until closure
+- room builder 1:
+  - experienced
+  - carries tripod, camera, microphone 1
+- room builder 2:
+  - less experienced
+  - preferably same native language as room builder 1
+  - carries: FOSDEM bag, optional speaker, optional microphone 2
+  - safeguards
+- incoming rental gear checker
+- outgoing rental gear checker
+- courier: get things to/from central VOC
+
 
 ## one kit per speaker room
 
