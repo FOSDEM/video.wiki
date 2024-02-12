@@ -1,3 +1,9 @@
+## open questions
+- distribution mechanism
+- 2 people per room buildup (1 experienced)
+- 1 person staying behind until closure
+- list of manual opening/closing rooms
+
 ## principles
 - one VOC room per building (2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119)
 - K VOC = central, deals with voctops & streaming infra
