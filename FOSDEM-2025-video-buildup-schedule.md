@@ -27,7 +27,7 @@
   - END: +-12:30
 - 12:00: K1.110 (=central NOC/VOC) and server room video setup
   - responsible: Vasil
-  - # volunteers required: 4?
+  - #4? volunteers required
   - build voctop racks
   - set up voctops
   - ansible deploy last minute voctop fixes
