@@ -1,7 +1,9 @@
 ## principles
-- one voc room per building (2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119)
+- one VOC room per building (2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119)
+- K VOC = central, deals with voctops & streaming infra
 - one kit per speaker room
 - keep the rental gear secure at all times
+- as few room openings and closures as possible
 
 ## one kit per speaker room
 
