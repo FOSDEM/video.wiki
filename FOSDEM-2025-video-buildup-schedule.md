@@ -36,11 +36,20 @@
   - in, out, lock
   - VOC room per building slightly ahead of streaming rooms
   - order:
-    - H first (H2.111, H2.213, H2.214 manual lock?)
-    - AW
-    - UA, UB, UD (UD2.119 manual lock?)
-    - upper K (extra chairs needed, so easier later
-    - K1105, Janson: as late as possible, but before Pierre Thomas leaves on Friday
+    - H
+      - VOC: H2.111 (manual lock!)
+      - H1.301, H1.302, H1.308, H1.309, H2.115, H2.213 (manual lock!), H2.214 (manual lock!)
+    - AW:
+      - VOC: AW1.125
+      - AW1.120, AW1.121
+    - UA:
+    - UB
+    - UD:
+      - VOC: UD2.119 (manual lock!)
+    - upper K
+      - extra general preparation (40 extra chairs/room) requires extra time
+    - K1105, Janson:
+      - as late as possible, but before Pierre Thomas leaves on Friday
   - no FOSDEM supported video in BoF rooms
   - keep 
 
