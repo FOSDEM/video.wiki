@@ -12,7 +12,8 @@
 | 3 | hdmi cable 2m |
 | 1 | usb-c-> hdmi adapter |
 | 1 | mini-dp -> hdmi adapter |
-| 1 | custom network cable | between capture boxes |
-| 1 | XLR cable | between capture boxes, possibly replaced by network |
+| 1 | network cable (custom length) | between capture boxes |
+| 1 | XLR cable (custom length) | between capture boxes, possibly replaced by network |
 | 1 | 5m XLR cable | capture box -> room audio system |
 | 1 | 3-way power socket | with 2m extension cable |
+| 0/1 | portable p/a set | for S rooms with no ULB audio |
