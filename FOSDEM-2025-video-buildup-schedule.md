@@ -4,6 +4,7 @@
 - 1 person staying behind until closure
 - list of manual opening/closing rooms
 - rooms only available from Saturdy afternoon?
+- cable rollup instructions
 
 ## principles
 - one VOC room per building (2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119)
