@@ -15,7 +15,7 @@
 
 ## timing
 - 1 FOSDEM set/room, labeled
-- dedicated (smaller) video van
+- dedicated (smaller) video van with 3 spaces in front (1 driver, 1 video deployment team)
 - 09:30: first video staff arrives to wait for rental gear arrival
 - 11:00 or on arrival: everyone joins #video-backstage
 - 11:30: rental gear arrives
