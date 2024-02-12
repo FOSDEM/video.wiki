@@ -7,7 +7,7 @@
 
 | qty | item | remarks |
 | --- | --- | --- |
-! 2 | 1u capture box |
+| 2 | 1u capture box |
 | 2 | capture box power supply system |
 | 3 | hdmi cable 2m |
 | 1 | usb-c-> hdmi adapter |
