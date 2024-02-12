@@ -18,3 +18,13 @@
 | 1 | 5m XLR cable | capture box -> room audio system |
 | 1 | 3-way power socket | with 2m extension cable |
 | 1 | portable p/a set | only in S rooms with no ULB audio |
+
+## per building VOC rooms buildup
+- network uplink
+
+| qty | item | remarks |
+| --- | --- | --- |
+| 1 | large 4k hmdi screen | for running control.v.f.o |
+| 2 | laptop with desktop distro |
+| 2 | hdmi cable 2m | 1 for hdmi screen, 1 spare |
+| 1 | headphone 3.5mm | for full loop audio test |
