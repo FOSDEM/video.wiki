@@ -3,6 +3,7 @@
 - 2 people per room buildup (1 experienced)
 - 1 person staying behind until closure
 - list of manual opening/closing rooms
+- rooms only available from Saturdy afternoon?
 
 ## principles
 - one VOC room per building (2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119)
