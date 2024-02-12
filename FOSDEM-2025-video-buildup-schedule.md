@@ -21,6 +21,7 @@
 
 ## per building VOC rooms buildup
 - network uplink
+- permanent presence
 
 | qty | item | remarks |
 | --- | --- | --- |
