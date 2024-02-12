@@ -49,9 +49,8 @@
     - upper K
       - extra general preparation (40 extra chairs/room) requires extra time
     - K1105, Janson:
-      - as late as possible, but before Pierre Thomas leaves on Friday
+      - ideally after all others, but long before Pierre Thomas leaves on Friday
   - no FOSDEM supported video in BoF rooms
-  - keep 
 
 ## roles
 - dispatcher:
