@@ -1,10 +1,8 @@
 ## open questions
-- distribution mechanism
-- 2 people per room buildup (1 experienced)
+- at least 2 people per room buildup, 1 of which experienced
 - 1 person staying behind until closure
-- list of manual opening/closing rooms
-- rooms only available from Saturdy afternoon?
-- cable rollup instructions
+- what with rooms only available from Saturdy afternoon?
+- add good cable rollup instructions
 
 ## principles
 - one VOC room per building (2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119)
@@ -14,12 +12,20 @@
 - open/close/lock, as few room openings/closures as possible
 
 ## timing
+### pre-FOSDEM
 - 1 FOSDEM set/room, labeled
-- dedicated (smaller) video van with 3 spaces in front: 1 driver, 2 deployment volunteers
+
+### Friday
 - 09:30: first video staff arrives to wait for rental gear arrival
-- 11:00 or on arrival: everyone joins #video-backstage
-- 11:30: rental gear arrives
-  - volunteer 1: 10 stapled copies of all rental gear (requires copying machine setup/going into copy shop/...)
+- 10:30:
+  - dedicated video van available
+    - 3 spaces in front: 1 driver, 2 deployment volunteers
+  - volunteers arrive
+    - job 1: everyone joins #video-backstage
+- (before) 11:30: rental gear arrives
+  - volunteer 1
+    - make 10 stapled copies of all rental gear
+      - requires printer-copier setup/going into copy shop in building F/begging ULB av services
   - #10 volunteers (2 for each of 5 item types) check and mark 5 physical rental gear lists (1 per item type)
     - are the headphones working?
     - are all parts to all cameras, tripods, microphones there?
