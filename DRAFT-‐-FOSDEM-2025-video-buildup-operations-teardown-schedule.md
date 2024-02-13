@@ -52,13 +52,18 @@
       - VOC: AW1.125
       - AW1.120, AW1.121
     - UA:
-    - UB
+      - UA2.114, UA2.220, UA2.118 (manual lock!)
+    - UB:
+      - VOC: UB4.228
+      - UB5.230, UB5.132, UB4.136, UB4.132, UB2.252a, UB2.147
     - UD:
       - VOC: UD2.119 (manual lock!)
+      - UD2.218A, UD2.208, UD2.120
     - upper K
-      - extra general preparation (40 extra chairs/room) requires extra time
+      - from 14:00 (extra general buildup (40 extra chairs/room) requires extra time)
+      - K4.601, K4.401, K4.201, K3.401, K3.201
     - K1105, Janson:
-      - ideally after all others, but long before Pierre Thomas leaves on Friday
+      - ideally after all others, 15:30 at last, long before Pierre Thomas leaves on Friday
   - no FOSDEM supported video in BoF rooms
 
 ## Saturday afternoon buildup
