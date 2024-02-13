@@ -38,6 +38,7 @@
     - are the headphones working?
     - are all parts to all cameras, tripods, microphones there?
     - give physical copies to video buildup coordinator, send digital copies to video@fosdem.org
+    - label rental gear with destination auditorium: paper tape on peli cases, zip tie tags to soft shell cases
   - END: +-12:30
 - 12:00: K1.110 (=central NOC/VOC) and server room video setup
   - responsible: Vasil
