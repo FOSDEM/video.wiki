@@ -84,12 +84,13 @@
 ## roles
 - dispatcher:
   - dispatches room building teams, VOC builder, incoming rental gear checker, courier, driver
-  - driver: drives video van (Ivan "Vanko" Dingskes)
   - requests room openings and closings within FOSDEM to central FOSDEM matrix channel, NOT directly
   - gets room opened/closed ACK in cntral FOSDEM matrix channel
   - logs room builder team dispatchings in matrix channel
   - speaks/writes French in case exceptionally urgent contact with security is needed
   - moves with video team, adjusts nickname suffix to show where (s)he is
+- driver:
+  - drives video van (Ivan "Vanko" Dingskes)
 - voc builder:
   - Saturday & Sunday building responsible
   - sets up building VOC
