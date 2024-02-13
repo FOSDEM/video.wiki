@@ -1,5 +1,5 @@
 ## open questions
-- at least 2 people per room buildup, 1 of which experienced
+
 - 1 person staying behind until closure
 - what with rooms only available from Saturdy afternoon?
 - add good cable rollup instructions
@@ -7,9 +7,11 @@
 ## principles
 - one VOC room per building (2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119)
 - K VOC = central, deals with voctops & streaming infra
-- one kit per speaker room
-- keep the rental gear secure at all times
-- open/close/lock, as few room openings/closures as possible
+- one kit per auditorium
+- rental gear secure at all times
+  - open/close/lock, as few room openings/closures as possible
+- team per auditorium: 2 or 3 people
+  - 1 experienced, 1 medium, 1 optional novice
 
 ## timing
 ### pre-FOSDEM
