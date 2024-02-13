@@ -1,5 +1,6 @@
 ## principles
-- one VOC room per building (2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119)
+- one VOC room per building
+  - 2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119
 - K VOC = central, deals with voctops & streaming infra
 - one kit per auditorium
 - rental gear secure at all times
