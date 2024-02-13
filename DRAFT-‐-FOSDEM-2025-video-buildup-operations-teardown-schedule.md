@@ -13,6 +13,10 @@
 ## timing
 ### pre-FOSDEM
 - 1 FOSDEM set/room, labeled
+- preorder 50 premade vegetarian sandwiches for delivery from 10:30am
+  - vegetarian serves a practical purpose: conserves safely without cooling
+  - premade, not pizza or other hot food: can be eaten on the job/between jobs
+  - 50: plenty for the video volunteers; letfover go to general volunteers later in the day
 
 ### Friday
 - 09:30: first video staff arrives to wait for rental gear arrival
