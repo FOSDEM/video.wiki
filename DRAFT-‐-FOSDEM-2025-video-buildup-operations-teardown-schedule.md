@@ -12,11 +12,14 @@
 
 ## timing
 ### pre-FOSDEM
-- 1 labeled FOSDEM set/auditorium, 1 labeled FOSDEM set/decentral VOC
+- prepare 1 labeled FOSDEM set/auditorium, 1 labeled FOSDEM set/decentral VOC
 - preorder 50 premade vegetarian sandwiches for delivery Friday 10:30am
   - vegetarian serves a practical purpose: conserves safely without cooling
   - premade, not pizza or other hot food: can be eaten on the job/between jobs
   - 50: plenty for the video volunteers; letfover go to general volunteers later in the day
+- contact Pierre Thomas:
+  - ask for changes to ULB av setup
+  - get ULB av student contact data for the weekend
 
 ### Friday
 - 09:30: first video staff arrives to wait for rental gear arrival
