@@ -1,15 +1,14 @@
-## open questions
-
-- 1 person staying behind until closure
 - what with rooms only available from Saturdy afternoon?
-- add good cable rollup instructions
+
 
 ## principles
 - one VOC room per building (2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119)
 - K VOC = central, deals with voctops & streaming infra
 - one kit per auditorium
 - rental gear secure at all times
-  - open/close/lock, as few room openings/closures as possible
+  - open/buildup/lock
+  - as few room openings/closures as possible
+  - - 1 person stays behind outside room until closure
 - team per auditorium: 2 or 3 people
   - 1 experienced, 1 medium, 1 optional novice
 
@@ -60,6 +59,13 @@
       - ideally after all others, but long before Pierre Thomas leaves on Friday
   - no FOSDEM supported video in BoF rooms
 
+## Sunday teardown
+- 16:45:
+
+### TODO
+- update checklist - link cable rollup instructions 
+
+
 ## roles
 - dispatcher:
   - dispatches room building teams, VOC builder, incoming rental gear checker, courier, driver
@@ -84,6 +90,7 @@
 - incoming rental gear checker
 - outgoing rental gear checker
 - courier: get things to/from central VOC
+
 
 ## inventory
 ### auditorium kit
