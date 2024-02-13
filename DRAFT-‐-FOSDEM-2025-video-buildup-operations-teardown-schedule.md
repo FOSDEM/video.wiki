@@ -85,8 +85,8 @@
 - outgoing rental gear checker
 - courier: get things to/from central VOC
 
-
-## one kit per speaker room
+## inventory
+### auditorium kit
 
 | qty | item | remarks |
 | --- | --- | --- |
@@ -105,7 +105,7 @@
 | 5 | zip ties 40cm narrow | for tieing down video boxes in tripods |
 | 1 | room specific check list | current general checklist + camera placement map, cabling remarks, ... |
 
-## per building VOC rooms buildup
+### decentralised VOC room kit
 - network uplink
 - permanent presence
 
