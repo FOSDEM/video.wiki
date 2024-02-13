@@ -4,9 +4,9 @@
 - K VOC = central, deals with voctops & streaming infra
 - one kit per auditorium
 - rental gear secure at all times
-  - open/buildup/lock
+  - in/out/lock
   - as few room openings/closures as possible
-  - - 1 person stays behind outside room until closure
+  - 1 person stays behind outside room until closure
 - team per auditorium: 2 or 3 people
   - 1 experienced, 1 medium, 1 optional novice
 
