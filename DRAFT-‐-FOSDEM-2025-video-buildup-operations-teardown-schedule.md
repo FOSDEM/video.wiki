@@ -30,8 +30,10 @@
     - job 1: everyone joins #video-backstage
 - (before) 11:30: rental gear arrives
   - volunteer 1
-    - make 10 stapled copies of all rental gear
+    - scan or photograph original rental gear inventory, send copy to video@fosdem.org
+    - make 10 stapled copies of rental gear inventory
       - requires printer-copier setup/going into copy shop in building F/begging ULB av services
+    - restaple original and return to dispatcher
   - #10 volunteers (2 for each of 5 item types) check and mark 5 physical rental gear lists (1 per item type)
     - are the headphones working?
     - are all parts to all cameras, tripods, microphones there?
