@@ -18,7 +18,7 @@
   - premade, not pizza or other hot food: can be eaten on the job/between jobs
   - 50: plenty for the video volunteers; letfover go to general volunteers later in the day
 - contact Pierre Thomas:
-  - ask for changes to ULB av setup
+  - ask for changes to ULB av setup (any more XLR inputs removed?)
   - get ULB av student contact data for the weekend
 
 ### Friday
