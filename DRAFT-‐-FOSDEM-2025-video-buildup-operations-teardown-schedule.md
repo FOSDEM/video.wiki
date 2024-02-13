@@ -1,6 +1,3 @@
-- what with rooms only available from Saturdy afternoon?
-
-
 ## principles
 - one VOC room per building (2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119)
 - K VOC = central, deals with voctops & streaming infra
@@ -58,6 +55,8 @@
     - K1105, Janson:
       - ideally after all others, but long before Pierre Thomas leaves on Friday
   - no FOSDEM supported video in BoF rooms
+
+## Saturday afternoon buildup
 
 ## Sunday teardown
 - 16:45:
