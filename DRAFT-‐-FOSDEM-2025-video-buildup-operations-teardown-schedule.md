@@ -36,6 +36,13 @@
 
 ### Friday
 - 08:30: drive priority van to Budgetcam Evere (3 people, driver: Vanko)
+- 12:00: K1.110 (=central NOC/VOC) and server room video setup
+  - responsible: Vasil
+  - #4? volunteers required
+  - build voctop racks
+  - set up voctops
+  - ansible deploy last minute voctop fixes
+  - END: +- 14:00
 - 09:00: video people arrive
   - reminder: everyone joins #video-backstage
   - check smelly room video inventory (voctop racks, ... )
@@ -53,14 +60,7 @@
     - are all parts to all cameras, tripods, microphones there?
     - give physical copies to video buildup coordinator, send digital copies to video@fosdem.org
     - label rental gear with destination auditorium: paper tape on peli cases, zip tie tags to soft shell cases
-  - END: 11:30-11:45
-- 12:00: K1.110 (=central NOC/VOC) and server room video setup
-  - responsible: Vasil
-  - #4? volunteers required
-  - build voctop racks
-  - set up voctops
-  - ansible deploy last minute voctop fixes
-  - END: +- 14:00
+  - END: 11:15-11:30
 - swarm over campus for individual room setups
   - in, out, lock
   - VOC room per building slightly ahead of streaming rooms
