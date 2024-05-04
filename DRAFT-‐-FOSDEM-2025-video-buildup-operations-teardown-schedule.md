@@ -44,11 +44,10 @@
   - ansible deploy last minute voctop fixes
   - END: +- 14:00
 - 09:30: load video van @Budgetcam Evere (3 people, driver: Vanko)
-- 10:00: video volunteers arrive
+- 10:00-10:30: video volunteers arrive
   - reminder: everyone joins #video-backstage
   - check smelly room video inventory (voctop racks, ... )
-  - unload priority van @cloak room
-  - #? volunteers assemble per room kits @k1.105 or @h2.215 room
+  - #? volunteers assemble per room kits of owned gear @k1.105 or @h2.215 room
     - TODO: order picking list, ULB permission
 - 10:30-11:00: video rental van arrives
   - volunteer 1
