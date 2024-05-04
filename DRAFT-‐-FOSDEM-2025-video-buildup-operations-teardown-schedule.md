@@ -25,14 +25,15 @@
 
 ### Thursday
 - ??:??: pick up priority van @Dockx Herent (large VW Transporter or similar, 3 seats, driver: Vanko)
-- load owned video gear+ priority NOC gear into priority van @FOSDEM office
-- <=22:00 unload owned video gear @ULB:
-  - cloak room (TODO: ULB permission)
-  - fallback: smelly room/server room (TODO: ResULB permission) 
+- load priority gear (owned video & NOC) into priority van @FOSDEM office
+- <=22:00 unload priority gear @ULB, potentially install it:
+  - unload @cloak room (TODO: ULB permission)
+    - fallback: unload @smelly room/server room (TODO: ResULB permission)
+  - install NOC/VOC @k1.110 (TODO: ULB permission)
 - park empty priority van @hotel (driver: Vanko)
 
 ### Friday
-- 08:30: drive video van to Budgetcam Evere (3 people, driver: Vanko)
+- 08:30: drive priority van to Budgetcam Evere (3 people, driver: Vanko)
 - 09:00: video people arrive
   - reminder: everyone joins #video-backstage
   - check smelly room video inventory (voctop racks, ... )
