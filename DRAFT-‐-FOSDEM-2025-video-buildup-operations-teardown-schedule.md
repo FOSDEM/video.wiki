@@ -39,6 +39,7 @@
 
 ### Friday
 - 08:30: drive priority van to Budgetcam Evere (3 people, driver: Vanko)
+- 09:00: 4 video volunteers arrive
 - 09:00: K1.110 (=central NOC/VOC) and server room video setup
   - responsible: Vasil
   - #4? volunteers required
@@ -47,11 +48,10 @@
   - ansible deploy last minute voctop fixes
   - END: +- 14:00
 - 09:30: load video van @Budgetcam Evere (3 people, driver: Vanko)
-- 10:00-10:30: video volunteers arrive
-  - reminder: everyone joins #video-backstage
-  - check smelly room video inventory (voctop racks, ... )
-  - #3 volunteers assemble per room kits of owned gear @k1.105 or @h2.215
-    - TODO: order picking list, ULB permission
+- 10:00: video volunteers arrive
+  - reminder: join #video-backstage
+- 10:00-10:30: #3 volunteers assemble per room owned gear kits  @k1.105 or @h2.215
+  - TODO: order picking list, ULB permission
 - 10:30-11:00: video rental van arrives
   - volunteer 1
     - scan or photograph original rental gear inventory, send copy to video@fosdem.org
