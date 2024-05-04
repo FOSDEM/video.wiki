@@ -23,7 +23,7 @@
   - ask for changes to ULB av setup (any more XLR inputs removed?)
   - get ULB av student contact data for the weekend
 
-### Sunday -1 week, 11 am
+### Sunday -1 week, 11:00
 - video volunteers online meeting
 
 ### Thursday
