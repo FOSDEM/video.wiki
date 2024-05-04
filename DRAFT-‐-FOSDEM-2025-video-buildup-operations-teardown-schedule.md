@@ -24,9 +24,12 @@
   - get ULB av student contact data for the weekend
 
 ### Thursday
-- ??:??: pick up video van @Dockx Herent (large VW Transporter or similar, 3 seats, driver: Vanko)
-- load owned video gear into priority van @FOSDEM office
-- <=22:00: priority van parked on or near Solbosch campus (driver: Jan? Quint?)
+- ??:??: pick up priority van @Dockx Herent (large VW Transporter or similar, 3 seats, driver: Vanko)
+- load owned video gear+ priority NOC gear into priority van @FOSDEM office
+- <=22:00 unload owned video gear @ULB:
+  - cloak room (TODO: ULB permission)
+  - fallback: smelly room/server room (TODO: ResULB permission) 
+- park empty priority van @hotel (driver: Vanko)
 
 ### Friday
 - 08:30: drive video van to Budgetcam Evere (3 people, driver: Vanko)
