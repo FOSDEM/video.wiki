@@ -27,7 +27,7 @@
 - 09:30: first video staff arrives
   - wait for rental gear arrival
   - check smelly room video inventory (voctop racks, ... )
-- (before) 10:30:
+- <= 10:30:
   - dedicated video van available
     - 3 spaces in front: 1 driver, 2 deployment volunteers
   - volunteers arrive
