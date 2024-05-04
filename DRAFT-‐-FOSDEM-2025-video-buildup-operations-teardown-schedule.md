@@ -47,7 +47,7 @@
 - 10:00-10:30: video volunteers arrive
   - reminder: everyone joins #video-backstage
   - check smelly room video inventory (voctop racks, ... )
-  - #? volunteers assemble per room kits of owned gear @k1.105 or @h2.215 room
+  - #3 volunteers assemble per room kits of owned gear @k1.105 or @h2.215
     - TODO: order picking list, ULB permission
 - 10:30-11:00: video rental van arrives
   - volunteer 1
