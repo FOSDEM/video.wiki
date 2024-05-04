@@ -106,7 +106,7 @@
 - room builder 2:
   - less experienced
   - preferably same native language as room builder 1
-  - carries: FOSDEM bag, optional speaker, optional microphone 2
+  - carries: FOSDEM bag, (optional) portable p/a, (optional) microphone 2
   - safeguards
 - incoming rental gear checker
 - outgoing rental gear checker
