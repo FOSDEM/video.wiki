@@ -28,8 +28,8 @@
 - load priority gear (owned video & NOC) into priority van @FOSDEM office
 - <=22:00 unload priority gear @ULB, potentially install it:
   - try ULBPermission:
-      unload priority gear @cloakroom
-      install priority NOC/VOC @k1.110
+    -unload priority gear @cloakroom
+    - install priority NOC/VOC @k1.110
   - except NoPermissionError:
     - try ResULB permission: unload @smelly room/server room
 - park empty priority van @hotel (driver: Vanko)
