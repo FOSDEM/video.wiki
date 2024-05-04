@@ -27,9 +27,9 @@
 - ??:??: pick up priority van @Dockx Herent (large VW Transporter or similar, 3 seats, driver: Vanko)
 - load priority gear (owned video & NOC) into priority van @FOSDEM office
 - <=22:00 unload priority gear @ULB, potentially install it:
-  - unload @cloak room (TODO: ULB permission)
-    - fallback: unload @smelly room/server room (TODO: ResULB permission)
-  - install NOC/VOC @k1.110 (TODO: ULB permission)
+  - (potentially) unload @cloak room (TODO: ULB permission)
+  - fallback: unload @smelly room/server room (TODO: ResULB permission)
+  - (potentially) install NOC/VOC @k1.110 (TODO: ULB permission)
 - park empty priority van @hotel (driver: Vanko)
 
 ### Friday
