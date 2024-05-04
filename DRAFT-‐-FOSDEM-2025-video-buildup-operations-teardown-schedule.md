@@ -23,17 +23,20 @@
   - ask for changes to ULB av setup (any more XLR inputs removed?)
   - get ULB av student contact data for the weekend
 
+### Thursday
+- ??:??: pick up video van @Dockx Herent (large VW Transporter or similar, 3 seats, driver: Vanko)
+- load owned video gear into priority van @FOSDEM office
+- <=22:00: priority van parked on or near Solbosch campus (driver: Jan? Quint?)
+
 ### Friday
-- 09:30: first video staff arrives
-  - wait for rental gear arrival
-  - check smelly room video inventory (voctop racks, ... )
-- <= 10:30:
-  - dedicated video van available
-    - 3 spaces in front: 1 driver, 2 deployment volunteers
-  - volunteers arrive
+- 08:30: drive video van to Budgetcam Evere (3 people, driver: Vanko)
+- 09:00: video people arrive
   - reminder: everyone joins #video-backstage
-  - #? volunteers @k1.105 assemble FOSDEM owned part of per room kit (TODO: order picking list)
-- <= 11:30: rental gear arrives
+  - check smelly room video inventory (voctop racks, ... )
+  - unload priority van @cloak room
+  - #? volunteers assemble per room kits @cloak room (TODO: order picking list)
+- 09:30: load video van @Budgetcam Evere (3 people, driver: Vanko)
+- 10:30-11:00: video rental van arrives
   - volunteer 1
     - scan or photograph original rental gear inventory, send copy to video@fosdem.org
     - make 10 stapled copies of rental gear inventory
@@ -44,7 +47,7 @@
     - are all parts to all cameras, tripods, microphones there?
     - give physical copies to video buildup coordinator, send digital copies to video@fosdem.org
     - label rental gear with destination auditorium: paper tape on peli cases, zip tie tags to soft shell cases
-  - END: +-12:30
+  - END: 11:30-11:45
 - 12:00: K1.110 (=central NOC/VOC) and server room video setup
   - responsible: Vasil
   - #4? volunteers required
