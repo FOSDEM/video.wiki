@@ -12,6 +12,8 @@
 
 ## timing
 ### pre-FOSDEM
+- virtual volunteer briefing?
+  - everyone joins #video-backstage
 - prepare 1 labeled FOSDEM set/auditorium, 1 labeled FOSDEM set/decentral VOC
 - preorder 50 premade vegetarian sandwiches for delivery Friday 10:30am
   - vegetarian serves a practical purpose: conserves safely without cooling
@@ -22,13 +24,16 @@
   - get ULB av student contact data for the weekend
 
 ### Friday
-- 09:30: first video staff arrives to wait for rental gear arrival
-- 10:30:
+- 09:30: first video staff arrives
+  - wait for rental gear arrival
+  - check smelly room video inventory (voctop racks, ... )
+- (before) 10:30:
   - dedicated video van available
     - 3 spaces in front: 1 driver, 2 deployment volunteers
   - volunteers arrive
-    - job 1: everyone joins #video-backstage
-- (before) 11:30: rental gear arrives
+  - reminder: everyone joins #video-backstage
+  - #? volunteers @k1.105 assemble FOSDEM owned part of per room kit (TODO: order picking list)
+- <= 11:30: rental gear arrives
   - volunteer 1
     - scan or photograph original rental gear inventory, send copy to video@fosdem.org
     - make 10 stapled copies of rental gear inventory
