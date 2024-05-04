@@ -14,7 +14,7 @@
 ### pre-FOSDEM
 - virtual volunteer briefing?
   - everyone joins #video-backstage
-- prepare 1 labeled FOSDEM set/auditorium, 1 labeled FOSDEM set/decentral VOC
+- prepare 1 labeled FOSDEM set/decentral VOC
 - preorder 50 premade vegetarian sandwiches for delivery Friday 10:30am
   - vegetarian serves a practical purpose: conserves safely without cooling
   - premade, not pizza or other hot food: can be eaten on the job/between jobs
