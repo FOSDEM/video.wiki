@@ -142,8 +142,7 @@
 
 | qty | item | remarks |
 | --- | --- | --- |
-| 1 | large 4k hmdi screen | for running control.v.f.o |
-| 2 | laptop with desktop distro |
+| 2 | laptop with desktop distro | 1 for running control.v.f.o |
 | 2 | hdmi cable 2m | 1 for hdmi screen, 1 spare |
 | 1 | headphone 3.5mm | for full loop audio test |
 | 2 | gaffa tape | spares |
