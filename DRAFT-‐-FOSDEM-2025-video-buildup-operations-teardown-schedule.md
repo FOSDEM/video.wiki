@@ -31,10 +31,27 @@
 ### Thursday
 - ??:??: pick up priority van @Dockx Herent (large VW Transporter or similar, 3 seats, driver: Vanko)
 - drive priority van to Budgetcam Evere (3 people, driver: Vanko), pick up cameras and other stuff
+- Drive to FOSDEM office in Leuven
+- Inventory rental gear (or at Evere?):
+  - volunteer 1
+    - scan or photograph original rental gear inventory, send copy to video@fosdem.org
+    - make 10 stapled copies of rental gear inventory
+      - requires printer-copier setup/going into copy shop in building F/begging ULB av services
+    - restaple original and return to dispatcher
+  - 3 volunteers check and mark physical rental gear lists (1 per item type)
+    - (skip?) are the headphones working?
+    - are all parts to all cameras, tripods, microphones there?
+    - give physical copies to video buildup coordinator, send digital copies to video@fosdem.org
+    - label rental gear with destination auditorium: paper tape on peli cases, zip tie tags to soft shell cases
+- 3 volunteers - prepare bags/cases/whatever per room with everything needed, in Luven office:
+  - mics
+  - boxes
+  - required cables for the room
+  - label the bag
 - load priority gear (owned video & NOC) into priority van @FOSDEM office
 - <=22:00 unload priority gear @ULB, potentially install it:
   - try ULBPermission:
-    -unload priority gear @cloakroom
+    - unload priority gear @cloakroom
     - install priority NOC/VOC @k1.110
   - except NoPermissionError:
     - try ResULB permission: unload @smelly room/server room
@@ -49,28 +66,23 @@
   - build voctop racks
   - set up voctops
   - ansible deploy last minute voctop fixes
-  - END: +- 14:00
-- 09:30: load video van @Budgetcam Evere (3 people, driver: Vanko)
-- 10:00: video volunteers arrive
+  - END: +- 12:00
+- 09:30: Truck with video equipment (budgetcam and per-room bags/boxes) leaves Leuven for ULB
+- 10:30-11:00: video truck arrives at K
+- 11:00-11:30: non-video stuff is unloaded from the truck. K video stuff is unloaded from the truck, goes to K.1105
+- 11:15: video volunteers arrive
   - reminder: join #video-backstage
-- 10:00-10:30: #3 volunteers assemble per room owned gear kits  @k1.105 or @h2.215
-  - TODO: order picking list, ULB permission
-- 10:30-11:00: video rental van arrives
-  - volunteer 1
-    - scan or photograph original rental gear inventory, send copy to video@fosdem.org
-    - make 10 stapled copies of rental gear inventory
-      - requires printer-copier setup/going into copy shop in building F/begging ULB av services
-    - restaple original and return to dispatcher
-  - #10 volunteers (2 for each of 5 item types) check and mark 5 physical rental gear lists (1 per item type)
-    - are the headphones working?
-    - are all parts to all cameras, tripods, microphones there?
-    - give physical copies to video buildup coordinator, send digital copies to video@fosdem.org
-    - label rental gear with destination auditorium: paper tape on peli cases, zip tie tags to soft shell cases
-  - END: 11:15-11:30
-- swarm over campus for individual room setups
+  - reminder: give them sandwiches
+- 11:45: video volunteers go to their buildings to wait for the truck
+- 12:00: drive truck to buildings and drop out equipment (except J and K)
+
+- 12:30: swarm over campus for individual room setups
+  - All rooms are unlocked
+  - Truck drives per building and drops the equipment for the building
+  - The equipment is carried to the per-building VOC
+  - One person setups the VOC and guards the equipment
   - in, out, lock
-  - VOC room per building slightly ahead of streaming rooms
-  - order:
+  - order (recheck rooms for 2025):
     - H
       - VOC: H2.111 (manual lock!)
       - H1.301, H1.302, H1.308, H1.309, H2.115, H2.213 (manual lock!), H2.214 (manual lock!)
@@ -94,6 +106,10 @@
 
 ## Saturday afternoon buildup
 
+Rooms that are built up on Saturday: check 
+
+- 12:00:
+
 ## Sunday teardown
 - 16:45:
 
@@ -105,7 +121,7 @@
 - dispatcher:
   - dispatches room building teams, VOC builder, incoming rental gear checker, courier, driver
   - requests room openings and closings within FOSDEM to central FOSDEM matrix channel, NOT directly
-  - gets room opened/closed ACK in cntral FOSDEM matrix channel
+  - gets room opened/closed ACK in central FOSDEM matrix channel
   - logs room builder team dispatchings in matrix channel
   - speaks/writes French in case exceptionally urgent contact with security is needed
   - moves with video team, adjusts nickname suffix to show where (s)he is
@@ -149,6 +165,7 @@
 | 1 | room specific check list | current general checklist + camera placement map, cabling remarks, ... |
 
 ### decentralised VOC room kit
+
 - network uplink
 - permanent presence
 
@@ -159,3 +176,5 @@
 | 1 | headphone 3.5mm | for full loop audio test |
 | 2 | gaffa tape | spares |
 | 1 | pliers set | for cutting zip ties mostly |
+| 1 | hard voip phone | for communication with NOC/VOC/others |
+| 6 | videobox | spares (except in AW)|
