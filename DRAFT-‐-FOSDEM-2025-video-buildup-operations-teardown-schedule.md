@@ -3,10 +3,11 @@
   - 2024: AW1.125, H2.111, Janson, K VOC, UA?.???, UB4.228, UD2.119
 - K VOC = central, deals with voctops & streaming infra
 - one kit per auditorium
+  - (?) choose container - bags, plastic containers, something else?
 - rental gear secure at all times
   - in/out/lock
   - as few room openings/closures as possible
-  - 1 person stays behind outside room until closure
+  - 1 person stays behind outside the room until locking
 - team per auditorium: 2 or 3 people
   - 1 experienced, 1 medium, 1 optional novice
 
@@ -14,6 +15,7 @@
 ### pre-FOSDEM
 - virtual volunteer briefing?
   - everyone joins #video-backstage
+  - Try to have this in December
 - prepare 1 labeled FOSDEM set/decentral VOC
 - preorder 50 premade vegetarian sandwiches for delivery Friday 10:30am
   - vegetarian serves a practical purpose: conserves safely without cooling
@@ -28,6 +30,7 @@
 
 ### Thursday
 - ??:??: pick up priority van @Dockx Herent (large VW Transporter or similar, 3 seats, driver: Vanko)
+- drive priority van to Budgetcam Evere (3 people, driver: Vanko), pick up cameras and other stuff
 - load priority gear (owned video & NOC) into priority van @FOSDEM office
 - <=22:00 unload priority gear @ULB, potentially install it:
   - try ULBPermission:
@@ -38,7 +41,7 @@
 - park empty priority van @hotel (driver: Vanko)
 
 ### Friday
-- 08:30: drive priority van to Budgetcam Evere (3 people, driver: Vanko)
+
 - 09:00: 4 video volunteers arrive
 - 09:00: K1.110 (=central NOC/VOC) and server room video setup
   - responsible: Vasil
