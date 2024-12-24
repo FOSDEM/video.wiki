@@ -29,32 +29,23 @@
 - video volunteers online meeting
 
 ### Thursday
-- ??:??: pick up priority van @Dockx Herent (large VW Transporter or similar, 3 seats, driver: Vanko)
-- drive priority van to Budgetcam Evere (3 people, driver: Vanko), pick up cameras and other stuff
+- 10:00: Prepare per-room-containers without rental gear(including VOC room containers)
+- ??:??: pick up easy box truck @Dockx Herent (3 seats, driver: Vanko)
 - Drive to FOSDEM office in Leuven
-- Inventory rental gear (or at Evere?):
+- Load per-room-containers in truck
+- drive truck to Budgetcam Evere (3 people, driver: Vanko), pick up cameras and other stuff
+- Inventory rental at Evere:
   - volunteer 1
     - scan or photograph original rental gear inventory, send copy to video@fosdem.org
-    - make 10 stapled copies of rental gear inventory
-      - requires printer-copier setup/going into copy shop in building F/begging ULB av services
-    - restaple original and return to dispatcher
-  - 3 volunteers check and mark physical rental gear lists (1 per item type)
+    - ask budgetcam to make a few(5) copies of the rental gear inventory list
+    - ~~make 10 stapled copies of rental gear inventory~~ not applicable
+      - ~~requires printer-copier setup/going into copy shop in building F/begging ULB av services~~ not applicable
+    - ~~restaple original and return to dispatcher~~ not applicable
+  - all check and mark physical rental gear lists (1 per item type)
     - (skip?) are the headphones working?
-    - are all parts to all cameras, tripods, microphones there?
+    - are all parts to all cameras, tripods there?
     - give physical copies to video buildup coordinator, send digital copies to video@fosdem.org
-    - label rental gear with destination auditorium: paper tape on peli cases, zip tie tags to soft shell cases
-- 3 volunteers - prepare bags/cases/whatever per room with everything needed, in Luven office:
-  - mics
-  - boxes
-  - required cables for the room
-  - label the bag
-- load priority gear (owned video & NOC) into priority van @FOSDEM office
-- <=22:00 unload priority gear @ULB, potentially install it:
-  - try ULBPermission:
-    - unload priority gear @cloakroom
-    - install priority NOC/VOC @k1.110
-  - except NoPermissionError:
-    - try ResULB permission: unload @smelly room/server room
+- unload truck at ULB server room
 - park empty priority van @hotel (driver: Vanko)
 
 ### Friday
@@ -67,14 +58,12 @@
   - set up voctops
   - ansible deploy last minute voctop fixes
   - END: +- 12:00
-- 09:30: Truck with video equipment (budgetcam and per-room bags/boxes) leaves Leuven for ULB
-- 10:30-11:00: video truck arrives at K
-- 11:00-11:30: non-video stuff is unloaded from the truck. K video stuff is unloaded from the truck, goes to K.1105
+- 10:30-11:00: load per-room-containers and rental gear in truck(except for K)
 - 11:15: video volunteers arrive
   - reminder: join #video-backstage
   - reminder: give them sandwiches
 - 11:45: video volunteers go to their buildings to wait for the truck
-- 12:00: drive truck to buildings and drop out equipment (except J and K)
+- 12:00: drive truck to buildings and drop out equipment (except K)
 
 - 12:30: swarm over campus for individual room setups
   - All rooms are unlocked
@@ -85,28 +74,26 @@
   - order (recheck rooms for 2025):
     - H
       - VOC: H2.111 (manual lock!)
-      - H1.301, H1.302, H1.308, H1.309, H2.115, H2.213 (manual lock!), H2.214 (manual lock!)
+      - H1.301, H1.302, H1.308, H1.309, H2.215, H2.213 (manual lock!), H2.214 (manual lock!)
     - AW:
       - VOC: AW1.125
-      - AW1.120, AW1.121
+      - AW1.120, AW1.126
     - UA:
-      - UA2.114, UA2.220, UA2.118 (manual lock!)
+      - UA2.114, UA2.220, UA2.118 (manual lock!) - SATURDAY!!!
     - UB:
       - VOC: UB4.228
-      - UB5.230, UB5.132, UB4.136, UB4.132, UB2.252a, UB2.147
+      - UB4.132, UB4.136, UB5.132, UB5.230
     - UD:
       - VOC: UD2.119 (manual lock!)
-      - UD2.218A, UD2.208, UD2.120
+      - UD2.208, UD2.218A, UD2.120
     - upper K
-      - from 14:00 (extra general buildup (40 extra chairs/room) requires extra time)
-      - K4.601, K4.401, K4.201, K3.401, K3.201
+      - K3.201, K3.401, K4.201, K4.401, K4.601
     - K1105, Janson:
-      - ideally after all others, 15:30 at last, long before Pierre Thomas leaves on Friday
   - no FOSDEM supported video in BoF rooms
 
 ## Saturday afternoon buildup
 
-Rooms that are built up on Saturday: check 
+Rooms that are built up on Saturday: check
 
 - 12:00:
 
@@ -114,7 +101,7 @@ Rooms that are built up on Saturday: check
 - 16:45:
 
 ### TODO
-- update checklist - link cable rollup instructions 
+- update checklist - link cable rollup instructions
 
 
 ## roles
