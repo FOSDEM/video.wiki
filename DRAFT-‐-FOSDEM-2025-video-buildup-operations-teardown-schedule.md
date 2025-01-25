@@ -165,3 +165,4 @@ Rooms that are built up on Saturday: check
 | 1 | pliers set | for cutting zip ties mostly |
 | 1 | hard voip phone | for communication with NOC/VOC/others |
 | 6 | videobox | spares (except in AW)|
+| 2 | mini dp -> hdmi adapter | |
