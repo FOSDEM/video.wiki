@@ -97,6 +97,16 @@ Rooms that are built up on Saturday: check
 
 - 12:00:
 
+## Saturday evening closing
+- give priority to closing automatically locked rooms. Try to bundle hand locked rooms at the end.
+- devroom manager stays in room until video arrives
+- video kicks everyone out
+- ping Mark in #video-backstage to lock room
+- wait outside room until locked
+- confirm is locked either
+  - to Mark in #video-backstage
+  - directly in nextcloud (link see #video-backstage)
+
 ## Sunday teardown
 - 16:45:
 
