@@ -99,9 +99,9 @@ Rooms that are built up on Saturday: check
 
 ## Saturday evening closing
 - Give priority to closing automatically locked rooms. Try to bundle hand locked rooms at the end.
-- devroom manager stays in room until video arrives
-- Video kicks everyone out.
-- Ping Mark in #video-backstage to lock room.
+- Devroom manager stays in room until video arrives.
+- Video kicks everyone out, connects batteries to chargers and checks basic generic cleanliness.
+- Ping Mark and Pieter in #video-backstage to lock room.
 - Wait outside room until locked.
 - Confirm room is locked either
   - to Mark in #video-backstage
