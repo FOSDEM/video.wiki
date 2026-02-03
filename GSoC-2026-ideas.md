@@ -8,7 +8,7 @@ You can find us on Matrix in the [#video:fosdem.org](https://matrix.to/#/#video:
 
 The main focus for this project is to bring the [FOSDEM video streaming box](https://github.com/fosdem/video) to a mature stand-alone state, so that it can be used to stream FOSS-related conferences without relying on the existing FOSDEM infrastructure. Since this project tightly couples hardware and software, contributors should have at least some level of low-level systems and embedded knowledge. Experience with video streaming and/or audio engineering is also a plus. The main software component that runs on the video streaming box is the [Fazantix](https://github.com/FOSDEM/video-fazantix) video mixer: prospective contributors should first familiarise themselves with this codebase. For those more inclined to work with hardware or firmware, the logical entrypoint would be the `hardware/` subdirectory of the [FOSDEM video repository](https://github.com/fosdem/video)
 
-Since our organisation is participating in GSoC for the first time, and we only have a few available mentors, we would accept no more than 1 or 2 contributors.
+Since it has been a while since our organisation has participated in GSoC, and we only have a few available mentors, we would accept no more than 1 or 2 contributors.
 
 ## Ideas
 
